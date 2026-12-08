@@ -92,6 +92,19 @@ export interface PublicB2BLaunchSettings {
   message?: string;
 }
 
+export interface PublicB2BPopupSettings {
+  enabled?: boolean;
+  title?: string;
+  message?: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  mobileImageUrl?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  targetPages?: string[];
+  dismissDays?: number;
+}
+
 export interface PublicB2BScriptSettings {
   head?: string;
   body?: string;
@@ -162,6 +175,7 @@ export interface PublicB2BContent {
     header?: PublicB2BHeaderSettings;
     footer?: PublicB2BFooterSettings;
     launch?: PublicB2BLaunchSettings;
+    popup?: PublicB2BPopupSettings;
     scripts?: PublicB2BScriptSettings;
     integrations?: PublicB2BIntegrationsSettings;
   };
@@ -194,7 +208,7 @@ interface WordPressAdminConfigShape {
   audit?: Array<{ at?: string }>;
 }
 
-function resolveB2BAdminBaseUrl() {
+export function resolveB2BAdminBaseUrl() {
   const candidates = [
     process.env.B2B_ADMIN_API_URL,
     process.env.NEXT_PUBLIC_B2B_ADMIN_API_URL,

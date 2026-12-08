@@ -33,6 +33,10 @@ export default function PrivacyPolicyPage() {
           ),
         },
         {
+          heading: 'Cookies and Local Storage',
+          body: 'We use analytics to understand website and promotional popup activity. If you choose “Don’t show this again” on a popup, your browser stores that preference locally for the period shown with the popup; this preference is not used to identify you.',
+        },
+        {
           heading: 'Data Protection',
           body: (
             <p>
