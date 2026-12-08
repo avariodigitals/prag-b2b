@@ -95,7 +95,9 @@ export interface PublicB2BLaunchSettings {
 export interface PublicB2BPopupSettings {
   enabled?: boolean;
   title?: string;
+  showTitle?: boolean;
   message?: string;
+  showMessage?: boolean;
   imageUrl?: string;
   imageAlt?: string;
   mobileImageUrl?: string;

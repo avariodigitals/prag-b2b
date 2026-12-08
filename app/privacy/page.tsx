@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
         },
         {
           heading: 'Cookies and Local Storage',
-          body: 'We use analytics to understand website and promotional popup activity. If you choose “Don’t show this again” on a popup, your browser stores that preference locally for the period shown with the popup; this preference is not used to identify you.',
+          body: 'We use analytics to understand website and promotional popup activity. Closing a promotional popup stores a preference locally in your browser for the period configured by us; the duration is not shown to visitors, and the preference is not used to identify you.',
         },
         {
           heading: 'Data Protection',
