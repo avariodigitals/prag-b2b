@@ -1,7 +1,5 @@
 'use client';
 
-import { trackLead } from '@/lib/metaPixel';
-
 interface Props {
   href: string;
   children: React.ReactNode;
@@ -10,13 +8,7 @@ interface Props {
   leadCategory?: string;
 }
 
-/**
- * Wraps a WhatsApp anchor so that a Meta Pixel `Lead` event is fired when the
- * user clicks it. Safe to use even when the pixel is not loaded — `trackLead`
- * silently no-ops in that case.
- *
- * Page views are never counted as leads; this only fires on the click.
- */
+/** Adds stable link labels; the global tracking loader records WhatsApp contact clicks separately from leads. */
 export default function TrackedWhatsAppLink({
   href,
   children,
@@ -30,7 +22,8 @@ export default function TrackedWhatsAppLink({
       target="_blank"
       rel="noopener noreferrer"
       className={className}
-      onClick={() => trackLead({ content_name: leadName, content_category: leadCategory })}
+      data-marketing-link-name={leadName}
+      data-marketing-link-category={leadCategory}
     >
       {children}
     </a>

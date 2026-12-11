@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { setMarketingConsent } from '@/lib/marketingConsent';
 
 const CONSENT_SCRIPT_SRC = 'https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js';
 
@@ -206,6 +207,35 @@ export default function CookieConsentLoader() {
 
     injectOverrides();
 
+    const syncMarketingConsent = () => {
+      const accepted = document.cookie.match(/(?:^|;\s*)cookie_consent_user_accepted=(true|false)/)?.[1];
+      if (accepted === 'true') setMarketingConsent({ analytics: true, marketing: true });
+      if (accepted === 'false') setMarketingConsent({ analytics: false, marketing: false });
+    };
+    const handleConsentChoice = (event: MouseEvent) => {
+      const target = event.target instanceof Element ? event.target.closest('button, a') : null;
+      if (!target) return;
+      if (target.matches('.cc-nb-okagree')) setMarketingConsent({ analytics: true, marketing: true });
+      if (target.matches('.cc-nb-reject')) setMarketingConsent({ analytics: false, marketing: false });
+      if (target.matches('.cc-cp-foot-save, .cc-cp-foot-button')) {
+        window.setTimeout(() => {
+          const checks = Array.from(document.querySelectorAll<HTMLInputElement>('#termsfeed-com---preferences-center input[type="checkbox"]'));
+          if (!checks.length) { syncMarketingConsent(); return; }
+          const categories = checks.map((input) => ({
+            label: `${input.getAttribute('name') || ''} ${input.getAttribute('aria-label') || ''} ${input.closest('label')?.textContent || ''}`.toLowerCase(),
+            checked: input.checked,
+          }));
+          setMarketingConsent({
+            analytics: categories.some((item) => item.checked && /analytics|statistics|performance/.test(item.label)),
+            marketing: categories.some((item) => item.checked && /marketing|advertising|targeting/.test(item.label)),
+          });
+        }, 0);
+      }
+      window.setTimeout(syncAcceptedClass, 50);
+    };
+    document.addEventListener('click', handleConsentChoice, true);
+    syncMarketingConsent();
+
     const openPreferencesCenter = () => {
       if (!window.cookieconsent) return false;
 
@@ -261,6 +291,15 @@ export default function CookieConsentLoader() {
     const bindNoticeButtons = () => {
       const agree = document.querySelector('.cc-nb-okagree') as HTMLButtonElement | null;
       const decline = document.querySelector('.cc-nb-reject') as HTMLButtonElement | null;
+      if (agree && agree.textContent?.trim() !== 'Accept recommended') agree.textContent = 'Accept recommended';
+      if (decline && decline.textContent?.trim() !== 'Use basic cookies') decline.textContent = 'Use basic cookies';
+      const noticeText = document.querySelector<HTMLElement>('.cc-nb-text');
+      if (noticeText && !noticeText.querySelector('[data-prag-consent-description]')) {
+        const explanation = document.createElement('span');
+        explanation.dataset.pragConsentDescription = 'true';
+        explanation.textContent = ' Basic cookies are necessary for the site. Recommended cookies also enable Analytics and Marketing.';
+        noticeText.append(' ', explanation);
+      }
 
       const bind = (button: HTMLButtonElement | null) => {
         if (!button || button.getAttribute('data-prag-consent-bound') === 'true') return;
@@ -274,6 +313,9 @@ export default function CookieConsentLoader() {
       bind(agree);
       bind(decline);
     };
+
+    const consentUiObserver = new MutationObserver(bindNoticeButtons);
+    consentUiObserver.observe(document.documentElement, { childList: true, subtree: true });
 
     const bindPreferencesLink = () => {
       const trigger = document.getElementById('open_preferences_center');
@@ -294,7 +336,13 @@ export default function CookieConsentLoader() {
     bindPreferencesLink();
     syncAcceptedClass();
 
-    if (runConsent()) return;
+    if (runConsent()) {
+      bindNoticeButtons();
+      return () => {
+        consentUiObserver.disconnect();
+        document.removeEventListener('click', handleConsentChoice, true);
+      };
+    }
 
     let script = document.querySelector('script[data-prag-cookie-consent="true"]') as HTMLScriptElement | null;
     if (!script) {
@@ -332,6 +380,8 @@ export default function CookieConsentLoader() {
     return () => {
       script?.removeEventListener('load', onLoad);
       window.clearInterval(interval);
+      consentUiObserver.disconnect();
+      document.removeEventListener('click', handleConsentChoice, true);
     };
   }, []);
 

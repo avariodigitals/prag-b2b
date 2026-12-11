@@ -9,7 +9,6 @@ import { preferredProductCategory } from '@/lib/seoTaxonomy';
 import { resolveProductImageAlt } from '@/lib/seoMeta';
 import B2BProductCard from './B2BProductCard';
 import ProductContextLinks from './ProductContextLinks';
-import { trackLead } from '@/lib/metaPixel';
 
 function cleanHtml(html: string) {
   return html
@@ -307,7 +306,8 @@ export default function ProductDetailView({ product, related, reviews, techDocs,
                 href={whatsappOrderHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackLead({ content_name: product.name, content_category: 'Product — WhatsApp Order' })}
+                data-marketing-link-name={product.name}
+                data-marketing-link-category="product_order"
                 className="w-full h-[66px] px-6 rounded-[24px] bg-[#25D366] hover:bg-[#1ebe5d] flex items-center justify-center gap-3 text-white transition-colors font-['Space_Grotesk'] text-[18px] font-medium leading-none whitespace-nowrap"
               >
                 <svg className="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -337,7 +337,8 @@ export default function ProductDetailView({ product, related, reviews, techDocs,
                 href={whatsappOrderHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackLead({ content_name: product.name, content_category: 'Product — WhatsApp Order' })}
+                data-marketing-link-name={product.name}
+                data-marketing-link-category="product_order"
                 className="flex-1 h-14 px-6 rounded-[24px] bg-[#25D366] hover:bg-[#1ebe5d] flex items-center justify-center gap-3 text-white transition-colors font-['Space_Grotesk'] text-[16px] font-medium leading-none whitespace-nowrap"
               >
                 <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

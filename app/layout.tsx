@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Script from 'next/script';
 import './globals.css';
 import CookieConsentLoader from '@/components/CookieConsentLoader';
+import MarketingTrackingLoader from '@/components/MarketingTrackingLoader';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
@@ -102,13 +103,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     footer: stripSalesIqEmbed(settings?.scripts?.footer),
   };
   const integrations = settings?.integrations;
+  const marketingIntegrationsEnabled = process.env.NODE_ENV !== 'production'
+    || process.env.NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED === 'true';
+  const legacyGaId = integrations?.googleAnalyticsId?.trim() || 'G-K0XL81C7CK';
+  const legacyGtmId = integrations?.googleTagManagerId?.trim() || '';
+  const legacyMetaPixelId = integrations?.metaPixelId?.trim() || '';
   const salesIqCode = resolveSalesIqWidgetCode(process.env.ZOHO_SALESIQ_WIDGET_CODE, integrations?.zohoSalesIqCode);
   const launchEnabled = Boolean(launch?.enabled);
   const launchTitle = launch?.title?.trim() || 'Launching Soon';
   const launchMessage = launch?.message?.trim() || 'We are preparing updates. Please check back shortly.';
-  const gaId = integrations?.googleAnalyticsId?.trim() || 'G-K0XL81C7CK';
-  const gtmId = integrations?.googleTagManagerId?.trim() || '';
-  const metaPixelId = integrations?.metaPixelId?.trim() || '';
   const searchConsoleVerification = integrations?.searchConsoleVerification?.trim() || '';
   const customDomainHook = stripSalesIqEmbed(integrations?.customDomainHook);
   // SalesIQ is owned by this layout. Remove legacy pasted embeds and
@@ -125,40 +128,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {searchConsoleVerification && (
           <meta name="google-site-verification" content={searchConsoleVerification} />
         )}
-        {gtmId && (
-          <Script
-            id="prag-gtm-loader"
-            strategy="afterInteractive"
-            dangerouslySetInnerHTML={{
-              __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`,
-            }}
-          />
-        )}
-        {gaId && (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
-            <Script
-              id="prag-ga-init"
-              strategy="afterInteractive"
-              dangerouslySetInnerHTML={{
-                __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`,
-              }}
-            />
-          </>
-        )}
-        {metaPixelId && (
-          <Script
-            id="prag-meta-pixel"
-            strategy="afterInteractive"
-            dangerouslySetInnerHTML={{
-              __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${metaPixelId}');fbq('track','PageView');`,
-            }}
-          />
-        )}
+        {!marketingIntegrationsEnabled && legacyGtmId && <Script id="prag-gtm-loader-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${legacyGtmId}');` }} />}
+        {!marketingIntegrationsEnabled && legacyGaId && <><Script src={`https://www.googletagmanager.com/gtag/js?id=${legacyGaId}`} strategy="afterInteractive" /><Script id="prag-ga-init-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${legacyGaId}');` }} /></>}
+        {!marketingIntegrationsEnabled && legacyMetaPixelId && <Script id="prag-meta-pixel-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${legacyMetaPixelId}');fbq('track','PageView');` }} />}
       </head>
       <body className={`${onest.variable} ${spaceGrotesk.variable} ${dmSans.variable} antialiased flex flex-col min-h-screen`} suppressHydrationWarning>
         <JsonLd data={organizationJsonLd} />
         <CookieConsentLoader />
+        <MarketingTrackingLoader />
         {scripts?.head && (
           <Script
             id="prag-admin-head-scripts"
@@ -166,16 +143,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             dangerouslySetInnerHTML={{ __html: scripts.head }}
           />
         )}
-        {gtmId && (
-          <noscript>
-            <iframe
-              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
-              height="0"
-              width="0"
-              style={{ display: 'none', visibility: 'hidden' }}
-            />
-          </noscript>
-        )}
+        {!marketingIntegrationsEnabled && legacyGtmId && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${legacyGtmId}`} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} /></noscript>}
         {scripts?.body && (
           <Script
             id="prag-admin-body-scripts"

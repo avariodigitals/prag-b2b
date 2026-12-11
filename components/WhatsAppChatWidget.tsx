@@ -3,6 +3,7 @@
 import { ArrowLeft, ChevronRight, Headphones, MessagesSquare, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { PublicB2BContent } from '@/lib/b2bContent';
+import { emitMarketingEvent } from '@/lib/marketingTracking';
 
 type Panel = 'options' | 'whatsapp';
 
@@ -91,6 +92,7 @@ export default function WhatsAppChatWidget({ settings }: { settings?: PublicB2BC
 
   function openWhatsApp(number: string, message: string) {
     const href = withPrefill(number ? `https://wa.me/${number}` : baseLink, message);
+    emitMarketingEvent({ event: 'whatsapp_click', link_type: 'whatsapp', link_name: whatsappTitle });
     window.open(href, '_blank', 'noopener,noreferrer');
     closeMenu();
   }
