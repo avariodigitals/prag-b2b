@@ -176,10 +176,11 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
               <Image
                 src={desktopImage}
                 alt={settings.imageAlt?.trim() || 'Promotional flyer'}
-                fill
+                width={1600}
+                height={Math.round(1600 / imageAspectRatio)}
                 loading="eager"
                 sizes="(max-width: 768px) 100vw, 1024px"
-                className="object-contain"
+                className="absolute inset-0 h-full w-full object-contain"
                 onError={() => setLoadedImage(imageKey)}
                 onLoad={(event) => {
                   const image = event.currentTarget;

@@ -1,0 +1,49 @@
+{
+  "reportUrl": "https://pagespeed.web.dev/analysis/https-www-prag-global/3podwosruqnpd3jf18yr5a?form_factor=mobile",
+  "reports": {
+    "mobile": {
+      "fetchTime": "2026-12-23T21:53:51.155Z",
+      "lighthouseVersion": "13.9.0",
+      "scores": {
+        "accessibility": 100,
+        "best-practices": 96,
+        "performance": 79,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1052.0056931886086,
+        "largest-contentful-paint": 2927.01992616013,
+        "total-blocking-time": 605,
+        "cumulative-layout-shift": 0.005305204608157682,
+        "speed-index": 2752.688492783598
+      },
+      "unsizedImage": "Promotional flyer",
+      "errors": [
+        "Factors visitor-property requests return HTTP 429",
+        "Fastbase script raises Unexpected token < exception"
+      ]
+    },
+    "desktop": {
+      "fetchTime": "2026-12-23T21:53:51.157Z",
+      "lighthouseVersion": "13.9.0",
+      "scores": {
+        "accessibility": 100,
+        "best-practices": 96,
+        "performance": 83,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 281.0050364117669,
+        "largest-contentful-paint": 521.0110801058872,
+        "total-blocking-time": 395.4999999999998,
+        "cumulative-layout-shift": 0,
+        "speed-index": 462.9581438916449
+      },
+      "unsizedImage": "Promotional flyer",
+      "errors": [
+        "Factors visitor-property requests return HTTP 429",
+        "Fastbase script raises Unexpected token < exception"
+      ]
+    }
+  }
+}
