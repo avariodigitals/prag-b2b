@@ -2,7 +2,7 @@
 
 Status reviewed: 23 December 2026. The owner-supplied audit is dated 21 December and cites a 20 December 18:35 WAT PageSpeed run; the separately archived public report was captured at 23:27 WAT. See the comparison and scope notes in [the before/target/after register](WEBSITE_BASELINE_AND_TARGETS.md#supplemental-owner-supplied-pagespeed-run). This status describes work performed in this session, not an independently verified inventory of releases made by others.
 
-The complaint is **partially addressed**, with several improvements implemented locally. The user confirmed that none of these changes has been deployed and instructed that work proceed one item at a time. **Do not deploy or publish tracking/campaign changes during this work.** Production after measurements remain pending. No complaint category is closed end to end.
+The complaint is **partially addressed**. The user now confirms promotion of the corporate site to production. Earlier entries below describe their original validation scope and are not all production after results. See [the production follow-up](PRODUCTION_FOLLOWUP_2026_12_23.md) for the new owner report (67/100/96/100), independent audit, production console findings, current code patch, and outstanding GTM work. Code fixes continue to be pushed to `pixelright`; production promotion remains with the owner.
 
 Item 1: [script embed handling](ITEM_01_SCRIPT_LOADING.md) is implemented on both frontends and verified with regression tests, both production builds and an isolated browser before/after fixture. Live console clearance and the separate CSP connection messages remain open.
 

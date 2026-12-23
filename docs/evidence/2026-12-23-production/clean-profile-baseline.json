@@ -1,0 +1,20 @@
+{
+  "source": "independent fresh-profile public production audit",
+  "url": "https://www.prag.global/",
+  "lighthouseVersion": "12.8.2",
+  "fetchTime": "2026-12-23T21:37:07.905Z",
+  "scores": {
+    "performance": 59,
+    "accessibility": 100,
+    "best-practices": 75,
+    "seo": 100
+  },
+  "metrics": {
+    "first-contentful-paint": 1501.647,
+    "largest-contentful-paint": 2855.913,
+    "total-blocking-time": 1197.9460000000017,
+    "cumulative-layout-shift": 0.1369089790559684,
+    "speed-index": 6976.295956040669
+  },
+  "limitation": "Single Lighthouse 12.8.2 run; distinct from owner Lighthouse 13.5.0 run, not an after measurement."
+}

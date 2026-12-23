@@ -70,10 +70,12 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [imageAspectRatio, setImageAspectRatio] = useState(16 / 7);
+  const [loadedImage, setLoadedImage] = useState('');
   const shownThisSession = useRef(false);
   const targetPages = settings?.targetPages ?? EMPTY_TARGET_PAGES;
   const targetPagesKey = targetPages.join('|');
   const desktopImage = settings?.imageUrl || settings?.mobileImageUrl || '';
+  const imageKey = `${desktopImage}|${settings?.mobileImageUrl || ''}`;
 
   useEffect(() => {
     if (
@@ -142,6 +144,7 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4"
       role="presentation"
+      style={{ visibility: loadedImage === imageKey ? 'visible' : 'hidden' }}
     >
       <section
         role="dialog"
@@ -174,12 +177,15 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
                 src={desktopImage}
                 alt={settings.imageAlt?.trim() || 'Promotional flyer'}
                 fill
+                loading="eager"
                 sizes="(max-width: 768px) 100vw, 1024px"
                 className="object-contain"
+                onError={() => setLoadedImage(imageKey)}
                 onLoad={(event) => {
                   const image = event.currentTarget;
                   if (image.naturalWidth && image.naturalHeight) {
                     setImageAspectRatio(image.naturalWidth / image.naturalHeight);
+                    setLoadedImage(imageKey);
                   }
                 }}
               />
