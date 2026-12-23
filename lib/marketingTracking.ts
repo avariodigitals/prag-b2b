@@ -4,8 +4,11 @@ export type MarketingDelivery = 'direct' | 'gtm' | 'off';
 export type TrackingProviderConfig = { enabled: boolean; delivery: MarketingDelivery; id: string };
 export type PublicMarketingConfig = { migrated: boolean; providers: Record<MarketingProviderName, TrackingProviderConfig> };
 export type PragEvent = { event: string; [key: string]: unknown };
-export const MARKETING_INTEGRATIONS_ENABLED = process.env.NODE_ENV !== 'production'
-  || process.env.NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED === 'true';
+const isVercelPreview = process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview';
+const previewMarketingEnabled = process.env.NEXT_PUBLIC_MARKETING_PREVIEW_ENABLED === 'true';
+export const MARKETING_INTEGRATIONS_ENABLED = (!isVercelPreview || previewMarketingEnabled)
+  && (process.env.NODE_ENV !== 'production'
+    || process.env.NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED === 'true');
 
 declare global {
   interface Window {

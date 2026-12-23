@@ -37,6 +37,12 @@ async function getHeroContent() {
 export default async function Hero() {
   const hero = await getHeroContent();
   const titleLines = hero.title.replace(/\r\n/g, '\n').split('\n');
+  const { props: desktopImageProps } = getImageProps({
+    src: hero.image,
+    alt: '',
+    fill: true,
+    sizes: '100vw',
+  });
   const { props: mobileImageProps } = getImageProps({
     src: hero.mobileImage,
     alt: '',
@@ -46,6 +52,24 @@ export default async function Hero() {
 
   return (
     <section className="relative overflow-hidden w-full min-h-[420px] md:min-h-[704px] flex flex-col justify-center items-center md:items-start text-center md:text-left px-4 sm:px-6 md:px-20 pt-[150px] md:pt-[100px] pb-10">
+      <link
+        rel="preload"
+        as="image"
+        href={desktopImageProps.src}
+        imageSrcSet={desktopImageProps.srcSet}
+        imageSizes={desktopImageProps.sizes}
+        media="(min-width: 768px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href={mobileImageProps.src}
+        imageSrcSet={mobileImageProps.srcSet}
+        imageSizes={mobileImageProps.sizes}
+        media="(max-width: 767px)"
+        fetchPriority="high"
+      />
       {/* One picture lets the browser select a single optimised hero asset. */}
       <picture className="absolute inset-0">
         <source media="(max-width: 767px)" srcSet={mobileImageProps.srcSet} sizes={mobileImageProps.sizes} />

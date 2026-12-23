@@ -95,16 +95,17 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const isVercelPreview = process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview';
   const content = await getB2BPublicContent();
   const settings = content?.settings;
   const launch = settings?.launch;
   const scripts = {
-    head: stripSalesIqEmbed(settings?.scripts?.head),
-    body: stripSalesIqEmbed(settings?.scripts?.body),
-    footer: stripSalesIqEmbed(settings?.scripts?.footer),
+    head: isVercelPreview ? '' : stripSalesIqEmbed(settings?.scripts?.head),
+    body: isVercelPreview ? '' : stripSalesIqEmbed(settings?.scripts?.body),
+    footer: isVercelPreview ? '' : stripSalesIqEmbed(settings?.scripts?.footer),
   };
   const integrations = settings?.integrations;
-  const marketingIntegrationsEnabled = process.env.NODE_ENV !== 'production'
+  const marketingIntegrationsEnabled = isVercelPreview || process.env.NODE_ENV !== 'production'
     || process.env.NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED === 'true';
   const legacyGaId = integrations?.googleAnalyticsId?.trim() || 'G-K0XL81C7CK';
   const legacyGtmId = integrations?.googleTagManagerId?.trim() || '';

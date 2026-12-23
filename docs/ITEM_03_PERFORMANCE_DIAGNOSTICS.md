@@ -33,6 +33,12 @@ The owner supplied a later console paste from the preview. Its policy text inclu
 
 Lighthouse displays an IndexedDB stored-data warning during the Performance 59 run. The owner also reports local LCP **0.79 s** and CLS **0**, with INP unmeasured. The available screenshot does not include FCP, Speed Index, or TBT, so it does not identify which scored metric is limiting Performance. A clean incognito run and a fresh deployed console check are still required to verify the new CSP and compare scores. No post-change console clearance or improved Performance score is claimed.
 
+### Preview tracking and hero follow-up
+
+The owner then supplied a live-metrics capture from the `pixelright` Vercel preview: local LCP **4.34 s** on the homepage hero image, CLS **0.00**, and INP **80 ms**. Its console paste contains a Factors API **429** for the visitor-properties request and Meta Pixel messages stating that preview traffic is not permitted for the configured pixels. These are responses from third-party tags; they are not CSP blocks. Their capture does not establish why Factors returned 429 or whether the same response occurs on the production domain.
+
+Preview-only marketing integrations and admin-injected scripts are now disabled by default to prevent Vercel preview traffic from reaching production marketing destinations. An explicit `NEXT_PUBLIC_MARKETING_PREVIEW_ENABLED=true` opt-in is available for controlled preview tracking. The production path is unchanged. The homepage now emits separate desktop/mobile hero image preloads with matching media conditions and responsive image candidates. These source changes require a deployment and a repeat browser measurement before any LCP or console improvement is reported.
+
 ### Changes prepared for the next preview measurement
 
 - Both frontend CSPs now add Vercel Toolbar and feedback origins only for `VERCEL_ENV=preview`; production policies retain their existing sources. The full preview-only sources match the documented Vercel Toolbar CSP requirements.
