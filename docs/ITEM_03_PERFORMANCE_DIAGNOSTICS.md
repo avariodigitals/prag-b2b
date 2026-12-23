@@ -2,6 +2,25 @@
 
 Date: 21 December 2026. State: **baseline and resource ownership documented; hero improvement local; remaining tuning and post-release proof open**.
 
+## Additional preview measurements supplied on 23 December 2026
+
+The user reported local mobile LCP of **4.37 s** on the main site, with the first hero heading line (`span.block.text-center.md:text-left.mb-1.md:mb-2`) as the LCP element, and **3.49 s** on the shop. These are useful before readings for the reported preview sessions. The browser/device, cache, network throttle, consent state, deployment URL and repeat count were not recorded, so these values are kept separate from the archived Lighthouse run and are not treated as comparable lab or field data.
+
+| Surface | Before: user-reported local mobile LCP | Engineering aim | After |
+| --- | ---: | ---: | --- |
+| Main preview | **4.37 s**, hero heading span | ≤2.5 s in repeatable mobile lab runs; report the median of three runs | Pending fresh browser measurements |
+| Shop preview | **3.49 s**, element not supplied | ≤2.5 s in repeatable mobile lab runs; report the median of three runs | Pending fresh browser measurements |
+
+The supplied preview address was identical for both labels. GitHub reported successful Preview deployments for the two `pixelright` commits, each with a different deployment URL. The supplied URL therefore cannot yet be assigned to both projects. A browser attachment needed for direct preview-console and LCP remeasurement is unavailable in this session; no after value or cleared-console claim is recorded.
+
+### Changes prepared for the next preview measurement
+
+- Both frontend CSPs now add Vercel Toolbar and feedback origins only for `VERCEL_ENV=preview`; production policies retain their existing sources. The full preview-only sources match the documented Vercel Toolbar CSP requirements.
+- The shop hero product images use Next Image quality 75 instead of 85 to reduce transfer size while preserving responsive optimization. This is a source-level change, not a proven LCP reduction.
+- Signed-out wishlist reads now return `{items: [], authenticated: false}` with HTTP 200. The browser's normal empty-wishlist check no longer receives an expected 401; POST writes still require authentication.
+
+Both updated branches built successfully with Webpack. Preview deployment status is successful. Browser-console, response-header, visual and matched before/after LCP measurements remain pending direct access to the correct, separate preview URLs.
+
 The fixed before/target/after register remains [WEBSITE_BASELINE_AND_TARGETS.md](WEBSITE_BASELINE_AND_TARGETS.md): mobile Performance **89**, desktop **100**, origin mobile real-user LCP **3.5 seconds**, TTFB **1.8 seconds**, and failed field Core Web Vitals. No new production release has occurred. The samples below are additional investigation, not after measurements.
 
 ## What the archived mobile audit attributes

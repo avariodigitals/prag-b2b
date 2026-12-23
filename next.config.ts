@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
-const previewFeedbackSource = process.env.VERCEL_ENV === 'preview' ? ' https://vercel.live' : '';
+const previewToolbar = process.env.VERCEL_ENV === 'preview';
+const previewToolbarScript = previewToolbar ? ' https://vercel.live' : '';
+const previewToolbarConnect = previewToolbar ? ' https://vercel.live wss://ws-us3.pusher.com' : '';
+const previewToolbarImage = previewToolbar ? ' https://vercel.live https://vercel.com' : '';
+const previewToolbarFrame = previewToolbar ? ' https://vercel.live' : '';
+const previewToolbarStyle = previewToolbar ? ' https://vercel.live' : '';
+const previewToolbarFont = previewToolbar ? ' https://vercel.live https://assets.vercel.com' : '';
 
 const nextConfig: NextConfig = {
   devIndicators: false,
@@ -94,7 +100,12 @@ const nextConfig: NextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://connect.facebook.net https://analytics.tiktok.com https://sc-static.net https://*.sc-static.net https://snap.licdn.com https://s.pinimg.com https://static.ads-twitter.com https://www.redditstatic.com https://bat.bing.com https://www.googleadservices.com https://*.googleadservices.com https://*.doubleclick.net https://salesiq.zohopublic.com https://static.zohocdn.com https://*.zoho.com https://*.zohopublic.com${previewFeedbackSource}`,
+              `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://connect.facebook.net https://analytics.tiktok.com https://sc-static.net https://*.sc-static.net https://snap.licdn.com https://s.pinimg.com https://static.ads-twitter.com https://www.redditstatic.com https://bat.bing.com https://www.googleadservices.com https://*.googleadservices.com https://*.doubleclick.net https://salesiq.zohopublic.com https://static.zohocdn.com https://*.zoho.com https://*.zohopublic.com${previewToolbarScript}`,
+              `style-src 'self' 'unsafe-inline' https://static.zohocdn.com https://salesiq.zohopublic.com${previewToolbarStyle}`,
+              `img-src 'self' data: blob: https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com https://www.google.com.ng https://stats.g.doubleclick.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://www.redditstatic.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com https://*.zoho.com https://static.zohocdn.com${previewToolbarImage}`,
+              `font-src 'self' data: https://static.zohocdn.com${previewToolbarFont}`,
+              `connect-src 'self' https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://stats.g.doubleclick.net https://*.doubleclick.net https://*.googleadservices.com https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://tr.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://events.reddit.com https://*.reddit.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com wss://*.zohopublic.com https://static.zohocdn.com https://*.zoho.com wss://*.zoho.com${previewToolbarConnect}`,
+              `frame-src 'self' https://www.termsfeed.com https://www.googletagmanager.com https://www.google.com https://*.doubleclick.net https://www.facebook.com https://px.ads.linkedin.com https://challenges.cloudflare.com https://*.zohopublic.com https://*.zoho.com${previewToolbarFrame}`,
               "style-src 'self' 'unsafe-inline' https://static.zohocdn.com https://salesiq.zohopublic.com",
               "img-src 'self' data: blob: https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com https://www.google.com.ng https://stats.g.doubleclick.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://www.redditstatic.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com https://*.zoho.com https://static.zohocdn.com",
               "font-src 'self' data: https://static.zohocdn.com",
