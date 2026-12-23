@@ -37,12 +37,14 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={websiteJsonLd} />
-      <Hero />
-      <ProblemsSection />
-      <SolutionsSection />
-      <WhyPragSection />
-      <CaseStudiesSection />
-      <KnowledgeCenterSection />
+      <main>
+        <Hero />
+        <ProblemsSection />
+        <SolutionsSection />
+        <WhyPragSection />
+        <CaseStudiesSection />
+        <KnowledgeCenterSection />
+      </main>
     </>
   );
 }
