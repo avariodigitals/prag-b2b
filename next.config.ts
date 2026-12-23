@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const previewFeedbackSource = process.env.VERCEL_ENV === 'preview' ? ' https://vercel.live' : '';
+
 const nextConfig: NextConfig = {
   devIndicators: false,
   env: {
@@ -92,7 +94,7 @@ const nextConfig: NextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://connect.facebook.net https://analytics.tiktok.com https://sc-static.net https://*.sc-static.net https://snap.licdn.com https://s.pinimg.com https://static.ads-twitter.com https://www.redditstatic.com https://bat.bing.com https://www.googleadservices.com https://*.googleadservices.com https://*.doubleclick.net https://salesiq.zohopublic.com https://static.zohocdn.com https://*.zoho.com https://*.zohopublic.com",
+              `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com https://connect.facebook.net https://analytics.tiktok.com https://sc-static.net https://*.sc-static.net https://snap.licdn.com https://s.pinimg.com https://static.ads-twitter.com https://www.redditstatic.com https://bat.bing.com https://www.googleadservices.com https://*.googleadservices.com https://*.doubleclick.net https://salesiq.zohopublic.com https://static.zohocdn.com https://*.zoho.com https://*.zohopublic.com${previewFeedbackSource}`,
               "style-src 'self' 'unsafe-inline' https://static.zohocdn.com https://salesiq.zohopublic.com",
               "img-src 'self' data: blob: https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com https://www.google.com.ng https://stats.g.doubleclick.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://www.redditstatic.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com https://*.zoho.com https://static.zohocdn.com",
               "font-src 'self' data: https://static.zohocdn.com",
