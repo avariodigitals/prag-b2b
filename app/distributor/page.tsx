@@ -4,7 +4,7 @@ import { SentenceText } from '@/lib/sentenceText';
 import { findB2BPage, findVisibleSectionsByType, getB2BPublicContent } from '@/lib/b2bContent';
 import { LayoutGrid, Tag, GraduationCap, Headphones, BadgeCheck, Users } from 'lucide-react';
 
-export const metadata: Metadata = { title: 'Become a Distributor', alternates: { canonical: 'https://www.prag.global/distributor' } };
+export const metadata: Metadata = { description: "Apply to become a PRAG distributor or reseller and share your business details with our team.", title: 'Become a Distributor', alternates: { canonical: 'https://www.prag.global/distributor' } };
 
 const BENEFIT_ICONS = [LayoutGrid, Tag, GraduationCap, Headphones, BadgeCheck, Users];
 

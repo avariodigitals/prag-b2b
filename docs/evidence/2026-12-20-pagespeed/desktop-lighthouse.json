@@ -1,0 +1,1959 @@
+{
+  "archived_at_utc": "2026-12-20T22:31:24.942340+00:00",
+  "source": "Completed Google PageSpeed public report; selected Lighthouse fields",
+  "fetchTime": "2026-12-20T22:27:19.013Z",
+  "requestedUrl": "https://www.prag.global/",
+  "finalUrl": "https://www.prag.global/",
+  "lighthouseVersion": "13.8.0",
+  "configSettings": {
+    "formFactor": "desktop",
+    "locale": "en-US",
+    "onlyCategories": [
+      "performance",
+      "accessibility",
+      "best-practices",
+      "seo",
+      "agentic-browsing"
+    ],
+    "channel": "lr",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "cpuSlowdownMultiplier": 1
+    },
+    "throttlingMethod": "simulate",
+    "screenEmulation": {
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1
+    },
+    "ignoreStatusCode": true,
+    "output": "json",
+    "maxWaitForFcp": 15000,
+    "maxWaitForLoad": 35000,
+    "pauseAfterFcpMs": 1000,
+    "pauseAfterLoadMs": 1000,
+    "networkQuietThresholdMs": 1000,
+    "cpuQuietThresholdMs": 1000,
+    "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+    "disableStorageReset": true,
+    "blankPage": "about:blank",
+    "skipAudits": [
+      "bf-cache"
+    ],
+    "clearStorageTypes": [
+      "file_systems",
+      "shader_cache",
+      "service_workers",
+      "cache_storage"
+    ]
+  },
+  "environment": {
+    "networkUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.58 Safari/537.36",
+    "benchmarkIndex": 923,
+    "credits": {
+      "ard": "0.91 (03063a3)",
+      "axe-core": "4.14.1"
+    }
+  },
+  "runWarnings": [],
+  "scores": {
+    "accessibility": 97,
+    "agentic-browsing": 100,
+    "best-practices": 92,
+    "performance": 100,
+    "seo": 92
+  },
+  "audits": {
+    "first-contentful-paint": {
+      "id": "first-contentful-paint",
+      "title": "First Contentful Paint",
+      "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0.3\u00a0s",
+      "numericValue": 281.0077493974584,
+      "numericUnit": "millisecond",
+      "scoringOptions": {
+        "p10": 934,
+        "median": 1600
+      }
+    },
+    "largest-contentful-paint": {
+      "id": "largest-contentful-paint",
+      "title": "Largest Contentful Paint",
+      "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0.4\u00a0s",
+      "numericValue": 441.0139489154251,
+      "numericUnit": "millisecond",
+      "scoringOptions": {
+        "p10": 1200,
+        "median": 2400
+      }
+    },
+    "total-blocking-time": {
+      "id": "total-blocking-time",
+      "title": "Total Blocking Time",
+      "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "30\u00a0ms",
+      "numericValue": 33.5,
+      "numericUnit": "millisecond",
+      "scoringOptions": {
+        "p10": 150,
+        "median": 350
+      }
+    },
+    "cumulative-layout-shift": {
+      "id": "cumulative-layout-shift",
+      "title": "Cumulative Layout Shift",
+      "description": "Cumulative Layout Shift measures the movement of visible elements within the viewport. [Learn more about the Cumulative Layout Shift metric](https://web.dev/articles/cls).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0",
+      "details": {
+        "items": [
+          {
+            "cumulativeLayoutShiftMainFrame": 0,
+            "newEngineResult": {
+              "cumulativeLayoutShift": 0,
+              "cumulativeLayoutShiftMainFrame": 0
+            },
+            "newEngineResultDiffered": false
+          }
+        ],
+        "type": "debugdata"
+      },
+      "numericValue": 0,
+      "numericUnit": "unitless",
+      "scoringOptions": {
+        "p10": 0.1,
+        "median": 0.25
+      }
+    },
+    "speed-index": {
+      "id": "speed-index",
+      "title": "Speed Index",
+      "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
+      "score": 1,
+      "scoreDisplayMode": "numeric",
+      "displayValue": "0.6\u00a0s",
+      "numericValue": 557.9727024560083,
+      "numericUnit": "millisecond",
+      "scoringOptions": {
+        "p10": 1311,
+        "median": 2300
+      }
+    },
+    "server-response-time": {
+      "id": "server-response-time",
+      "title": "Initial server response time was short",
+      "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
+      "score": 1,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Root document took 0\u00a0ms",
+      "details": {
+        "headings": [
+          {
+            "key": "url",
+            "label": "URL",
+            "valueType": "url"
+          },
+          {
+            "key": "responseTime",
+            "label": "Time Spent",
+            "valueType": "timespanMs"
+          }
+        ],
+        "items": [
+          {
+            "responseTime": 4,
+            "url": "https://www.prag.global/"
+          }
+        ],
+        "overallSavingsMs": 0,
+        "type": "opportunity"
+      },
+      "numericValue": 4,
+      "numericUnit": "millisecond",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "guidanceLevel": 1
+    },
+    "errors-in-console": {
+      "id": "errors-in-console",
+      "title": "Browser errors were logged to the console",
+      "description": "Errors logged to the console indicate unresolved problems. They can come from network request failures and other browser concerns. [Learn more about this errors in console diagnostic audit](https://developer.chrome.com/docs/lighthouse/best-practices/errors-in-console/)",
+      "score": 0,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "headings": [
+          {
+            "key": "sourceLocation",
+            "label": "Source",
+            "valueType": "source-location"
+          },
+          {
+            "key": "description",
+            "label": "Description",
+            "valueType": "code"
+          }
+        ],
+        "items": [
+          {
+            "description": "Connecting to 'https://bded8a3c6ae-1-1053047382554.us-central1.run.app/events violates the following Content Security Policy directive: \"connect-src 'self' https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://stats.g.doubleclick.net https://*.doubleclick.net https://*.googleadservices.com https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://tr.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://events.reddit.com https://*.reddit.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com wss://*.zohopublic.com https://static.zohocdn.com https://*.zoho.com wss://*.zoho.com\". The action has been blocked.",
+            "source": "security",
+            "sourceLocation": {
+              "column": 250,
+              "line": 160,
+              "type": "source-location",
+              "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+              "urlProvider": "network"
+            }
+          },
+          {
+            "description": "Connecting to 'https://mpc-pilot-3-s6uit34pua-ew.a.run.app/events violates the following Content Security Policy directive: \"connect-src 'self' https://central.prag.global https://www.termsfeed.com https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.google.com https://stats.g.doubleclick.net https://*.doubleclick.net https://*.googleadservices.com https://challenges.cloudflare.com https://connect.facebook.net https://www.facebook.com https://analytics.tiktok.com https://*.tiktok.com https://sc-static.net https://*.sc-static.net https://*.snapchat.com https://tr.snapchat.com https://px.ads.linkedin.com https://ct.pinterest.com https://analytics.twitter.com https://t.co https://events.reddit.com https://*.reddit.com https://bat.bing.com https://c.bing.com https://*.zohopublic.com wss://*.zohopublic.com https://static.zohocdn.com https://*.zoho.com wss://*.zoho.com\". The action has been blocked.",
+            "source": "security",
+            "sourceLocation": {
+              "column": 250,
+              "line": 160,
+              "type": "source-location",
+              "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+              "urlProvider": "network"
+            }
+          },
+          {
+            "description": "Fetch API cannot load https://bded8a3c6ae-1-1053047382554.us-central1.run.app/events Refused to connect because it violates the document's Content Security Policy.",
+            "source": "javascript",
+            "sourceLocation": {
+              "column": 250,
+              "line": 160,
+              "type": "source-location",
+              "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+              "urlProvider": "network"
+            }
+          },
+          {
+            "description": "Fetch API cannot load https://mpc-pilot-3-s6uit34pua-ew.a.run.app/events Refused to connect because it violates the document's Content Security Policy.",
+            "source": "javascript",
+            "sourceLocation": {
+              "column": 250,
+              "line": 160,
+              "type": "source-location",
+              "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+              "urlProvider": "network"
+            }
+          },
+          {
+            "description": "SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected token '<'\n    at y (https://www.prag.global/_next/static/chunks/2096-d534be6197e1884d.js\n    at https://www.prag.global/_next/static/chunks/2096-d534be6197e1884d.js\n    at ik (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at ug (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at uh (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at ug (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at uh (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at ug (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at uh (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js\n    at ug (https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js",
+            "source": "exception",
+            "sourceLocation": {
+              "column": 0,
+              "line": 0,
+              "type": "source-location",
+              "url": "https://www.prag.global/",
+              "urlProvider": "network"
+            }
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "inspector-issues": {
+      "id": "inspector-issues",
+      "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+      "description": "Issues logged to the `Issues` panel in Chrome Devtools indicate unresolved problems. They can come from network request failures, insufficient security controls, and other browser concerns. Open up the Issues panel in Chrome DevTools for more details on each issue.",
+      "score": 0,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "headings": [
+          {
+            "key": "issueType",
+            "label": "Issue type",
+            "subItemsHeading": {
+              "key": "url",
+              "valueType": "url"
+            },
+            "valueType": "text"
+          }
+        ],
+        "items": [
+          {
+            "issueType": "Content security policy",
+            "subItems": {
+              "items": [
+                {
+                  "url": "https://mpc-pilot-3-s6uit34pua-ew.a.run.app/events"
+                },
+                {
+                  "url": "https://bded8a3c6ae-1-1053047382554.us-central1.run.app/events"
+                }
+              ],
+              "type": "subitems"
+            }
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "color-contrast": {
+      "id": "color-contrast",
+      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+      "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.14/color-contrast).",
+      "score": 0,
+      "scoreDisplayMode": "binary",
+      "details": {
+        "debugData": {
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "key": "node",
+            "label": "Failing Elements",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "valueType": "node"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 1335,
+                "height": 165,
+                "left": 735,
+                "right": 1255,
+                "top": 1170,
+                "width": 520
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-0-SPAN",
+              "nodeLabel": "Power problems damage equipment, disrupt operations, and increase costs.\nWhethe\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,1,P,0,SPAN",
+              "selector": "div.flex > div.flex > p.text-[#787878] > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 1882,
+                      "height": 1114,
+                      "left": 0,
+                      "right": 1335,
+                      "top": 768,
+                      "width": 1335
+                    },
+                    "lhId": "2-1-SECTION",
+                    "nodeLabel": "Trusted across\n36 states\n15+ Years of\nPower Expertise\n50K+\nInstallations\nNation\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,4,SECTION",
+                    "selector": "body.__variable_2ec2aa > div.flex-1 > section.w-full",
+                    "snippet": "<section class=\"w-full bg-white\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 1512,
+                "height": 49,
+                "left": 153,
+                "right": 585,
+                "top": 1463,
+                "width": 432
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-2-SPAN",
+              "nodeLabel": "Stable Power & Protection for your Appliances and Equipment.",
+              "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,0,DIV,0,DIV,1,P,0,SPAN",
+              "selector": "div.rounded-3xl > div.self-stretch > p.self-stretch > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 1589,
+                      "height": 202,
+                      "left": 80,
+                      "right": 658,
+                      "top": 1387,
+                      "width": 578
+                    },
+                    "lhId": "2-3-DIV",
+                    "nodeLabel": "Low, High, or Unstable Voltage?\n\nStable Power & Protection for your Appliances \u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,0,DIV",
+                    "selector": "div.w-full > div.max-w-[1280px] > div.grid > div.rounded-3xl",
+                    "snippet": "<div class=\"rounded-3xl border border-[#888888] px-6 pt-6 pb-5 flex flex-col justify-s\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 1485,
+                "height": 22,
+                "left": 714,
+                "right": 1218,
+                "top": 1463,
+                "width": 504
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-4-SPAN",
+              "nodeLabel": "Keep Your Home or Business Powered Without Interruption.",
+              "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,1,DIV,0,DIV,1,P,0,SPAN",
+              "selector": "div.rounded-3xl > div.self-stretch > p.self-stretch > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 1589,
+                      "height": 202,
+                      "left": 678,
+                      "right": 1255,
+                      "top": 1387,
+                      "width": 578
+                    },
+                    "lhId": "2-5-DIV",
+                    "nodeLabel": "Frequent Power Outages?\n\nKeep Your Home or Business Powered Without Interruptio\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,1,DIV",
+                    "selector": "div.w-full > div.max-w-[1280px] > div.grid > div.rounded-3xl",
+                    "snippet": "<div class=\"rounded-3xl border border-[#888888] px-6 pt-6 pb-5 flex flex-col justify-s\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 1734,
+                "height": 49,
+                "left": 169,
+                "right": 569,
+                "top": 1685,
+                "width": 400
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-6-SPAN",
+              "nodeLabel": "Generate Your Own Power and Achieve Energy Independence.",
+              "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,2,DIV,0,DIV,1,P,0,SPAN",
+              "selector": "div.rounded-3xl > div.self-stretch > p.self-stretch > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 1810,
+                      "height": 202,
+                      "left": 80,
+                      "right": 658,
+                      "top": 1609,
+                      "width": 578
+                    },
+                    "lhId": "2-7-DIV",
+                    "nodeLabel": "Grid or Generator Dependence?\n\nGenerate Your Own Power and Achieve Energy Indep\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,2,DIV",
+                    "selector": "div.w-full > div.max-w-[1280px] > div.grid > div.rounded-3xl",
+                    "snippet": "<div class=\"rounded-3xl border border-[#888888] px-6 pt-6 pb-5 flex flex-col justify-s\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 1734,
+                "height": 49,
+                "left": 719,
+                "right": 1214,
+                "top": 1685,
+                "width": 495
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-8-SPAN",
+              "nodeLabel": "Ensure Dependable Backup Power With High-Performance Battery Systems.",
+              "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,3,DIV,0,DIV,1,P,0,SPAN",
+              "selector": "div.rounded-3xl > div.self-stretch > p.self-stretch > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 1810,
+                      "height": 202,
+                      "left": 678,
+                      "right": 1255,
+                      "top": 1609,
+                      "width": 578
+                    },
+                    "lhId": "2-9-DIV",
+                    "nodeLabel": "Reliable Energy Storage\n\nEnsure Dependable Backup Power With High-Performance B\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,4,SECTION,1,DIV,0,DIV,1,DIV,3,DIV",
+                    "selector": "div.w-full > div.max-w-[1280px] > div.grid > div.rounded-3xl",
+                    "snippet": "<div class=\"rounded-3xl border border-[#888888] px-6 pt-6 pb-5 flex flex-col justify-s\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 2227,
+                "height": 83,
+                "left": 368,
+                "right": 968,
+                "top": 2145,
+                "width": 600
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.22 (foreground color: #787878, background color: #fafafa, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-10-P",
+              "nodeLabel": "We design, supply, and install integrated power solutions that deliver voltage \u2026",
+              "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,0,DIV,2,P",
+              "selector": "section.w-full > div.max-w-[1280px] > div.flex > p.text-[#787878]",
+              "snippet": "<p class=\"text-[#787878] text-[16px] md:text-[20px] font-normal font-['Onest'] leadi\u2026\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 2894,
+                      "height": 1012,
+                      "left": 0,
+                      "right": 1335,
+                      "top": 1882,
+                      "width": 1335
+                    },
+                    "lhId": "2-11-SECTION",
+                    "nodeLabel": "OUR SOLUTIONS\nComplete Power Systems Designed for Nigeria\n\nWe design, supply, a\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,5,SECTION",
+                    "selector": "body.__variable_2ec2aa > div.flex-1 > section.w-full",
+                    "snippet": "<section class=\"w-full bg-[#fafafa] px-4 sm:px-6 md:px-10 lg:px-20 py-12 md:py-20 overflow\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 2740,
+                "height": 76,
+                "left": 105,
+                "right": 420,
+                "top": 2664,
+                "width": 315
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-12-SPAN",
+              "nodeLabel": "Protect your appliances, enjoy stable power, and stay comfortable during outage\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,0,DIV,1,DIV,0,DIV,1,P,2,SPAN",
+              "selector": "div.px-6 > div.flex > p.text-[#787878] > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 2814,
+                      "height": 523,
+                      "left": 80,
+                      "right": 456,
+                      "top": 2291,
+                      "width": 376
+                    },
+                    "lhId": "2-13-DIV",
+                    "nodeLabel": "Residential\n\nVoltage Stabilization, Backup Power, and Solar Solutions for Homes\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,0,DIV",
+                    "selector": "section.w-full > div.max-w-[1280px] > div.grid > div.w-full",
+                    "snippet": "<div class=\"w-full rounded-2xl overflow-hidden flex flex-col bg-white border border-[#\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 2740,
+                "height": 76,
+                "left": 505,
+                "right": 830,
+                "top": 2664,
+                "width": 325
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-14-SPAN",
+              "nodeLabel": "Keep your operations running, protect productivity, and reduce the impact of po\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,1,DIV,1,DIV,0,DIV,1,P,2,SPAN",
+              "selector": "div.px-6 > div.flex > p.text-[#787878] > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 2814,
+                      "height": 523,
+                      "left": 480,
+                      "right": 855,
+                      "top": 2291,
+                      "width": 376
+                    },
+                    "lhId": "2-15-DIV",
+                    "nodeLabel": "Commercial\n\nVoltage Stabilization, Backup Power, and Solar Solutions for Busine\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,1,DIV",
+                    "selector": "section.w-full > div.max-w-[1280px] > div.grid > div.w-full",
+                    "snippet": "<div class=\"w-full rounded-2xl overflow-hidden flex flex-col bg-white border border-[#\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 2740,
+                "height": 76,
+                "left": 904,
+                "right": 1209,
+                "top": 2664,
+                "width": 305
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-16-SPAN",
+              "nodeLabel": "Support critical equipment, maintain operational continuity, and improve energy\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,2,DIV,1,DIV,0,DIV,1,P,2,SPAN",
+              "selector": "div.px-6 > div.flex > p.text-[#787878] > span",
+              "snippet": "<span>",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 2814,
+                      "height": 523,
+                      "left": 879,
+                      "right": 1255,
+                      "top": 2291,
+                      "width": 376
+                    },
+                    "lhId": "2-17-DIV",
+                    "nodeLabel": "Industrial\n\nVoltage Stabilization and Solar Solutions for Industries.\nSupport c\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,5,SECTION,0,DIV,1,DIV,2,DIV",
+                    "selector": "section.w-full > div.max-w-[1280px] > div.grid > div.w-full",
+                    "snippet": "<div class=\"w-full rounded-2xl overflow-hidden flex flex-col bg-white border border-[#\u2026\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6078,
+                "height": 21,
+                "left": 184,
+                "right": 244,
+                "top": 6057,
+                "width": 60
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-18-SPAN",
+              "nodeLabel": "1min read",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,0,A,0,DIV,1,DIV,0,DIV,1,SPAN",
+              "selector": "div.rounded-2xl > div.px-5 > div.flex > span.text-[#787878]",
+              "snippet": "<span class=\"text-[#787878] text-sm font-normal font-['Onest'] leading-normal\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 81,
+                      "right": 457,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-19-DIV",
+                    "nodeLabel": "Inverter\n1min read\nHow to Make Your Inverter Battery Last Longer\n\nLearn seven p\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,0,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6201,
+                "height": 42,
+                "left": 101,
+                "right": 437,
+                "top": 6159,
+                "width": 336
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-20-P",
+              "nodeLabel": "Learn seven practical ways to make your inverter battery last longer, from prop\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,0,A,0,DIV,1,DIV,2,P",
+              "selector": "a.group > div.rounded-2xl > div.px-5 > p.text-[#787878]",
+              "snippet": "<p class=\"text-[#787878] text-[14px] font-normal font-['Onest'] leading-normal line-\u2026\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 81,
+                      "right": 457,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-19-DIV",
+                    "nodeLabel": "Inverter\n1min read\nHow to Make Your Inverter Battery Last Longer\n\nLearn seven p\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,0,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6078,
+                "height": 21,
+                "left": 564,
+                "right": 624,
+                "top": 6057,
+                "width": 60
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-21-SPAN",
+              "nodeLabel": "1min read",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,1,A,0,DIV,1,DIV,0,DIV,1,SPAN",
+              "selector": "div.rounded-2xl > div.px-5 > div.flex > span.text-[#787878]",
+              "snippet": "<span class=\"text-[#787878] text-sm font-normal font-['Onest'] leading-normal\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 479,
+                      "right": 856,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-22-DIV",
+                    "nodeLabel": "Solar\n1min read\n7 Things You Should Know Before Installing a Solar Power System\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,1,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6201,
+                "height": 42,
+                "left": 499,
+                "right": 836,
+                "top": 6159,
+                "width": 336
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-23-P",
+              "nodeLabel": "Planning to install a solar power system? Discover seven important things to co\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,1,A,0,DIV,1,DIV,2,P",
+              "selector": "a.group > div.rounded-2xl > div.px-5 > p.text-[#787878]",
+              "snippet": "<p class=\"text-[#787878] text-[14px] font-normal font-['Onest'] leading-normal line-\u2026\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 479,
+                      "right": 856,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-22-DIV",
+                    "nodeLabel": "Solar\n1min read\n7 Things You Should Know Before Installing a Solar Power System\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,1,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6078,
+                "height": 21,
+                "left": 989,
+                "right": 1049,
+                "top": 6057,
+                "width": 60
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-24-SPAN",
+              "nodeLabel": "1min read",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,2,A,0,DIV,1,DIV,0,DIV,1,SPAN",
+              "selector": "div.rounded-2xl > div.px-5 > div.flex > span.text-[#787878]",
+              "snippet": "<span class=\"text-[#787878] text-sm font-normal font-['Onest'] leading-normal\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 878,
+                      "right": 1254,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-25-DIV",
+                    "nodeLabel": "Stabilizer\n1min read\nCan a Voltage Stabilizer Help Your Appliances Last Longer?\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,2,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          },
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 6201,
+                "height": 42,
+                "left": 898,
+                "right": 1234,
+                "top": 6159,
+                "width": 336
+              },
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.41 (foreground color: #787878, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "lhId": "2-26-P",
+              "nodeLabel": "Unstable voltage can cause premature damage to electrical appliances and equipm\u2026",
+              "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,2,A,0,DIV,1,DIV,2,P",
+              "selector": "a.group > div.rounded-2xl > div.px-5 > p.text-[#787878]",
+              "snippet": "<p class=\"text-[#787878] text-[14px] font-normal font-['Onest'] leading-normal line-\u2026\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6254,
+                      "height": 220,
+                      "left": 878,
+                      "right": 1254,
+                      "top": 6034,
+                      "width": 376
+                    },
+                    "lhId": "2-25-DIV",
+                    "nodeLabel": "Stabilizer\n1min read\nCan a Voltage Stabilizer Help Your Appliances Last Longer?\u2026",
+                    "path": "1,HTML,1,BODY,4,DIV,8,SECTION,0,DIV,1,DIV,2,A,0,DIV,1,DIV",
+                    "selector": "div.grid > a.group > div.rounded-2xl > div.px-5",
+                    "snippet": "<div class=\"px-5 py-5 bg-white flex flex-col gap-3 flex-1\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "link-text": {
+      "id": "link-text",
+      "title": "Links do not have descriptive text",
+      "description": "Descriptive link text helps search engines understand your content. [Learn how to make links more accessible](https://developer.chrome.com/docs/lighthouse/seo/link-text/).",
+      "score": 0,
+      "scoreDisplayMode": "binary",
+      "displayValue": "3 links found",
+      "details": {
+        "headings": [
+          {
+            "key": "href",
+            "label": "Link destination",
+            "valueType": "url"
+          },
+          {
+            "key": "text",
+            "label": "Link Text",
+            "valueType": "text"
+          }
+        ],
+        "items": [
+          {
+            "href": "https://www.prag.global/solutions/residential",
+            "text": "Learn more",
+            "textLang": "en"
+          },
+          {
+            "href": "https://www.prag.global/solutions/commercial",
+            "text": "Learn more",
+            "textLang": "en"
+          },
+          {
+            "href": "https://www.prag.global/solutions/industrial",
+            "text": "Learn more",
+            "textLang": "en"
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "identical-links-same-purpose": {
+      "id": "identical-links-same-purpose",
+      "title": "Identical links have the same purpose.",
+      "description": "Links with the same destination should have the same description, to help users understand the link's purpose and decide whether to follow it. [Learn more about identical links](https://dequeuniversity.com/rules/axe/4.14/identical-links-same-purpose).",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "details": {
+        "debugData": {
+          "impact": "minor",
+          "tags": [
+            "cat.semantics",
+            "wcag2aaa",
+            "wcag249"
+          ],
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "key": "node",
+            "label": "Failing Elements",
+            "subItemsHeading": {
+              "key": "relatedNode",
+              "valueType": "node"
+            },
+            "valueType": "node"
+          }
+        ],
+        "items": [
+          {
+            "node": {
+              "boundingRect": {
+                "bottom": 635,
+                "height": 48,
+                "left": 80,
+                "right": 352,
+                "top": 587,
+                "width": 272
+              },
+              "explanation": "Fix all of the following:\n  Check that links have the same purpose, or are intentionally ambiguous.",
+              "lhId": "2-29-A",
+              "nodeLabel": "Get a Free Power Assessment",
+              "path": "1,HTML,1,BODY,4,DIV,3,SECTION,4,DIV,1,DIV,0,A",
+              "selector": "section.relative > div.relative > div.w-full > a.flex-1",
+              "snippet": "<a class=\"flex-1 sm:flex-none w-full sm:w-auto flex items-center justify-center px-6\u2026\" href=\"/free-power-assessment\">",
+              "type": "node"
+            },
+            "subItems": {
+              "items": [
+                {
+                  "relatedNode": {
+                    "boundingRect": {
+                      "bottom": 6665,
+                      "height": 48,
+                      "left": 432,
+                      "right": 704,
+                      "top": 6617,
+                      "width": 272
+                    },
+                    "lhId": "2-30-A",
+                    "nodeLabel": "Get a Free Power Assessment",
+                    "path": "1,HTML,1,BODY,4,DIV,11,FOOTER,0,SECTION,0,DIV,2,DIV,0,A",
+                    "selector": "section.bg-[#f1f2f3] > div.mx-auto > div.mt-2 > a.w-full",
+                    "snippet": "<a class=\"w-full rounded-full bg-[#0166A5] px-6 py-3 text-center text-[16px] font-se\u2026\" href=\"/power-calculator\">",
+                    "type": "node"
+                  }
+                }
+              ],
+              "type": "subitems"
+            }
+          }
+        ],
+        "type": "table"
+      }
+    },
+    "unused-javascript": {
+      "id": "unused-javascript",
+      "title": "Reduce unused JavaScript",
+      "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/).",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 232\u00a0KiB",
+      "details": {
+        "debugData": {
+          "metricSavings": {
+            "FCP": 0,
+            "LCP": 0
+          },
+          "type": "debugdata"
+        },
+        "headings": [
+          {
+            "key": "url",
+            "label": "URL",
+            "subItemsHeading": {
+              "key": "source",
+              "valueType": "code"
+            },
+            "valueType": "url"
+          },
+          {
+            "key": "totalBytes",
+            "label": "Transfer Size",
+            "subItemsHeading": {
+              "key": "sourceBytes"
+            },
+            "valueType": "bytes"
+          },
+          {
+            "key": "wastedBytes",
+            "label": "Est Savings",
+            "subItemsHeading": {
+              "key": "sourceWastedBytes"
+            },
+            "valueType": "bytes"
+          }
+        ],
+        "items": [
+          {
+            "totalBytes": 196723,
+            "url": "https://www.googletagmanager.com/gtag/js",
+            "wastedBytes": 78469,
+            "wastedPercent": 39.88803640156227
+          },
+          {
+            "totalBytes": 166854,
+            "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+            "wastedBytes": 49524,
+            "wastedPercent": 29.681257512997007
+          },
+          {
+            "totalBytes": 101832,
+            "url": "https://connect.facebook.net/en_US/fbevents.js",
+            "wastedBytes": 34778,
+            "wastedPercent": 34.15239329275151
+          },
+          {
+            "totalBytes": 64023,
+            "url": "https://www.prag.global/_next/static/chunks/4bd1b696-c2f6e0877b6c10aa.js",
+            "wastedBytes": 28008,
+            "wastedPercent": 43.74752958246816
+          },
+          {
+            "totalBytes": 60377,
+            "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+            "wastedBytes": 24226,
+            "wastedPercent": 40.12487395563238
+          },
+          {
+            "totalBytes": 41265,
+            "url": "https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/js/float~modern.QxCV0TkHYSI7Ciu7COFqJ_lcdVIxw__BxbMjQKahH50rDl2U10TmtuQyt0XzFpJX.js",
+            "wastedBytes": 22449,
+            "wastedPercent": 54.403069720298284
+          }
+        ],
+        "overallSavingsBytes": 237454,
+        "overallSavingsMs": 0,
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "type": "opportunity"
+      },
+      "numericValue": 0,
+      "numericUnit": "millisecond",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "guidanceLevel": 1
+    },
+    "long-tasks": {
+      "id": "long-tasks",
+      "title": "Avoid long main-thread tasks",
+      "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)",
+      "score": 1,
+      "scoreDisplayMode": "informative",
+      "displayValue": "2 long tasks found",
+      "details": {
+        "debugData": {
+          "tasks": [
+            {
+              "duration": 107,
+              "other": 107,
+              "scriptEvaluation": 0,
+              "startTime": 1772.5,
+              "urlIndex": 0
+            },
+            {
+              "duration": 55,
+              "other": 55,
+              "scriptEvaluation": 0,
+              "startTime": 1031,
+              "urlIndex": 1
+            }
+          ],
+          "type": "debugdata",
+          "urls": [
+            "https://connect.facebook.net/signals/config/[public-id-omitted]",
+            "https://www.googletagmanager.com/gtag/js"
+          ]
+        },
+        "headings": [
+          {
+            "key": "url",
+            "label": "URL",
+            "valueType": "url"
+          },
+          {
+            "granularity": 1,
+            "key": "startTime",
+            "label": "Start Time",
+            "valueType": "ms"
+          },
+          {
+            "granularity": 1,
+            "key": "duration",
+            "label": "Duration",
+            "valueType": "ms"
+          }
+        ],
+        "items": [
+          {
+            "duration": 107,
+            "startTime": 1772.5363206273296,
+            "url": "https://connect.facebook.net/signals/config/[public-id-omitted]"
+          },
+          {
+            "duration": 55,
+            "startTime": 1031.0340973488169,
+            "url": "https://www.googletagmanager.com/gtag/js"
+          }
+        ],
+        "skipSumming": [
+          "startTime"
+        ],
+        "sortedBy": [
+          "duration"
+        ],
+        "type": "table"
+      },
+      "metricSavings": {
+        "TBT": 50
+      },
+      "guidanceLevel": 1
+    },
+    "render-blocking-insight": {
+      "id": "render-blocking-insight",
+      "title": "Render-blocking requests",
+      "description": "Requests are blocking the page\u2019s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
+      "score": 0,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 40\u00a0ms",
+      "details": {
+        "headings": [
+          {
+            "key": "url",
+            "label": "URL",
+            "valueType": "url"
+          },
+          {
+            "key": "totalBytes",
+            "label": "Transfer Size",
+            "valueType": "bytes"
+          },
+          {
+            "key": "wastedMs",
+            "label": "Duration",
+            "valueType": "timespanMs"
+          }
+        ],
+        "items": [
+          {
+            "totalBytes": 19041,
+            "url": "https://www.prag.global/_next/static/css/c502df050090acaf.css",
+            "wastedMs": 54
+          }
+        ],
+        "type": "table"
+      },
+      "numericValue": 43,
+      "numericUnit": "millisecond",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 50
+      },
+      "guidanceLevel": 3
+    },
+    "cache-insight": {
+      "id": "cache-insight",
+      "title": "Use efficient cache lifetimes",
+      "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache).",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 308\u00a0KiB",
+      "details": {
+        "debugData": {
+          "type": "debugdata",
+          "wastedBytes": 315537.3833333333
+        },
+        "headings": [
+          {
+            "key": "url",
+            "label": "Request",
+            "valueType": "url"
+          },
+          {
+            "displayUnit": "duration",
+            "key": "cacheLifetimeMs",
+            "label": "Cache TTL",
+            "valueType": "ms"
+          },
+          {
+            "displayUnit": "kb",
+            "granularity": 1,
+            "key": "totalBytes",
+            "label": "Transfer Size",
+            "valueType": "bytes"
+          }
+        ],
+        "items": [
+          {
+            "cacheLifetimeMs": 1200000,
+            "totalBytes": 171288,
+            "url": "https://connect.facebook.net/signals/config/[public-id-omitted]",
+            "wastedBytes": 151304.4
+          },
+          {
+            "cacheLifetimeMs": 1200000,
+            "totalBytes": 105883,
+            "url": "https://connect.facebook.net/en_US/fbevents.js",
+            "wastedBytes": 93529.98333333334
+          },
+          {
+            "cacheLifetimeMs": 0,
+            "totalBytes": 68631,
+            "url": "https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent-code.js",
+            "wastedBytes": 68631
+          },
+          {
+            "cacheLifetimeMs": 0,
+            "totalBytes": 1616,
+            "url": "https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js",
+            "wastedBytes": 1616
+          },
+          {
+            "cacheLifetimeMs": 0,
+            "totalBytes": 456,
+            "url": "https://www.facebook.com/tr/",
+            "wastedBytes": 456
+          }
+        ],
+        "skipSumming": [
+          "cacheLifetimeMs"
+        ],
+        "sortedBy": [
+          "wastedBytes"
+        ],
+        "type": "table"
+      },
+      "numericValue": 315537.3833333333,
+      "numericUnit": "byte",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "guidanceLevel": 3
+    },
+    "legacy-javascript-insight": {
+      "id": "legacy-javascript-insight",
+      "title": "Legacy JavaScript",
+      "description": "Polyfills and transforms enable older browsers to use new JavaScript features. However, many aren\u2019t necessary for modern browsers. Consider modifying your JavaScript build process to not transpile [Baseline](https://web.dev/articles/baseline-and-polyfills) features, unless you know you must support older browsers. [Learn why most sites can deploy ES6+ code without transpiling](https://developer.chrome.com/docs/performance/insights/legacy-javascript).",
+      "score": 0.5,
+      "scoreDisplayMode": "metricSavings",
+      "displayValue": "Est savings of 23\u00a0KiB",
+      "details": {
+        "debugData": {
+          "type": "debugdata",
+          "wastedBytes": 23976
+        },
+        "headings": [
+          {
+            "key": "url",
+            "label": "URL",
+            "subItemsHeading": {
+              "key": "location",
+              "valueType": "source-location"
+            },
+            "valueType": "url"
+          },
+          {
+            "key": null,
+            "subItemsHeading": {
+              "key": "signal"
+            },
+            "valueType": "code"
+          },
+          {
+            "key": "wastedBytes",
+            "label": "Wasted bytes",
+            "valueType": "bytes"
+          }
+        ],
+        "items": [
+          {
+            "subItems": {
+              "items": [
+                {
+                  "location": {
+                    "column": 28766,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.at"
+                },
+                {
+                  "location": {
+                    "column": 28154,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.flat"
+                },
+                {
+                  "location": {
+                    "column": 28267,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.flatMap"
+                },
+                {
+                  "location": {
+                    "column": 28643,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Object.fromEntries"
+                },
+                {
+                  "location": {
+                    "column": 28901,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Object.hasOwn"
+                },
+                {
+                  "location": {
+                    "column": 27896,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "String.prototype.trimEnd"
+                },
+                {
+                  "location": {
+                    "column": 27811,
+                    "line": 31,
+                    "type": "source-location",
+                    "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "String.prototype.trimStart"
+                }
+              ],
+              "type": "subitems"
+            },
+            "url": "https://www.prag.global/_next/static/chunks/3794-2e9a96903ffcea72.js",
+            "wastedBytes": 12647
+          },
+          {
+            "subItems": {
+              "items": [
+                {
+                  "location": {
+                    "column": 5681,
+                    "line": 23,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "@babel/plugin-transform-classes"
+                },
+                {
+                  "location": {
+                    "column": 2819,
+                    "line": 23,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "@babel/plugin-transform-regenerator"
+                },
+                {
+                  "location": {
+                    "column": 5289,
+                    "line": 23,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "@babel/plugin-transform-spread"
+                },
+                {
+                  "location": {
+                    "column": 8838,
+                    "line": 331,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.from"
+                },
+                {
+                  "location": {
+                    "column": 2722,
+                    "line": 331,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.filter"
+                },
+                {
+                  "location": {
+                    "column": 21490,
+                    "line": 331,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.find"
+                },
+                {
+                  "location": {
+                    "column": 2905,
+                    "line": 331,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "Array.prototype.map"
+                },
+                {
+                  "location": {
+                    "column": 6104,
+                    "line": 331,
+                    "type": "source-location",
+                    "url": "https://connect.facebook.net/en_US/fbevents.js",
+                    "urlProvider": "network"
+                  },
+                  "signal": "String.prototype.startsWith"
+                }
+              ],
+              "type": "subitems"
+            },
+            "url": "https://connect.facebook.net/en_US/fbevents.js",
+            "wastedBytes": 11329
+          }
+        ],
+        "type": "table"
+      },
+      "numericValue": 23976,
+      "numericUnit": "byte",
+      "metricSavings": {
+        "LCP": 0,
+        "FCP": 0
+      },
+      "guidanceLevel": 2
+    },
+    "lcp-discovery-insight": {
+      "id": "lcp-discovery-insight",
+      "title": "LCP request discovery",
+      "description": "[Optimize LCP](https://developer.chrome.com/docs/performance/insights/lcp-discovery) by making the LCP image discoverable from the HTML immediately, and avoiding lazy-loading",
+      "score": 0,
+      "scoreDisplayMode": "numeric",
+      "details": {
+        "items": [
+          {
+            "items": {
+              "eagerlyLoaded": {
+                "label": "LCP resources shouldn\u2019t use loading=lazy",
+                "value": true
+              },
+              "priorityHinted": {
+                "label": "fetchpriority=high should be applied to the image preload request",
+                "value": false
+              },
+              "requestDiscoverable": {
+                "label": "Request is discoverable in initial document",
+                "value": true
+              }
+            },
+            "type": "checklist"
+          },
+          {
+            "boundingRect": {
+              "bottom": 768,
+              "height": 704,
+              "left": 0,
+              "right": 1335,
+              "top": 64,
+              "width": 1335
+            },
+            "lhId": "page-0-IMG",
+            "nodeLabel": "div.flex-1 > section.relative > div.absolute > img.object-cover",
+            "path": "1,HTML,1,BODY,4,DIV,3,SECTION,2,DIV,0,IMG",
+            "selector": "div.flex-1 > section.relative > div.absolute > img.object-cover",
+            "snippet": "<img alt=\"\" decoding=\"async\" data-nimg=\"fill\" class=\"object-cover\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" sizes=\"100vw\" srcset=\"/_next/image?url=https%3A%2F%2Fcentral.prag.global%2Fwp-content%2Fuploads%\u2026\" src=\"https://www.prag.global/_next/image\">",
+            "type": "node"
+          }
+        ],
+        "type": "list"
+      },
+      "numericValue": 0,
+      "numericUnit": "millisecond",
+      "metricSavings": {
+        "LCP": 0
+      },
+      "guidanceLevel": 3
+    },
+    "network-dependency-tree-insight": {
+      "id": "network-dependency-tree-insight",
+      "title": "Network dependency tree",
+      "description": "[Avoid chaining critical requests](https://developer.chrome.com/docs/performance/insights/network-dependency-tree) by reducing the length of chains, reducing the download size of resources, or deferring the download of unnecessary resources to improve page load",
+      "score": 0,
+      "scoreDisplayMode": "numeric",
+      "details": {
+        "items": [
+          {
+            "type": "list-section",
+            "value": {
+              "chains": {
+                "04EB32297D2CF41D03EB0B04F9F5EBD6": {
+                  "children": {
+                    "31773.8": {
+                      "children": {},
+                      "isLongest": true,
+                      "navStartToEndTime": 541,
+                      "transferSize": 19041,
+                      "url": "https://www.prag.global/_next/static/css/c502df050090acaf.css"
+                    }
+                  },
+                  "isLongest": true,
+                  "navStartToEndTime": 431,
+                  "transferSize": 29411,
+                  "url": "https://www.prag.global/"
+                }
+              },
+              "longestChain": {
+                "duration": 541
+              },
+              "type": "network-tree"
+            }
+          },
+          {
+            "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+            "title": "Preconnected origins",
+            "type": "list-section",
+            "value": {
+              "headings": [
+                {
+                  "key": "origin",
+                  "label": "Origin",
+                  "subItemsHeading": {
+                    "key": "warning"
+                  },
+                  "valueType": "text"
+                },
+                {
+                  "key": "source",
+                  "label": "Source",
+                  "valueType": "node"
+                }
+              ],
+              "items": [
+                {
+                  "origin": "https://central.prag.global/",
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-1-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,24,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://central.prag.global\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "origin": "https://www.googletagmanager.com/",
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-2-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,26,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://www.googletagmanager.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-3-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,55,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://static.zohocdn.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-4-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,56,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://static.zohocdn.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-5-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,57,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://us4-files.zohopublic.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-6-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,58,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://salesiq.zohopublic.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-7-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,59,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://salesiq.zoho.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-8-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,60,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://salesiq.zohopublic.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                },
+                {
+                  "source": {
+                    "boundingRect": {
+                      "bottom": 0,
+                      "height": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0,
+                      "width": 0
+                    },
+                    "lhId": "page-9-LINK",
+                    "nodeLabel": "head > link",
+                    "path": "1,HTML,0,HEAD,61,LINK",
+                    "selector": "head > link",
+                    "snippet": "<link rel=\"preconnect\" href=\"https://static.zohocdn.com\">",
+                    "type": "node"
+                  },
+                  "subItems": {
+                    "items": [
+                      {
+                        "warning": "Unused preconnect. Only use `preconnect` for origins that the page is likely to request."
+                      }
+                    ],
+                    "type": "subitems"
+                  }
+                }
+              ],
+              "type": "table"
+            }
+          },
+          {
+            "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+            "title": "Preconnect candidates",
+            "type": "list-section",
+            "value": {
+              "type": "text",
+              "value": "No additional origins are good candidates for preconnecting"
+            }
+          }
+        ],
+        "type": "list"
+      },
+      "warnings": [
+        "More than 4 `preconnect` connections were found. These should be used sparingly and only to the most important origins."
+      ],
+      "metricSavings": {
+        "LCP": 0
+      },
+      "guidanceLevel": 1
+    }
+  },
+  "limitations": "One initial homepage load per device. Not a full-site console or interaction audit. Query strings, fragments and public pixel IDs omitted. Field metrics are recorded separately."
+}

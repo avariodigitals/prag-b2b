@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-21T09:25:05.674617+00:00",
+  "scope": "Local isolated Next.js browser fixture; not live website clearance",
+  "old_handling": "Browser reproduced SyntaxError: Failed to execute appendChild on Node: Unexpected token <",
+  "new_handling": {
+    "inline_sequence_steps": 3,
+    "expected_inline_steps": 3,
+    "external_script_executions": 1,
+    "new_path_runtime_exceptions": 0,
+    "result": "PASS"
+  },
+  "fixture_notes": "The intentionally failing old embed runs in an isolated iframe and its expected exception is captured. New-path exceptions are monitored separately. No production analytics scripts, account data or settings are used.",
+  "regression_tests": {
+    "passed": 32,
+    "failed": 0
+  },
+  "production_builds": {
+    "corporate": "passed",
+    "shop": "passed"
+  },
+  "deployment_performed": false,
+  "source_sha256": {
+    "lib/adminScripts.ts": "3ac5e2f17fbc96812fb2096a8a8ab2c2458d4cf4dbe6550ae41047b85820a812",
+    "components/AdminScripts.tsx": "08e9af7c9d138742c3e23d8f46d630e9605ee84228d6fda3e067e6d2ac4c2d2a"
+  }
+}

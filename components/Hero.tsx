@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Image from 'next/image';
+import Image, { getImageProps } from 'next/image';
 import { SentenceText } from '@/lib/sentenceText';
 import { findB2BPage, findVisibleSectionsByType, getB2BPublicContent } from '@/lib/b2bContent';
 
@@ -37,33 +37,29 @@ async function getHeroContent() {
 export default async function Hero() {
   const hero = await getHeroContent();
   const titleLines = hero.title.replace(/\r\n/g, '\n').split('\n');
+  const { props: mobileImageProps } = getImageProps({
+    src: hero.mobileImage,
+    alt: '',
+    fill: true,
+    sizes: '100vw',
+  });
 
   return (
     <section className="relative overflow-hidden w-full min-h-[420px] md:min-h-[704px] flex flex-col justify-center items-center md:items-start text-center md:text-left px-4 sm:px-6 md:px-20 pt-[150px] md:pt-[100px] pb-10">
-      <div className="absolute inset-x-0 top-0 h-full md:hidden" aria-hidden="true">
-        <Image
-          src={hero.mobileImage}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-          style={{ objectPosition: 'center bottom' }}
-        />
-      </div>
-      <div className="absolute inset-x-0 top-0 h-full bg-black/40 md:hidden" aria-hidden="true" />
-
-      <div className="absolute inset-0 hidden md:block" aria-hidden="true">
+      {/* One picture lets the browser select a single optimised hero asset. */}
+      <picture className="absolute inset-0">
+        <source media="(max-width: 767px)" srcSet={mobileImageProps.srcSet} sizes={mobileImageProps.sizes} />
         <Image
           src={hero.image}
           alt=""
           fill
-          priority
+          loading="eager"
+          fetchPriority="high"
           sizes="100vw"
-          className="object-cover"
-          style={{ objectPosition: 'right center' }}
+          className="object-cover object-[center_bottom] md:object-[right_center]"
         />
-      </div>
+      </picture>
+      <div className="absolute inset-x-0 top-0 h-full bg-black/40 md:hidden" aria-hidden="true" />
 
       <div
         className="absolute inset-0 hidden md:block"

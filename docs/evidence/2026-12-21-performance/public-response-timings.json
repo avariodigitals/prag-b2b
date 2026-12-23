@@ -1,0 +1,163 @@
+{
+  "captured_at_utc": "2026-12-21T09:48:22.226795+00:00",
+  "method": "Three independent curl GETs per public homepage from this workstation; no cookies or authenticated session.",
+  "limitations": [
+    "Not a mobile emulation or real-user p75 measurement.",
+    "TTFB includes DNS, connection and TLS. Response wait subtracts pretransfer but still includes network latency.",
+    "These samples do not isolate server CPU or origin execution and cannot replace the field baseline."
+  ],
+  "pages": [
+    {
+      "url": "https://www.prag.global/",
+      "samples": [
+        {
+          "run": 1,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 237723,
+          "timing_seconds": {
+            "time_namelookup": 0.337033,
+            "time_connect": 0.338285,
+            "time_appconnect": 0.738272,
+            "time_pretransfer": 0.740052,
+            "time_starttransfer": 2.691821,
+            "time_total": 2.792619
+          },
+          "response_wait_seconds": 1.951769,
+          "headers": {
+            "age": "94",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "HIT"
+          }
+        },
+        {
+          "run": 2,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 237723,
+          "timing_seconds": {
+            "time_namelookup": 0.001761,
+            "time_connect": 0.002602,
+            "time_appconnect": 0.31838,
+            "time_pretransfer": 0.318497,
+            "time_starttransfer": 0.70633,
+            "time_total": 0.86669
+          },
+          "response_wait_seconds": 0.387833,
+          "headers": {
+            "age": "95",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "HIT"
+          }
+        },
+        {
+          "run": 3,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 237723,
+          "timing_seconds": {
+            "time_namelookup": 0.002682,
+            "time_connect": 0.004353,
+            "time_appconnect": 0.397052,
+            "time_pretransfer": 0.397182,
+            "time_starttransfer": 0.741244,
+            "time_total": 1.727419
+          },
+          "response_wait_seconds": 0.344062,
+          "headers": {
+            "age": "96",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "HIT"
+          }
+        }
+      ],
+      "median_ttfb_seconds": 0.741244,
+      "median_response_wait_seconds": 0.387833
+    },
+    {
+      "url": "https://shop.prag.global/",
+      "samples": [
+        {
+          "run": 1,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 221952,
+          "timing_seconds": {
+            "time_namelookup": 0.31738,
+            "time_connect": 0.318801,
+            "time_appconnect": 0.67461,
+            "time_pretransfer": 0.674724,
+            "time_starttransfer": 1.120411,
+            "time_total": 1.241942
+          },
+          "response_wait_seconds": 0.445687,
+          "headers": {
+            "age": "94",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "STALE"
+          }
+        },
+        {
+          "run": 2,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 221952,
+          "timing_seconds": {
+            "time_namelookup": 0.002562,
+            "time_connect": 0.003452,
+            "time_appconnect": 0.323842,
+            "time_pretransfer": 0.324127,
+            "time_starttransfer": 0.616283,
+            "time_total": 0.696855
+          },
+          "response_wait_seconds": 0.292156,
+          "headers": {
+            "age": "95",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "STALE"
+          }
+        },
+        {
+          "run": 3,
+          "success": true,
+          "status": 200,
+          "redirects": 0,
+          "bytes": 221952,
+          "timing_seconds": {
+            "time_namelookup": 0.001882,
+            "time_connect": 0.003071,
+            "time_appconnect": 0.314328,
+            "time_pretransfer": 0.314398,
+            "time_starttransfer": 0.722356,
+            "time_total": 0.7927
+          },
+          "response_wait_seconds": 0.407958,
+          "headers": {
+            "age": "0",
+            "cache-control": "public, max-age=0, must-revalidate",
+            "content-type": "text/html; charset=utf-8",
+            "server": "Vercel",
+            "x-vercel-cache": "HIT"
+          }
+        }
+      ],
+      "median_ttfb_seconds": 0.722356,
+      "median_response_wait_seconds": 0.407958
+    }
+  ]
+}

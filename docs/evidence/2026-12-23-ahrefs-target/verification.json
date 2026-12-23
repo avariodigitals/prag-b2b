@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-23",
+  "source": {
+    "type": "user-pasted Ahrefs row",
+    "referring_page": "https://adventureflow.us/european-dating-app/",
+    "target_url": "https://prag.global/browse-dating-sites-without-signing-up/",
+    "anchor_context": "Link to PRAG homepage within unrelated dating-app text"
+  },
+  "before": {
+    "present_in_retired_url_manifest": false,
+    "live_http_status": null,
+    "live_check": "GET attempts from this environment returned transport errors; no public response status was observed"
+  },
+  "local_change": {
+    "policy": "exact-path 410 Gone",
+    "destination_redirect": null,
+    "scope": "Only /browse-dating-sites-without-signing-up, with or without trailing slash; query strings do not change the 410 result",
+    "campaign_routes_changed": false
+  },
+  "local_after": {
+    "production_build": "PASS (Next.js 16.4.6)",
+    "middleware_test": "PASS",
+    "cases": [
+      { "path_form": "no trailing slash", "query": "none", "expected_status": 410 },
+      { "path_form": "trailing slash", "query": "none", "expected_status": 410 },
+      { "path_form": "no trailing slash", "query": "utm_source=legacy", "expected_status": 410 },
+      { "path_form": "trailing slash", "query": "utm_source=legacy", "expected_status": 410 }
+    ]
+  },
+  "release": "not deployed; public after-check pending"
+}

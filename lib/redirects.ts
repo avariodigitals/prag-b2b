@@ -210,6 +210,7 @@ export const LEGACY_REDIRECTS: RedirectEntry[] = [
  * Handled by middleware.ts.
  */
 export const RETIRED_URLS: ReadonlySet<string> = new Set([
+  '/browse-dating-sites-without-signing-up',
   '/product-category/sales',
   '/product-category/uncategorized',
   '/product-category/accessories',

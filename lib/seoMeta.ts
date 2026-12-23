@@ -556,6 +556,13 @@ export const CATEGORY_DISPLAY: Record<string, { name: string; h1: string }> = {
 
 // ─── Metadata resolution helpers ────────────────────────────────────────────
 
+// CMS template variables are not resolved by this frontend. Prefer the next
+// metadata source when a value still contains a template placeholder.
+function resolvedSeoText(value?: string): string {
+  const text = value?.trim() || '';
+  return /%%[^%]+%%/.test(text) ? '' : text;
+}
+
 /**
  * Resolve SEO for a static route (one of the 26 priority pages).
  * Resolution: admin override → approved route config → safe fallback.
@@ -663,13 +670,13 @@ export function resolveKcArticleSeo(
   const fallbackDescription = cleanExcerpt.slice(0, 160) || '';
 
   // Yoast is secondary source (only if admin override doesn't exist)
-  const yoastTitle = yoastMeta?.seo_title?.trim() || '';
-  const yoastDesc = yoastMeta?.meta_description?.trim() || '';
+  const yoastTitle = resolvedSeoText(yoastMeta?.seo_title);
+  const yoastDesc = resolvedSeoText(yoastMeta?.meta_description);
 
-  const title = adminOverride?.seoTitle?.trim() || yoastTitle || articleTitle;
-  const description = adminOverride?.seoDescription?.trim() || yoastDesc || fallbackDescription;
-  const ogTitle = adminOverride?.ogTitle?.trim() || title;
-  const ogDescription = adminOverride?.ogDescription?.trim() || description;
+  const title = resolvedSeoText(adminOverride?.seoTitle) || yoastTitle || articleTitle;
+  const description = resolvedSeoText(adminOverride?.seoDescription) || yoastDesc || fallbackDescription;
+  const ogTitle = resolvedSeoText(adminOverride?.ogTitle) || title;
+  const ogDescription = resolvedSeoText(adminOverride?.ogDescription) || description;
   const ogImage = adminOverride?.ogImage?.trim() || imageUrl;
 
   return { title, description, ogTitle, ogDescription, canonical, ogImage };
@@ -777,10 +784,11 @@ export function buildProductJsonLd(opts: {
   if (opts.sku) product.sku = opts.sku;
 
   // Offer only when valid pricing exists
-  if (opts.price && opts.price !== '0' && opts.price !== '') {
+  const price = opts.price?.trim();
+  if (price && /^\d+(?:\.\d+)?$/.test(price) && Number.isFinite(Number(price)) && Number(price) > 0) {
     const offer: Record<string, unknown> = {
       '@type': 'Offer',
-      price: opts.price,
+      price,
       priceCurrency: opts.currency || 'NGN',
       url: opts.url,
     };
@@ -790,7 +798,8 @@ export function buildProductJsonLd(opts: {
         outofstock: 'https://schema.org/OutOfStock',
         onbackorder: 'https://schema.org/BackOrder',
       };
-      offer.availability = availabilityMap[opts.availability] || 'https://schema.org/InStock';
+      const availability = availabilityMap[opts.availability];
+      if (availability) offer.availability = availability;
     }
     product.offers = offer;
   }

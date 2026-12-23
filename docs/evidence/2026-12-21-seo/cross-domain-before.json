@@ -1,0 +1,533 @@
+{
+  "observed_at_utc": "2026-12-21T09:57:33.249607+00:00",
+  "scope": "Shop versions of product paths in the captured main sitemap. Public server-rendered canonicals only; no JavaScript, sessions, product edits or Google-selected-canonical check.",
+  "summary": {
+    "products": 49,
+    "matching_main_canonical": 33,
+    "shop_200": 40,
+    "transport_errors": 9
+  },
+  "products": [
+    {
+      "shop_url": "https://shop.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/servo-voltage-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/servo-voltage-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/540w-mono-panel",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-panels/540w-mono-panel",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "shop_status": null,
+      "shop_canonicals": [],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "matches_main": false,
+      "robots": "",
+      "transport_error": "timeout"
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v",
+      "shop_status": 200,
+      "shop_canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "main_expected_canonical_from_baseline": "https://www.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v",
+      "matches_main": true,
+      "robots": "",
+      "transport_error": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": "Visible Google PageSpeed report and saved screenshot",
+  "report_url": "https://pagespeed.web.dev/analysis/https-www-prag-global/oeryn278qcie3v7d61uiil?form_factor=mobile",
+  "report_display_time": "2026-12-20 23:27:17 GMT+1",
+  "scope": "origin",
+  "origin": "https://www.prag.global",
+  "device": "mobile",
+  "period": "Latest 28-day period, as displayed; exact collection dates not captured",
+  "assessment": "Failed",
+  "percentile": 75,
+  "metrics": {
+    "LCP_ms": 3500,
+    "INP_ms": 139,
+    "CLS": 0,
+    "FCP_ms": 3000,
+    "TTFB_ms": 1800
+  },
+  "provenance": "Transcribed from public report; field values are rounded as displayed, not a fresh CrUX API export."
+}

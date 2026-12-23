@@ -66,12 +66,16 @@ async function getHomepageSolutionsContent() {
 
   const cards = SOLUTIONS.map((fallback, index) => {
     const section = solutionSections[index];
+    const title = section?.summary?.trim() || section?.title?.trim() || fallback.title;
+    const configuredLabel = section?.ctaLabel?.trim() || '';
     return {
       image: section?.imageUrl?.trim() || fallback.image,
-      title: section?.summary?.trim() || section?.title?.trim() || fallback.title,
+      title,
       desc: section?.content?.trim() || fallback.desc,
       href: section?.ctaHref?.trim() || fallback.href,
-      ctaLabel: section?.ctaLabel?.trim() || 'Learn more',
+      ctaLabel: !configuredLabel || /^learn\s+more[.!]?$/i.test(configuredLabel)
+        ? `Explore ${title} Solutions`
+        : configuredLabel,
     };
   });
 
@@ -105,7 +109,7 @@ export default async function SolutionsSection() {
           <h2 className="text-black text-[28px] sm:text-[34px] md:text-[48px] font-bold font-['Onest'] leading-[1.1] tracking-[-2px] max-w-[600px] md:max-w-[631px]">
             {content.header.title}
           </h2>
-          <p className="text-[#787878] text-[16px] md:text-[20px] font-normal font-['Onest'] leading-snug max-w-[600px]">
+          <p className="text-[#666666] text-[16px] md:text-[20px] font-normal font-['Onest'] leading-snug max-w-[600px]">
             {content.header.description}
           </p>
         </div>
@@ -132,12 +136,11 @@ export default async function SolutionsSection() {
               <div className="px-6 py-6 flex flex-col gap-4 flex-1">
                 <div className="flex flex-col gap-4">
                   <h3 className="text-black text-2xl font-medium font-['Onest'] leading-normal">{s.title}</h3>
-                  <p className="text-[#787878] text-base md:text-lg font-normal font-['Onest'] leading-normal"><BoldFirstSentence text={s.desc} /></p>
+                  <p className="text-[#666666] text-base md:text-lg font-normal font-['Onest'] leading-normal"><BoldFirstSentence text={s.desc} /></p>
                 </div>
                 <Link
                   href={s.href}
                   className="inline-flex items-center gap-[10px] text-[#0166A5] text-[20px] font-normal font-['Onest'] leading-normal hover:gap-3 transition-all mt-auto"
-                  aria-label={`Learn more about ${s.title} solutions`}
                 >
                   <span>{s.ctaLabel}</span>
                   <ArrowIcon />

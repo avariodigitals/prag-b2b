@@ -1,0 +1,96 @@
+{
+  "observed_at_utc": "2026-12-21T10:02:44.677477+00:00",
+  "scope": "One retry of only the nine prior transport timeouts; original before record retained unchanged. Still before any deployment.",
+  "results": [
+    {
+      "shop_url": "https://shop.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/batteries/5kwh-24v-lithium-battery"
+      ],
+      "expected": "https://www.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/batteries/5kwh-48v-lithium-battery"
+      ],
+      "expected": "https://www.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/epsolar-remote-display-with-cable"
+      ],
+      "expected": "https://www.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/accessories/prag-40a-mppt-solar-charge-controller"
+      ],
+      "expected": "https://www.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/455w-canadian-mono-panel"
+      ],
+      "expected": "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/480w-jinko-mono-panel"
+      ],
+      "expected": "https://www.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/535w-jinko-mono-solar-panel"
+      ],
+      "expected": "https://www.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/540w-mono-panel",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/540w-mono-panel"
+      ],
+      "expected": "https://www.prag.global/products/solar-panels/540w-mono-panel",
+      "matches_main": false,
+      "transport_error": null
+    },
+    {
+      "shop_url": "https://shop.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "status": 200,
+      "canonicals": [
+        "https://www.prag.global/products/solar/595w-canadian-mono-panel"
+      ],
+      "expected": "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "matches_main": false,
+      "transport_error": null
+    }
+  ]
+}

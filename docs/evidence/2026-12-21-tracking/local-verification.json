@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-21T07:29:18.019485+00:00",
+  "tests": {
+    "command": "node --test scripts/tracking-readiness.test.mjs scripts/website-review.test.mjs",
+    "passed": 20,
+    "failed": 0,
+    "tracking_tests": 16,
+    "prior_website_tests": 4
+  },
+  "builds": {
+    "corporate": {
+      "passed": true,
+      "static_routes": 55
+    },
+    "shop": {
+      "passed": true,
+      "command": "npm run build -- --webpack",
+      "static_routes": 75
+    }
+  },
+  "limitations": [
+    "Isolated stubbed tracking/payment tests; no live platform receipt asserted.",
+    "No deployment or production tracking activation performed.",
+    "No real payment or staging test order submitted."
+  ]
+}

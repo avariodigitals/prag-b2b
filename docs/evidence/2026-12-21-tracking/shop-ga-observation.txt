@@ -1,0 +1,10 @@
+Observed 21 December 2026 via authenticated PRAG shop Analytics tab.
+Displayed stream URL: https://shop.prag.global
+Stream matches the shop source fallback and public central GA4 configuration (identifiers omitted).
++											350 text No data received in past 48 hours.
++										375 text Data collection isn't active for your website. If you installed tags more than 48 hours ago, make sure that they are set up correctly.
++											417 button Redact data Prevent specific data from being sent to Google Analytics. Learn more about data redaction Email active URL query parameter keys inactive Open data redaction panel
++													423 text Email active URL query parameter keys inactive
++											441 button View tag instructions Get instructions for how to implement your Google tag for this data stream. Learn more about setting up your Google tag No data received Open
++												446 text No data received
+Scope: account display only; no inference about every past event or other properties. No settings changed.

@@ -1,0 +1,45 @@
+TAP version 13
+# Subtest: shop canonical taxonomy matches the main site policy
+ok 1 - shop canonical taxonomy matches the main site policy
+  ---
+  duration_ms: 1.06075
+  ...
+# Subtest: shop product metadata chooses the main canonical independently of WooCommerce category order
+ok 2 - shop product metadata chooses the main canonical independently of WooCommerce category order
+  ---
+  duration_ms: 31.867958
+  ...
+# Subtest: products outside the main catalogue keep shop usability without advertising a nonexistent main canonical
+ok 3 - products outside the main catalogue keep shop usability without advertising a nonexistent main canonical
+  ---
+  duration_ms: 6.88675
+  ...
+# Subtest: shop category metadata resolves main aliases and noindexes categories outside the main catalogue
+ok 4 - shop category metadata resolves main aliases and noindexes categories outside the main catalogue
+  ---
+  duration_ms: 32.764459
+  ...
+# Subtest: product schema retains valid source price, currency and identifiers without fabricated ratings
+ok 5 - product schema retains valid source price, currency and identifiers without fabricated ratings
+  ---
+  duration_ms: 0.30175
+  ...
+# Subtest: unpriced and invalid-price product schema omits offers
+ok 6 - unpriced and invalid-price product schema omits offers
+  ---
+  duration_ms: 0.120833
+  ...
+# Subtest: product schema maps known stock states and omits an unknown state instead of asserting stock
+ok 7 - product schema maps known stock states and omits an unknown state instead of asserting stock
+  ---
+  duration_ms: 0.170708
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 536.168209

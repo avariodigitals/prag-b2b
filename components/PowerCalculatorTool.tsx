@@ -88,11 +88,12 @@ export default function PowerCalculatorTool() {
                   <div className="flex justify-between items-center">
                   <div className="flex flex-col gap-1">
                       <span className="text-zinc-900 text-base font-semibold font-['Onest'] leading-snug">{appliance.name}</span>
-                      <span className="text-zinc-400 text-sm font-normal font-['Onest']">{appliance.watts}W per unit</span>
+                      <span className="text-zinc-600 text-sm font-normal font-['Onest']">{appliance.watts}W per unit</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <button
                         onClick={() => update(appliance.name, -1)}
+                        aria-label={`Remove one ${appliance.name}`}
                         className="w-7 h-7 bg-white rounded-full outline outline-1 outline-zinc-300 flex justify-center items-center hover:outline-sky-700 transition-colors"
                       >
                         <span className="text-zinc-500 text-sm font-bold leading-none">−</span>
@@ -100,6 +101,7 @@ export default function PowerCalculatorTool() {
                       <span className="text-zinc-900 text-sm font-bold font-['Onest'] w-4 text-center">{qty}</span>
                       <button
                         onClick={() => update(appliance.name, 1)}
+                        aria-label={`Add one ${appliance.name}`}
                         className="w-7 h-7 bg-sky-700 rounded-full flex justify-center items-center hover:bg-sky-800 transition-colors"
                       >
                         <span className="text-white text-sm font-bold leading-none">+</span>
@@ -123,7 +125,7 @@ export default function PowerCalculatorTool() {
           ].map((item) => (
             <div key={item.label} className="flex flex-col items-center gap-0.5">
               <span className="text-white text-xl font-extrabold font-['Onest']">{item.value}</span>
-              <span className="text-white/60 text-xs font-normal font-['Onest'] text-center">{item.label}</span>
+              <span className="text-white text-xs font-normal font-['Onest'] text-center">{item.label}</span>
             </div>
           ))}
         </div>

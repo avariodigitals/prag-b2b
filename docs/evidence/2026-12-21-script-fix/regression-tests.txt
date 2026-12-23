@@ -1,0 +1,170 @@
+TAP version 13
+# Subtest: corporate: plain JavaScript remains intact, including HTML strings
+ok 1 - corporate: plain JavaScript remains intact, including HTML strings
+  ---
+  duration_ms: 0.861667
+  ...
+# Subtest: corporate: script wrappers reproduce the before exception and parsed inline code executes
+ok 2 - corporate: script wrappers reproduce the before exception and parsed inline code executes
+  ---
+  duration_ms: 4.710209
+  ...
+# Subtest: corporate: external source attributes are parsed without decoding JavaScript bodies
+ok 3 - corporate: external source attributes are parsed without decoding JavaScript bodies
+  ---
+  duration_ms: 0.574917
+  ...
+# Subtest: corporate: comments, noscript content and other HTML remain inert
+ok 4 - corporate: comments, noscript content and other HTML remain inert
+  ---
+  duration_ms: 0.222125
+  ...
+# Subtest: corporate: types, supported attributes and first duplicate values are preserved
+ok 5 - corporate: types, supported attributes and first duplicate values are preserved
+  ---
+  duration_ms: 0.30975
+  ...
+# Subtest: corporate: rendering uses deferred Next Scripts with distinct ids and clean bodies
+ok 6 - corporate: rendering uses deferred Next Scripts with distinct ids and clean bodies
+  ---
+  duration_ms: 52.588167
+  ...
+# Subtest: shop: plain JavaScript remains intact, including HTML strings
+ok 7 - shop: plain JavaScript remains intact, including HTML strings
+  ---
+  duration_ms: 0.216917
+  ...
+# Subtest: shop: script wrappers reproduce the before exception and parsed inline code executes
+ok 8 - shop: script wrappers reproduce the before exception and parsed inline code executes
+  ---
+  duration_ms: 1.774292
+  ...
+# Subtest: shop: external source attributes are parsed without decoding JavaScript bodies
+ok 9 - shop: external source attributes are parsed without decoding JavaScript bodies
+  ---
+  duration_ms: 6.886125
+  ...
+# Subtest: shop: comments, noscript content and other HTML remain inert
+ok 10 - shop: comments, noscript content and other HTML remain inert
+  ---
+  duration_ms: 0.871042
+  ...
+# Subtest: shop: types, supported attributes and first duplicate values are preserved
+ok 11 - shop: types, supported attributes and first duplicate values are preserved
+  ---
+  duration_ms: 6.879542
+  ...
+# Subtest: shop: rendering uses deferred Next Scripts with distinct ids and clean bodies
+ok 12 - shop: rendering uses deferred Next Scripts with distinct ids and clean bodies
+  ---
+  duration_ms: 10.47275
+  ...
+# Subtest: corporate: forms retain one lead event and gain distinct reporting dimensions
+ok 13 - corporate: forms retain one lead event and gain distinct reporting dimensions
+  ---
+  duration_ms: 1.629292
+  ...
+# Subtest: corporate: required events route once to direct GA4 and Meta
+ok 14 - corporate: required events route once to direct GA4 and Meta
+  ---
+  duration_ms: 42.001417
+  ...
+# Subtest: corporate: denied consent prevents all required event dispatch
+ok 15 - corporate: denied consent prevents all required event dispatch
+  ---
+  duration_ms: 28.524875
+  ...
+# Subtest: corporate: GTM-managed providers receive one canonical event without direct duplicates
+ok 16 - corporate: GTM-managed providers receive one canonical event without direct duplicates
+  ---
+  duration_ms: 62.419375
+  ...
+# Subtest: corporate: trackLead sends the assessment as one segmented generate_lead
+ok 17 - corporate: trackLead sends the assessment as one segmented generate_lead
+  ---
+  duration_ms: 23.284459
+  ...
+# Subtest: shop: forms retain one lead event and gain distinct reporting dimensions
+ok 18 - shop: forms retain one lead event and gain distinct reporting dimensions
+  ---
+  duration_ms: 0.272583
+  ...
+# Subtest: shop: required events route once to direct GA4 and Meta
+ok 19 - shop: required events route once to direct GA4 and Meta
+  ---
+  duration_ms: 26.617166
+  ...
+# Subtest: shop: denied consent prevents all required event dispatch
+ok 20 - shop: denied consent prevents all required event dispatch
+  ---
+  duration_ms: 30.172959
+  ...
+# Subtest: shop: GTM-managed providers receive one canonical event without direct duplicates
+ok 21 - shop: GTM-managed providers receive one canonical event without direct duplicates
+  ---
+  duration_ms: 25.31125
+  ...
+# Subtest: shop: trackLead sends the assessment as one segmented generate_lead
+ok 22 - shop: trackLead sends the assessment as one segmented generate_lead
+  ---
+  duration_ms: 8.847958
+  ...
+# Subtest: persisted WooCommerce payment date qualifies paid orders without a set_paid response field
+ok 23 - persisted WooCommerce payment date qualifies paid orders without a set_paid response field
+  ---
+  duration_ms: 0.900833
+  ...
+# Subtest: unpaid, invalid-date, pending, failed and refunded orders do not qualify as purchases
+ok 24 - unpaid, invalid-date, pending, failed and refunded orders do not qualify as purchases
+  ---
+  duration_ms: 0.130417
+  ...
+# Subtest: payment verification succeeds only after persisted paid-state readback
+ok 25 - payment verification succeeds only after persisted paid-state readback
+  ---
+  duration_ms: 23.698792
+  ...
+# Subtest: an already paid matching order is not marked paid again
+ok 26 - an already paid matching order is not marked paid again
+  ---
+  duration_ms: 24.978542
+  ...
+# Subtest: failed persistence and unpaid readback remain pending without successful purchase confirmation
+ok 27 - failed persistence and unpaid readback remain pending without successful purchase confirmation
+  ---
+  duration_ms: 26.321458
+  ...
+# Subtest: mismatched payment amount, currency or reference cannot mark an order paid
+ok 28 - mismatched payment amount, currency or reference cannot mark an order paid
+  ---
+  duration_ms: 27.472167
+  ...
+# Subtest: article metadata falls back from unresolved CMS template variables
+ok 29 - article metadata falls back from unresolved CMS template variables
+  ---
+  duration_ms: 2.591041
+  ...
+# Subtest: valid editorial metadata keeps precedence
+ok 30 - valid editorial metadata keeps precedence
+  ---
+  duration_ms: 0.61175
+  ...
+# Subtest: structured data preserves text without terminating its script element
+ok 31 - structured data preserves text without terminating its script element
+  ---
+  duration_ms: 52.728834
+  ...
+# Subtest: hero renders one optimised image with a separate mobile source
+ok 32 - hero renders one optimised image with a separate mobile source
+  ---
+  duration_ms: 109.573708
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1074.728333

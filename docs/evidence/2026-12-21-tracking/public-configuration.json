@@ -1,0 +1,145 @@
+{
+  "checked_at_utc": "2026-12-21T07:28:33.777935+00:00",
+  "scope": "Public configuration only; no provider identifiers, cookies or private script settings recorded. Not evidence of event delivery.",
+  "sites": [
+    {
+      "origin": "https://www.prag.global",
+      "status": 200,
+      "migrated": true,
+      "providers": {
+        "gtm": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "ga4": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "meta": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "tiktok": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "snapchat": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "googleAds": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "linkedin": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "pinterest": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "x": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "reddit": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "microsoftAds": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "other": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        }
+      }
+    },
+    {
+      "origin": "https://shop.prag.global",
+      "status": 200,
+      "migrated": true,
+      "providers": {
+        "gtm": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "ga4": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "meta": {
+          "enabled": true,
+          "delivery": "direct",
+          "id_configured": true
+        },
+        "tiktok": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "snapchat": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "googleAds": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "linkedin": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "pinterest": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "x": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "reddit": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "microsoftAds": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        },
+        "other": {
+          "enabled": false,
+          "delivery": "off",
+          "id_configured": false
+        }
+      }
+    }
+  ],
+  "corporate_html": {
+    "prag-ga-init-legacy": true,
+    "prag-meta-pixel-legacy": true,
+    "prag-gtm-loader-legacy": false
+  }
+}

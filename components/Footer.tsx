@@ -57,8 +57,6 @@ const defaultLegalLinks = [
   { label: 'Returns Policy', href: '/return-policy' },
 ];
 
-const nationwidePresence = ['Lagos', 'Abuja', 'Port Harcourt', 'Alaba', 'Onikan'];
-
 type FooterLink = {
   label: string;
   href: string;
@@ -160,8 +158,12 @@ export default function Footer({ settings }: { settings?: PublicB2BContent['sett
   const disclaimerText = footer?.disclaimerText?.trim() || 'The products, prices and promotions on this website are applicable to our customers only and are subject to change anytime.';
   const footerCtaTitle = footer?.ctaTitle?.trim() || 'Stop Losing Money to Bad Power';
   const footerCtaDescription = footer?.ctaDescription?.trim() || 'Talk to a PRAG engineer today and fix your power issues permanently.';
-  const footerPrimaryCtaLabel = footer?.primaryCtaLabel?.trim() || 'Get a Free Power Assessment';
   const footerPrimaryCtaHref = footer?.primaryCtaHref?.trim() || '/power-calculator';
+  const configuredPrimaryCtaLabel = footer?.primaryCtaLabel?.trim() || 'Use the Power Calculator';
+  const footerPrimaryCtaLabel = footerPrimaryCtaHref.replace(/\/$/, '') === '/power-calculator'
+    && configuredPrimaryCtaLabel === 'Get a Free Power Assessment'
+    ? 'Use the Power Calculator'
+    : configuredPrimaryCtaLabel;
   const footerSecondaryCtaLabel = footer?.secondaryCtaLabel?.trim() || 'WhatsApp Us Now';
   const footerSecondaryCtaHref = footer?.secondaryCtaHref?.trim() || whatsappHref;
   const footerCompanyName = footer?.companyName?.trim() ?? 'PRAG Power Engineering Ltd';

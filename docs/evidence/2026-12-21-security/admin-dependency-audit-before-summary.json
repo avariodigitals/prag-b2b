@@ -1,0 +1,173 @@
+{
+  "site": "admin",
+  "counts": {
+    "info": 0,
+    "low": 2,
+    "moderate": 8,
+    "high": 9,
+    "critical": 1,
+    "total": 20
+  },
+  "packages": [
+    {
+      "name": "archiver",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 0
+    },
+    {
+      "name": "archiver-utils",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 0
+    },
+    {
+      "name": "baseline-browser-mapping",
+      "severity": "moderate",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "brace-expansion",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 12
+    },
+    {
+      "name": "exceljs",
+      "severity": "high",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 0
+    },
+    {
+      "name": "glob",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 1
+    },
+    {
+      "name": "nanoid",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 3
+    },
+    {
+      "name": "next",
+      "severity": "critical",
+      "fixAvailable": true,
+      "advisory_count": 25
+    },
+    {
+      "name": "nodemailer",
+      "severity": "high",
+      "fixAvailable": {
+        "name": "nodemailer",
+        "version": "10.6.10",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 18
+    },
+    {
+      "name": "postcss",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 2
+    },
+    {
+      "name": "quill",
+      "severity": "low",
+      "fixAvailable": {
+        "name": "quill",
+        "version": "2.0.2",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 1
+    },
+    {
+      "name": "react-quill-new",
+      "severity": "low",
+      "fixAvailable": {
+        "name": "react-quill-new",
+        "version": "3.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 0
+    },
+    {
+      "name": "rimraf",
+      "severity": "moderate",
+      "fixAvailable": true,
+      "advisory_count": 0
+    },
+    {
+      "name": "semver",
+      "severity": "moderate",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "sharp",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 3
+    },
+    {
+      "name": "source-map-js",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "tmp",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "unzipper",
+      "severity": "high",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 1
+    },
+    {
+      "name": "uuid",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 1
+    },
+    {
+      "name": "zip-stream",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "exceljs",
+        "version": "1.7.0",
+        "isSemVerMajor": true
+      },
+      "advisory_count": 0
+    }
+  ]
+}

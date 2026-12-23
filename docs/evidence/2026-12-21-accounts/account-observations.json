@@ -1,0 +1,89 @@
+{
+  "recorded_at_utc": "2026-12-21T08:55:38.846211+00:00",
+  "source": "Native Chrome UI inspection of authorised PRAG accounts; identifiers omitted",
+  "changes_made_to_accounts": false,
+  "ga4": {
+    "property_label": "PRAG GLOBAL - GA4",
+    "stream_url": "https://www.prag.global",
+    "stream_collection": "Active in past 48 hours",
+    "matches_corporate_admin_measurement_id": true,
+    "recent_events_window": "Last 28 days as displayed",
+    "recent_event_count": 13,
+    "recent_events": [
+      "click",
+      "dark",
+      "file_download",
+      "first_visit",
+      "initial",
+      "page_view",
+      "popup_cta_click",
+      "popup_dismiss",
+      "popup_impression",
+      "popup_opt_out",
+      "scroll",
+      "session_start",
+      "user_engagement"
+    ],
+    "canonical_requested_events_present": [],
+    "historical_key_events_have_stream_data": false,
+    "shop_property_verified": false,
+    "edit_permissions_verified": false,
+    "shop_configured_measurement_differs_from_corporate": true
+  },
+  "search_console_www": {
+    "indexed_pages": 140,
+    "not_indexed_pages": 1095,
+    "exclusion_reasons_reviewed": false,
+    "security_issues_report": "No issues detected",
+    "manual_actions_report": "No issues detected",
+    "sitemap": {
+      "path": "/sitemap.xml",
+      "status": "Success",
+      "discovered_pages": 137,
+      "submitted": "2026-08-10",
+      "last_read": "2026-12-20"
+    },
+    "exclusion_categories": {
+      "redirect": 398,
+      "not_found_404": 330,
+      "alternate_with_proper_canonical": 122,
+      "noindex": 18,
+      "robots_txt": 6,
+      "soft_404": 2,
+      "forbidden_403": 1,
+      "crawled_currently_not_indexed": 214,
+      "discovered_currently_not_indexed": 4,
+      "duplicate_without_user_selected_canonical": 0
+    },
+    "exclusion_categories_reviewed": true,
+    "individual_excluded_url_decisions_reviewed": false
+  },
+  "wordpress": {
+    "dashboard_access": true,
+    "pending_updates_reported": true,
+    "mail_notice_failed_last_30_days": 4,
+    "enquiry_delivery_impact_verified": false
+  },
+  "prag_admin": {
+    "authenticated": true,
+    "corporate_and_shop_direct_settings": [
+      "gtm",
+      "ga4",
+      "meta"
+    ],
+    "corporate_legacy_gtm_embed_present": true,
+    "legacy_gtm_matches_configured_direct_container": false,
+    "published_gtm_tags_verified": false
+  },
+  "hosting_project_verified": false,
+  "gtm": {
+    "prag_workspace_accessible": true,
+    "pending_workspace_changes": 0,
+    "tag_names_inventoried": 14,
+    "accessible_container_matches_corporate_direct": false,
+    "accessible_container_matches_shop_direct": false,
+    "accessible_container_matches_corporate_legacy": false,
+    "published_tag_behaviour_verified": false,
+    "changes_published": false
+  }
+}

@@ -1,0 +1,4110 @@
+{
+  "observed_at_utc": "2026-12-20T22:02:00.734685+00:00",
+  "scope": "Public sitemap and same-origin anchor destinations. No JavaScript execution. Not a security clearance, accessibility certification or field-performance assessment.",
+  "timing_note": "Single requests including DNS, TLS and network latency; not isolated server processing time.",
+  "sitemap": {
+    "url": "https://www.prag.global/sitemap.xml",
+    "status": 200,
+    "final_url": "https://www.prag.global/sitemap.xml",
+    "seconds_to_headers": 0.578,
+    "cache": "HIT",
+    "cache_control": "public, max-age=0, must-revalidate",
+    "x_robots_tag": null
+  },
+  "sitemap_count": 137,
+  "pages": [
+    {
+      "url": "https://www.prag.global/",
+      "status": 200,
+      "final_url": "https://www.prag.global/",
+      "seconds_to_headers": 0.826,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "PRAG \u2013 Inverters, Stabilizers, Batteries & Solar Solutions in Nigeria",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "WebSite"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/about",
+      "status": 200,
+      "final_url": "https://www.prag.global/about",
+      "seconds_to_headers": 0.708,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "About PRAG \u2013 Nigeria Power Engineering Company Founded in 2012 | PRAG",
+      "description": "PRAG is a Nigerian power engineering company founded in 2012, designing and installing inverter, stabilizer, battery and solar systems across 36 states.",
+      "canonicals": [
+        "https://www.prag.global/about"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/careers",
+      "status": 200,
+      "final_url": "https://www.prag.global/careers",
+      "seconds_to_headers": 0.738,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Careers | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/careers"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/contact",
+      "status": 200,
+      "final_url": "https://www.prag.global/contact",
+      "seconds_to_headers": 0.722,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Get in Touch | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/contact"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/distributor",
+      "status": 200,
+      "final_url": "https://www.prag.global/distributor",
+      "seconds_to_headers": 0.984,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Become a Distributor | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/distributor"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/faq",
+      "status": 200,
+      "final_url": "https://www.prag.global/faq",
+      "seconds_to_headers": 0.754,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "FAQ | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/faq"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/find-a-distributor",
+      "status": 200,
+      "final_url": "https://www.prag.global/find-a-distributor",
+      "seconds_to_headers": 0.798,
+      "cache": "STALE",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Find a PRAG Store Near You | PRAG",
+      "description": "Connect with authorized PRAG stores across Nigeria for expert consultation, product purchases, and professional installation services.",
+      "canonicals": [
+        "https://www.prag.global/find-a-distributor"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/free-power-assessment",
+      "status": 200,
+      "final_url": "https://www.prag.global/free-power-assessment",
+      "seconds_to_headers": 0.99,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Free Power Assessment | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/free-power-assessment"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/installations",
+      "status": 200,
+      "final_url": "https://www.prag.global/installations",
+      "seconds_to_headers": 0.96,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "PRAG Installations in Nigeria \u2013 Power Systems Projects & Case Studies | PRAG",
+      "description": "Explore PRAG power installation projects across Nigeria \u2014 inverter, stabilizer, battery and solar systems delivered for homes, businesses and industry.",
+      "canonicals": [
+        "https://www.prag.global/installations"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center",
+      "seconds_to_headers": 0.974,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Knowledge Center \u2013 Power Guides & Engineering Insights | PRAG",
+      "description": "Practical guides, honest comparisons and expert insights from PRAG's engineering team \u2014 written for Nigerian power conditions.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/20kva-servo-voltage-stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/20kva-servo-voltage-stabilizer",
+      "seconds_to_headers": 0.813,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "20kVA Servo Voltage Stabilizer Guide | PRAG",
+      "description": "20kVA servo voltage stabilizer \u2014 industrial-grade voltage protection for Nigerian businesses. Learn specifications, applications, and installation guidance.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/20kva-servo-voltage-stabilizer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/5-warning-signs-your-home-or-business-needs-a-voltage-stabilizer-10",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/5-warning-signs-your-home-or-business-needs-a-voltage-stabilizer-10",
+      "seconds_to_headers": 0.964,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5 warning signs your home or business needs a Voltage Stabilizer",
+      "description": "The excerpt is a short summary that may appear on the blog listing page or in previews. It should give readers a reason to click without repeating the entire in",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/5-warning-signs-your-home-or-business-needs-a-voltage-stabilizer-10"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/advancements-of-solar-power",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/advancements-of-solar-power",
+      "seconds_to_headers": 0.712,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Advancements in Solar Power Technology | PRAG",
+      "description": "Recent advancements in solar power technology \u2014 panel efficiency, battery storage, and smart inverters shaping the future of energy in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/advancements-of-solar-power"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/affordable-inverter",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/affordable-inverter",
+      "seconds_to_headers": 0.751,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Affordable Inverter Options in Nigeria | PRAG",
+      "description": "Affordable inverter options in Nigeria \u2014 how to choose a budget-friendly inverter without sacrificing quality. Sizing, features, and value for money.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/affordable-inverter"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/benefits-of-stabilizer-batteries-for-uninterrupted-power-supply",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/benefits-of-stabilizer-batteries-for-uninterrupted-power-supply",
+      "seconds_to_headers": 0.735,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "%%title%%",
+      "description": "In today's modern world, a consistent and uninterrupted power supply is crucial for both homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/benefits-of-stabilizer-batteries-for-uninterrupted-power-supply"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/common-problems-with-power-supply-and-how-stabilizers-can-help-solve-them",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/common-problems-with-power-supply-and-how-stabilizers-can-help-solve-them",
+      "seconds_to_headers": 0.775,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Power Supply Problems and How Stabilizers Help | PRAG",
+      "description": "Common power supply problems in Nigeria \u2014 voltage fluctuations, low voltage, high voltage, and how voltage stabilizers protect your equipment.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/common-problems-with-power-supply-and-how-stabilizers-can-help-solve-them"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/do-you-really-need-a-stabilizer-for-your-inverter-ac",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/do-you-really-need-a-stabilizer-for-your-inverter-ac",
+      "seconds_to_headers": 1.054,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Do You Really Need a Stabilizer for Your Inverter AC?",
+      "description": "Inverter ACs are designed for energy efficiency, but can they withstand Nigeria\u2019s unstable electricity supply? Discover why built-in voltage protection may not ",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/do-you-really-need-a-stabilizer-for-your-inverter-ac"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/generator-vs-inverter-which-is-really-costing-you-more",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/generator-vs-inverter-which-is-really-costing-you-more",
+      "seconds_to_headers": 0.765,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Generator vs Inverter: Which Is Really Costing You More?",
+      "description": "Compare the cost of running a generator with an inverter and discover how switching to an inverter can help you save money on fuel, reduce maintenance expenses ",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/generator-vs-inverter-which-is-really-costing-you-more"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/how-much-is-a-solar-inverter-in-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/how-much-is-a-solar-inverter-in-nigeria",
+      "seconds_to_headers": 0.712,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "How Much is a Solar Inverter in Nigeria? | PRAG",
+      "description": "Solar inverter prices in Nigeria \u2014 capacity options, features that affect cost, and how to choose the right solar inverter for your system.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/how-much-is-a-solar-inverter-in-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/how-much-is-inverter-in-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/how-much-is-inverter-in-nigeria",
+      "seconds_to_headers": 0.99,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "How Much is an Inverter in Nigeria? Pricing Guide | PRAG",
+      "description": "Inverter prices in Nigeria \u2014 what affects the cost, capacity-to-price comparison, and how to choose the right inverter for your budget and power needs.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/how-much-is-inverter-in-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/how-to-choose-the-right-stabilizer-for-your-appliances-2",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/how-to-choose-the-right-stabilizer-for-your-appliances-2",
+      "seconds_to_headers": 0.961,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "How to Choose the Right Stabilizer for Your Appliances",
+      "description": "Choosing the right stabilizer starts with understanding your appliances, their power requirements, and the voltage conditions in your area. Here are six importa",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/how-to-choose-the-right-stabilizer-for-your-appliances-2"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/how-unstable-power-supply-can-cost-you-more-than-you-think",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/how-unstable-power-supply-can-cost-you-more-than-you-think",
+      "seconds_to_headers": 0.894,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "How Unstable Power Supply Can Cost You More Than You Think",
+      "description": "Unstable power supply in Nigeria can cost you more than you realise, from damaged appliances and generator expenses to spoiled food and lost business income. Di",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/how-unstable-power-supply-can-cost-you-more-than-you-think"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/integrating-solar-batteries-with-grid-tied-systems",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/integrating-solar-batteries-with-grid-tied-systems",
+      "seconds_to_headers": 0.688,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Integrating Solar Batteries with Grid-Tied Systems | PRAG",
+      "description": "How to integrate solar batteries with grid-tied systems in Nigeria \u2014 hybrid configurations, backup power, and maximizing self-consumption.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/integrating-solar-batteries-with-grid-tied-systems"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverter-for-energy-storage",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverter-for-energy-storage",
+      "seconds_to_headers": 0.68,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverters for Energy Storage Systems | PRAG",
+      "description": "Choosing an inverter for energy storage in Nigeria \u2014 battery compatibility, capacity matching, and how to build a reliable backup power system.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverter-for-energy-storage"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverter-sizing-and-load-capacity-ensuring-efficient-power-supply",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverter-sizing-and-load-capacity-ensuring-efficient-power-supply",
+      "seconds_to_headers": 0.747,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverter Sizing Guide: How to Choose the Right Capacity | PRAG",
+      "description": "How to size an inverter for your home or business in Nigeria \u2014 calculate total load, add safety margin, and choose the right inverter capacity.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverter-sizing-and-load-capacity-ensuring-efficient-power-supply"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverter-solar-battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverter-solar-battery",
+      "seconds_to_headers": 0.759,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverter Solar Battery Systems Explained | PRAG",
+      "description": "How inverter solar battery systems work \u2014 combining solar panels, batteries, and inverters for reliable backup power in Nigerian homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverter-solar-battery"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverter-with-energy-saving-mode",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverter-with-energy-saving-mode",
+      "seconds_to_headers": 0.693,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverter Energy-Saving Mode: How It Works | PRAG",
+      "description": "Inverter energy-saving mode explained \u2014 how it reduces power consumption, when to use it, and which PRAG inverters offer energy-saving features.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverter-with-energy-saving-mode"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverter-with-integrated-mppt",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverter-with-integrated-mppt",
+      "seconds_to_headers": 0.933,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverters with Integrated MPPT: Complete Guide | PRAG",
+      "description": "What is MPPT and why it matters in solar inverters \u2014 how maximum power point tracking works, benefits, and choosing the right MPPT inverter in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverter-with-integrated-mppt"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverters-for-renewable-energy-systems",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverters-for-renewable-energy-systems",
+      "seconds_to_headers": 0.754,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverters for Renewable Energy Systems | PRAG",
+      "description": "Guide to inverters for renewable energy \u2014 solar inverters, hybrid inverters, and grid-tied options for Nigerian homes and businesses going solar.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverters-for-renewable-energy-systems"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/inverters-to-the-rescue-your-trusted-sidekick-for-power-outages",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/inverters-to-the-rescue-your-trusted-sidekick-for-power-outages",
+      "seconds_to_headers": 0.704,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Power Outage Solutions: Inverter Backup Guide | PRAG",
+      "description": "How inverters provide reliable backup during power outages in Nigeria \u2014 sizing, battery options, and choosing the right system for your home or business.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/inverters-to-the-rescue-your-trusted-sidekick-for-power-outages"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/lifepo4-battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/lifepo4-battery",
+      "seconds_to_headers": 0.879,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "LiFePO4 Battery: Benefits & Applications for Energy Storage",
+      "description": "Learn about the benefits of LiFePO4 battery technology, offering long life, safety, and eco-friendly energy storage solutions.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/lifepo4-battery"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/lifepo4-battery-in-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/lifepo4-battery-in-nigeria",
+      "seconds_to_headers": 0.733,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "LiFePO4 Battery in Nigeria: Benefits, Prices, and Uses | PRAG",
+      "description": "LiFePO4 batteries in Nigeria \u2014 longer lifespan, safer chemistry, and better value than lead-acid. Learn why lithium iron phosphate is the future of backup power.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/lifepo4-battery-in-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/lithium-batteries-for-inverters",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/lithium-batteries-for-inverters",
+      "seconds_to_headers": 0.723,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Lithium Batteries for Inverters: The Future of Energy Storage",
+      "description": "Explore lithium batteries for inverters! Discover their efficiency, longevity, and eco-friendliness for sustainable energy solutions.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/lithium-batteries-for-inverters"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/lithium-solar-batteries",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/lithium-solar-batteries",
+      "seconds_to_headers": 1.02,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Lithium Solar Batteries: The Future of Renewable Energy Storage",
+      "description": "Explore lithium solar batteries and their benefits in renewable energy. Discover how they enhance solar systems for homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/lithium-solar-batteries"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/maintaining-and-troubleshooting-inverters",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/maintaining-and-troubleshooting-inverters",
+      "seconds_to_headers": 0.882,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverter Maintenance and Troubleshooting Guide | PRAG",
+      "description": "How to maintain and troubleshoot your inverter in Nigeria \u2014 common problems, diagnostic steps, and when to call a PRAG engineer for support.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/maintaining-and-troubleshooting-inverters"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/maximizing-the-lifespan-of-stabilizer-batteries-maintenance-tips",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/maximizing-the-lifespan-of-stabilizer-batteries-maintenance-tips",
+      "seconds_to_headers": 0.918,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "%%title%%",
+      "description": "Stabilizer batteries play a crucial role in providing an uninterrupted power supply, protecting electronic devices from voltage fluctuations.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/maximizing-the-lifespan-of-stabilizer-batteries-maintenance-tips"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/servo-stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/servo-stabilizer",
+      "seconds_to_headers": 0.8,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Servo Stabilizer: What It Is, How It Works, and Why You Need One",
+      "description": "Protect your devices with a servo stabilizer. Learn how it works, its benefits, and tips to choose the best one for voltage regulation!",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/servo-stabilizer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/servo-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/servo-stabilizers",
+      "seconds_to_headers": 0.955,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Servo Voltage Stabilizers: Complete Guide | PRAG",
+      "description": "Servo voltage stabilizer guide \u2014 how they work, advantages over relay stabilizers, capacity ranges, and choosing the right one for Nigerian equipment.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/servo-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-battery",
+      "seconds_to_headers": 0.744,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Batteries: A Complete Guide for Nigerian Homes | PRAG",
+      "description": "Solar battery guide for Nigeria \u2014 compare lithium, LiFePO4, and lead-acid options. Learn sizing, lifespan, and how to choose the right solar battery.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-battery"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-battery-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-battery-nigeria",
+      "seconds_to_headers": 0.924,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Battery Nigeria \u2013 Your Guide to Reliable Energy Storage",
+      "description": "Explore top solar battery options in Nigeria for reliable energy storage, including lithium, lead-acid, and gel batteries.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-battery-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-energy-in-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-energy-in-nigeria",
+      "seconds_to_headers": 0.951,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Energy in Nigeria: Complete Guide | PRAG",
+      "description": "Solar energy in Nigeria \u2014 why it matters, how it works, and how PRAG helps homes and businesses transition to reliable, clean power.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-energy-in-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-installation-lagos",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-installation-lagos",
+      "seconds_to_headers": 0.762,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Installation Lagos: A Sustainable Solution for the Future",
+      "description": "Discover the benefits of solar installation in Lagos. Save costs, boost property value, and embrace a sustainable energy future.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-installation-lagos"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-installation-lagos-cost",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-installation-lagos-cost",
+      "seconds_to_headers": 0.699,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Installation Cost in Lagos: Complete Guide | PRAG",
+      "description": "Solar installation cost in Lagos \u2014 system sizes, pricing factors, and what to expect when going solar in Nigeria. Get expert guidance from PRAG.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-installation-lagos-cost"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-installation-services-by-prag",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-installation-services-by-prag",
+      "seconds_to_headers": 0.942,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Installation Services by PRAG: Expert Solar Panel Solutions",
+      "description": "PRAG offers expert solar installation services, providing reliable solar panel solutions to power your home or business with clean energy.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-installation-services-by-prag"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-panel-installation-a-comprehensive-guide-to-harnessing-renewable-energy",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-panel-installation-a-comprehensive-guide-to-harnessing-renewable-energy",
+      "seconds_to_headers": 0.903,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Panel Installation Guide for Nigeria | PRAG",
+      "description": "Complete guide to solar panel installation in Nigeria \u2014 planning, site assessment, system types, costs, and maintenance tips for homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-panel-installation-a-comprehensive-guide-to-harnessing-renewable-energy"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/solar-panel-prices-in-nigeria",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/solar-panel-prices-in-nigeria",
+      "seconds_to_headers": 0.711,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Panel Prices in Nigeria: Cost Guide | PRAG",
+      "description": "Solar panel prices in Nigeria \u2014 wattage options, brand comparisons, and what to consider when buying solar panels for your home or business.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/solar-panel-prices-in-nigeria"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/stabilizer-batteries-vs-traditional-backup-power",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/stabilizer-batteries-vs-traditional-backup-power",
+      "seconds_to_headers": 0.858,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Voltage Stabilizer vs Backup Power: Which Do You Need? | PRAG",
+      "description": "Voltage stabilizers vs backup power systems \u2014 what each does, when you need one or both, and how to protect your equipment in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/stabilizer-batteries-vs-traditional-backup-power"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/the-science-behind-solar-panels",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/the-science-behind-solar-panels",
+      "seconds_to_headers": 0.933,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "The Science Behind Solar Panels Explained | PRAG",
+      "description": "How solar panels work \u2014 the photovoltaic effect, cell types, efficiency factors, and what makes solar energy viable for Nigerian homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/the-science-behind-solar-panels"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/the-ultimate-guide-to-servo-stabilizers-ensuring-uninterrupted-power-supply",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/the-ultimate-guide-to-servo-stabilizers-ensuring-uninterrupted-power-supply",
+      "seconds_to_headers": 0.709,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "The Ultimate Guide to Servo Stabilizers",
+      "description": "Voltage fluctuations can affect the performance and lifespan of electrical equipment, making reliable voltage regulation essential for homes and businesses. A s",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/the-ultimate-guide-to-servo-stabilizers-ensuring-uninterrupted-power-supply"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/things-to-check-if-your-1kva-2-5kva-prag-inverter-is-not-charging",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/things-to-check-if-your-1kva-2-5kva-prag-inverter-is-not-charging",
+      "seconds_to_headers": 0.883,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "PRAG Inverter Not Charging? Troubleshooting Guide | PRAG",
+      "description": "Troubleshooting guide for PRAG inverters not charging \u2014 check battery connections, input voltage, fuse status, and when to contact PRAG support.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/things-to-check-if-your-1kva-2-5kva-prag-inverter-is-not-charging"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/tired-of-generators",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/tired-of-generators",
+      "seconds_to_headers": 0.914,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Tired of Generators? Get PRAG Inverter,",
+      "description": "Tired of Generators? Get #PRAGInverter, Nigeria&#8217;s #1 Inverter Move away from the noisy generators to a noiseless PRAG Inverter that is Rugged, Powerful, F",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/tired-of-generators"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/what-can-a-2-5-kva-solar-system-power",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/what-can-a-2-5-kva-solar-system-power",
+      "seconds_to_headers": 0.732,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "What Can a 2.5 kVA Solar System Power? | PRAG",
+      "description": "What can a 2.5 kVA solar system power in Nigeria? See which appliances and combinations work, sizing considerations, and when to upgrade.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/what-can-a-2-5-kva-solar-system-power"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/what-causes-lithium-batteries-to-overheat-and-how-to-prevent-it",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/what-causes-lithium-batteries-to-overheat-and-how-to-prevent-it",
+      "seconds_to_headers": 0.752,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Lithium Battery Overheating: Causes and Prevention | PRAG",
+      "description": "What causes lithium batteries to overheat and how to prevent it \u2014 safety tips, proper installation, and maintenance for Nigerian battery systems.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/what-causes-lithium-batteries-to-overheat-and-how-to-prevent-it"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/what-is-depth-of-discharge-dod",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/what-is-depth-of-discharge-dod",
+      "seconds_to_headers": 0.888,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "What is Depth of Discharge (DOD)? Battery Guide | PRAG",
+      "description": "Depth of discharge (DOD) explained \u2014 how it affects battery lifespan, the difference between DOD and SOC, and why it matters for Nigerian backup power systems.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/what-is-depth-of-discharge-dod"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/what-is-the-difference-between-relay-servo-voltage-stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/what-is-the-difference-between-relay-servo-voltage-stabilizer",
+      "seconds_to_headers": 0.731,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Relay vs Servo Voltage Stabilizer: Which Is Right for You? | PRAG",
+      "description": "Relay vs servo voltage stabilizer comparison \u2014 response speed, capacity, price, and best use cases for Nigerian homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/what-is-the-difference-between-relay-servo-voltage-stabilizer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/what-types-of-batteries-are-used-in-solar-electric-systems",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/what-types-of-batteries-are-used-in-solar-electric-systems",
+      "seconds_to_headers": 0.923,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Types of Batteries Used in Solar Electric Systems | PRAG",
+      "description": "Battery types for solar electric systems \u2014 lead-acid, lithium-ion, and LiFePO4 compared. Learn which battery is best for your Nigerian solar setup.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/what-types-of-batteries-are-used-in-solar-electric-systems"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/why-we-need-servo-stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/why-we-need-servo-stabilizer",
+      "seconds_to_headers": 0.698,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Why You Need a Servo Voltage Stabilizer | PRAG",
+      "description": "Why a servo voltage stabilizer is essential in Nigeria \u2014 voltage fluctuation risks, equipment protection, and how servo stabilizers outperform relay types.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/why-we-need-servo-stabilizer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/why-we-need-to-invest-in-a-blood-pressure-monitor",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/why-we-need-to-invest-in-a-blood-pressure-monitor",
+      "seconds_to_headers": 0.793,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "%%title%% %%page%%",
+      "description": "Blood pressure is an important health parameter that measures the force of blood moving against the walls of your arteries.",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/why-we-need-to-invest-in-a-blood-pressure-monitor"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/power-calculator",
+      "status": 200,
+      "final_url": "https://www.prag.global/power-calculator",
+      "seconds_to_headers": 0.57,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Power Calculator | PRAG",
+      "description": "Select your appliances and get an instant system size recommendation.",
+      "canonicals": [
+        "https://www.prag.global/power-calculator"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/privacy",
+      "status": 200,
+      "final_url": "https://www.prag.global/privacy",
+      "seconds_to_headers": 0.993,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Privacy Policy | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/privacy"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products",
+      "status": 200,
+      "final_url": "https://www.prag.global/products",
+      "seconds_to_headers": 0.836,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Power Products \u2013 Inverters, Stabilizers, Batteries & Solar | PRAG",
+      "description": "Browse PRAG's full range of inverters, voltage stabilizers, batteries, solar panels and charge controllers \u2014 engineered for Nigerian power conditions.",
+      "canonicals": [
+        "https://www.prag.global/products"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/advanced-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/advanced-stabilizers",
+      "seconds_to_headers": 0.692,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Advanced Voltage Stabilizers in Nigeria \u2013 Cutting-Edge Protection | PRAG",
+      "description": "PRAG advanced stabilizers use cutting-edge voltage protection technology for demanding Nigerian power conditions.",
+      "canonicals": [
+        "https://www.prag.global/products/advanced-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/batteries",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/batteries",
+      "seconds_to_headers": 0.701,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Batteries in Nigeria \u2013 Inverter, Solar & Lithium Batteries | PRAG",
+      "description": "Buy PRAG batteries in Nigeria \u2014 inverter batteries, solar batteries and lithium batteries for reliable energy storage in homes and businesses.",
+      "canonicals": [
+        "https://www.prag.global/products/batteries"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/heavy-duty-inverters",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/heavy-duty-inverters",
+      "seconds_to_headers": 0.695,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Heavy-Duty Inverters in Nigeria \u2013 Industrial & Continuous Duty | PRAG",
+      "description": "PRAG heavy-duty inverters are built for demanding loads and continuous operation \u2014 engineered for factories, plants and large facilities in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter",
+      "seconds_to_headers": 0.782,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "2.5kVA 24V Heavy-Duty Inverter in Nigeria | PRAG",
+      "description": "PRAG 2.5kVA 24V heavy-duty inverter \u2014 compact continuous-duty backup for small Nigerian homes and offices. 24V battery bank, pure sine wave output. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/2-5kva-24v-heavy-duty-inverter"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500",
+      "seconds_to_headers": 0.697,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3.5kVA 24V Heavy-Duty Inverter (Studer Xtender) in Nigeria | PRAG",
+      "description": "PRAG Studer Xtender XTM-3500 3.5kVA 24V heavy-duty inverter \u2014 Swiss-engineered inverter-charger for demanding Nigerian backup installations. 24V system, expandable. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/3-5kva-24v-heavy-duty-inverter-studer-xtender-xtm-3500"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter",
+      "seconds_to_headers": 0.926,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "6.5kVA 48V Heavy-Duty Inverter in Nigeria | PRAG",
+      "description": "PRAG 6.5kVA 48V heavy-duty inverter \u2014 continuous-duty power for larger Nigerian homes and small businesses. 48V battery bank for efficiency at higher loads. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/6-5kva-48v-heavy-duty-inverter"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter",
+      "seconds_to_headers": 0.768,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "7.5kVA 48V Heavy-Duty Inverter in Nigeria | PRAG",
+      "description": "PRAG 7.5kVA 48V heavy-duty inverter \u2014 high-capacity continuous-duty backup for Nigerian businesses and large residences. 48V system, pure sine wave. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/heavy-duty-inverters/7-5kva-48v-heavy-duty-inverter"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters",
+      "seconds_to_headers": 0.707,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Hybrid Inverters in Nigeria \u2013 Solar + Battery in One Unit | PRAG",
+      "description": "PRAG hybrid inverters combine solar charging and battery backup in a single unit \u2014 ideal for Nigerian homes wanting solar with storage.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w",
+      "seconds_to_headers": 0.748,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3.6kW 24V Hybrid Inverter (MPPT 5000W) | PRAG",
+      "description": "PRAG 3.6kW 24V hybrid inverter with 5000W MPPT solar charging \u2014 combines solar and battery backup in one unit for Nigerian homes. 24V system, compatible with lithium batteries. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3-6kw-24v-hybrid-inverter-mppt-5000w"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w",
+      "seconds_to_headers": 1.016,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3.8kVA 24V Hybrid Inverter (MPPT 1600W) | PRAG",
+      "description": "PRAG 3.8kVA 24V heavy-duty hybrid inverter with 1600W MPPT \u2014 solar charging and battery backup in a single unit for Nigerian homes and small businesses. 24V system. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3-8kva-24v-heavy-duty-hybrid-inverter-mppt-1600w"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt",
+      "seconds_to_headers": 0.868,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3kW 24V Hybrid Inverter (MPPT 2400W) | PRAG",
+      "description": "PRAG 3kW 24V hybrid inverter with 2400W MPPT solar charging \u2014 entry-level solar-plus-storage in one unit for Nigerian homes. 24V battery bank, lithium-compatible. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-2400w-mppt"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt",
+      "seconds_to_headers": 0.944,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3KW/24V Hybrid Inverter (3000W-MPPT) | PRAG",
+      "description": "Output power factor 1\nInbuilt MPPT Solar Charger\nPure Sine wave Solar Inverter\nOperates with or without battery\nConfigurable AC/Solar input priority via LC",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2",
+      "seconds_to_headers": 0.948,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "3KW/24V Hybrid Inverter (3000W-MPPT) | PRAG",
+      "description": "Can Run Without Battery\nBuilt-in MPPT Solar Charge Controller: 400V/3000W\nWIFI Remote Monitoring (Built-in wifi module and antenna)\nDual Output For Smart L",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt",
+      "seconds_to_headers": 0.717,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5.5kW 48V Hybrid Inverter (MPPT 6000W) | PRAG",
+      "description": "PRAG 5.5kW 48V hybrid inverter with 6000W MPPT \u2014 high-power solar charging and battery backup for Nigerian homes and businesses. 48V system, lithium-compatible. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5-5kw-48v-hybrid-inverter-6000w-mppt"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt",
+      "seconds_to_headers": 0.902,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5kW 48V Hybrid Inverter (MPPT 5000W) | PRAG",
+      "description": "PRAG 5kW 48V hybrid inverter with 5000W MPPT solar charging \u2014 mid-range solar-plus-storage unit for Nigerian homes and businesses. 48V system, lithium-compatible. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-5000w-mppt"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw",
+      "seconds_to_headers": 0.926,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5kW 48V Hybrid Inverter Zero Transfer Time (MPPT 4000W) | PRAG",
+      "description": "PRAG 5kW 48V hybrid inverter with zero transfer time and 4000W MPPT \u2014 seamless backup with solar charging, expandable from 5 to 45kW for growing Nigerian installations. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/5kw-48v-hybrid-inverter-zero-transfer-time-4000w-mppt-expandable-5-45kw"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w",
+      "seconds_to_headers": 1.005,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "6.3kVA 48V Hybrid Inverter (MPPT 6400W) | PRAG",
+      "description": "PRAG 6.3kVA 48V heavy-duty hybrid inverter with 6400W MPPT \u2014 high-capacity solar charging and battery backup for Nigerian businesses and large homes. 48V system. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/6-3kva-48v-heavy-duty-hybrid-inverter-mppt-6400w"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw",
+      "seconds_to_headers": 0.742,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "6kW 48V Hybrid Inverter (MPPT 6000W) Expandable | PRAG",
+      "description": "PRAG 6kW 48V hybrid inverter with 6000W MPPT \u2014 expandable from 6 to 36kW for scalable Nigerian solar-plus-storage systems. 48V system, lithium-compatible. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/hybrid-inverters/6kw-48v-hybrid-inverter-6000w-mppt-expandable-6-to-36kw"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/inverters",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/inverters",
+      "seconds_to_headers": 0.746,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverters in Nigeria \u2013 Hybrid, Heavy-Duty & Backup Inverters | PRAG",
+      "description": "Buy PRAG inverters in Nigeria \u2014 hybrid, heavy-duty and backup inverters that convert battery DC to stable AC for homes, businesses and industry.",
+      "canonicals": [
+        "https://www.prag.global/products/inverters"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/lithium-batteries",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/lithium-batteries",
+      "seconds_to_headers": 0.915,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Lithium Batteries in Nigeria \u2013 Long-Lasting Energy Storage | PRAG",
+      "description": "PRAG lithium batteries \u2014 lightweight, long-lasting energy storage for inverter and solar systems in Nigeria. Faster charging, longer life than lead-acid.",
+      "canonicals": [
+        "https://www.prag.global/products/lithium-batteries"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery",
+      "seconds_to_headers": 0.978,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5KWH/24V Lithium Battery | PRAG",
+      "description": "The 5.12kWh/25.6V LiFePO4 Lithium Battery delivers reliable energy with a lifespan of up to 6000 cycles, ensuring long-term performance. Its scalable desig",
+      "canonicals": [
+        "https://www.prag.global/products/lithium-batteries/5kwh-24v-lithium-battery"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery",
+      "seconds_to_headers": 0.822,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5KWH/48V Lithium Battery | PRAG",
+      "description": "5.12kWh/51.2V LiFePO4 Lithium Battery:&nbsp;\n\nLong-lasting Performance: With an impressive 6000 life cycles at 80% Depth of Discharge (DOD), this battery e",
+      "canonicals": [
+        "https://www.prag.global/products/lithium-batteries/5kwh-48v-lithium-battery"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/protective-device",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/protective-device",
+      "seconds_to_headers": 0.932,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Protective Devices in Nigeria \u2013 Surge Protection for Power Systems | PRAG",
+      "description": "PRAG protective devices \u2014 surge protection and safety devices for solar and power systems in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/protective-device"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure",
+      "seconds_to_headers": 0.834,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "DS50/320(V+T)-S AC Surge Protective Device | PRAG",
+      "description": "PRAG DS50/320(V+T)-S AC surge protective device \u2014 Type 1+2 lightning and surge protection for low-voltage AC power systems in Nigeria. 2-pole enclosure included. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/protective-device/ds50-320vt-s-ac-surge-protective-device-2-pole-enclosure"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure",
+      "seconds_to_headers": 0.731,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "PV40-200-V-C-S 200V DC Surge Protective Device | PRAG",
+      "description": "PRAG PV40-200-V-C-S 200V DC surge protective device \u2014 Type 1+2 lightning and surge protection for solar PV DC power systems in Nigeria. 2-pole enclosure included. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/protective-device/pv40-200-v-c-s-200v-dc-surge-protective-device-2-pole-enclosure"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers",
+      "seconds_to_headers": 0.908,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Relay Voltage Stabilizers in Nigeria \u2013 Fast, Affordable Protection | PRAG",
+      "description": "PRAG relay voltage stabilizers deliver fast, affordable voltage protection for home and office appliances across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+      "seconds_to_headers": 0.911,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10KVA Relay Voltage Stabilizer (95-270V) | PRAG",
+      "description": "Wide&nbsp;Voltage&nbsp;Range:&nbsp;Handles&nbsp;input&nbsp;voltage&nbsp;from&nbsp;95-270V,&nbsp;ideal&nbsp;for&nbsp;areas&nbsp;with&nbsp;inconsistent&nbsp;",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2",
+      "seconds_to_headers": 0.843,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10KVA Relay Voltage Stabilizer (95-270V) | PRAG",
+      "description": "Wide&nbsp;Voltage&nbsp;Range:&nbsp;Handles&nbsp;input&nbsp;voltage&nbsp;from&nbsp;95-270V,&nbsp;ideal&nbsp;for&nbsp;areas&nbsp;with&nbsp;inconsistent&nbsp;",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v",
+      "seconds_to_headers": 0.707,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "15KVA Relay Voltage Stabilizer (45-280V) | PRAG",
+      "description": "Central Stabilizer for your entire Home/Office. Input Voltage (45V-280V)\n\nWide Input Voltage Range: Handles voltages from 45V to 280V effortlessly.\nCompreh",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2",
+      "seconds_to_headers": 0.979,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "15KVA Relay Voltage Stabilizer (45-280V) | PRAG",
+      "description": "Wide&nbsp;Voltage&nbsp;Range:&nbsp;Handles&nbsp;input&nbsp;voltage&nbsp;from&nbsp;45-280V,&nbsp;ideal&nbsp;for&nbsp;areas&nbsp;with&nbsp;inconsistent&nbsp;",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v",
+      "seconds_to_headers": 0.859,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "20kVA Relay Voltage Stabilizer (45-280V) in Nigeria | PRAG",
+      "description": "PRAG 20kVA relay voltage stabilizer \u2014 wide 45-280V input range for Nigerian commercial facilities with severe voltage dips. Delivers steady 220V to protect equipment and machinery. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/20kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v",
+      "seconds_to_headers": 0.727,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "25kVA Relay Voltage Stabilizer (45-280V) in Nigeria | PRAG",
+      "description": "PRAG 25kVA relay voltage stabilizer \u2014 wide 45-280V input handles extreme voltage dips in Nigerian commercial and light-industrial sites. Steady 220V output protects motors and equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/25kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v",
+      "seconds_to_headers": 0.713,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "30kVA Relay Voltage Stabilizer (45-280V) in Nigeria | PRAG",
+      "description": "PRAG 30kVA relay voltage stabilizer \u2014 high-capacity 45-280V input for Nigerian industrial facilities with severe voltage fluctuation. Protects heavy equipment with steady 220V output. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/30kva-relay-voltage-stabilizer-45-280v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v",
+      "seconds_to_headers": 0.732,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5kVA Relay Voltage Stabilizer (95-270V) in Nigeria | PRAG",
+      "description": "PRAG 5kVA relay voltage stabilizer \u2014 affordable 220V protection for home appliances in Nigerian areas with moderate voltage fluctuation. 95-270V input range. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-voltage-stabilizer-95-270v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v",
+      "seconds_to_headers": 0.73,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "5kVA Relay Voltage Stabilizer XTRA (95-280V) in Nigeria | PRAG",
+      "description": "PRAG 5kVA XTRA relay voltage stabilizer \u2014 wider 95-280V input range for Nigerian areas with severe voltage fluctuation. Protects home and office appliances with steady 220V output. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/relay-voltage-stabilizers/5kva-relay-xtra-power-voltage-stabilizer-95-280v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers",
+      "seconds_to_headers": 0.727,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Servo Voltage Stabilizers in Nigeria \u2013 Precise Voltage Correction | PRAG",
+      "description": "PRAG servo voltage stabilizers provide precise voltage correction for sensitive and high-value equipment in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "seconds_to_headers": 0.967,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "100kVA 3-Phase Servo Voltage Stabilizer (304-456V) in Nigeria | PRAG",
+      "description": "PRAG 100kVA 3-phase servo voltage stabilizer \u2014 304-456V input for heavy Nigerian industrial installations. Servo-motor regulation delivers steady 380V output for large motors and plant equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/100kva-3-phase-servo-voltage-stabilizer-304-456v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v",
+      "seconds_to_headers": 0.723,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10kVA Servo Voltage Stabilizer (100-250V) in Nigeria | PRAG",
+      "description": "PRAG 10kVA servo voltage stabilizer \u2014 precise voltage correction for sensitive Nigerian equipment. 100-250V input, steady 220V output. Servo motor technology for tight regulation. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-100-250v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v",
+      "seconds_to_headers": 0.736,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10kVA Servo Voltage Stabilizer (130-250V) in Nigeria | PRAG",
+      "description": "PRAG 10kVA servo voltage stabilizer \u2014 130-250V input for Nigerian locations with narrower voltage variation. Precise servo-motor regulation delivers steady 220V for sensitive equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/10kva-servo-voltage-stabilizer-130-250v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v",
+      "seconds_to_headers": 0.75,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "15kVA Servo Voltage Stabilizer (100-260V) in Nigeria | PRAG",
+      "description": "PRAG 15kVA servo voltage stabilizer \u2014 100-260V input with precise servo-motor correction for Nigerian offices and workshops with sensitive equipment. Steady 220V output, \u00b13% regulation. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/15kva-servo-voltage-stabilizer-100-260v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v",
+      "seconds_to_headers": 1.028,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "200kVA Servo Voltage Stabilizer (304-456V) in Nigeria | PRAG",
+      "description": "PRAG 200kVA 3-phase servo voltage stabilizer \u2014 304-456V input for heavy Nigerian industrial plants. High-capacity servo-motor regulation delivers steady 380V for large-scale machinery and equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation",
+      "seconds_to_headers": 0.892,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "200kVA Servo Voltage Stabilizer Independent Phase Regulation in Nigeria | PRAG",
+      "description": "PRAG 200kVA 3-phase servo stabilizer with independent phase regulation \u2014 each phase corrected individually for unbalanced Nigerian industrial loads. 304-456V input, steady 380V output. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/200kva-3-phase-servo-voltage-stabilizer-304-456v-independent-phase-regulation"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v",
+      "seconds_to_headers": 0.795,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "20kVA Servo Voltage Stabilizer (80-260V) in Nigeria | PRAG",
+      "description": "PRAG 20kVA servo voltage stabilizer \u2014 very wide 80-260V input for Nigerian commercial sites with extreme voltage fluctuation. Servo-motor precision delivers steady 220V for sensitive loads. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/20kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "seconds_to_headers": 0.942,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "30kVA 3-Phase Servo Voltage Stabilizer (260-456V) in Nigeria | PRAG",
+      "description": "PRAG 30kVA 3-phase servo voltage stabilizer \u2014 260-456V input for Nigerian industrial three-phase equipment. Servo-motor regulation delivers steady 380V output for motors and machinery. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/30kva-3-phase-servo-voltage-stabilizer-260-456v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v",
+      "seconds_to_headers": 0.798,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "30kVA Servo Voltage Stabilizer (80-260V) in Nigeria | PRAG",
+      "description": "PRAG 30kVA servo voltage stabilizer \u2014 high-capacity 80-260V input for Nigerian industrial facilities with extreme voltage variation. Servo-motor precision protects sensitive three-phase equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/30kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v",
+      "seconds_to_headers": 0.944,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "50kVA Servo Voltage Stabilizer (80-260V) in Nigeria | PRAG",
+      "description": "PRAG 50kVA servo voltage stabilizer \u2014 very high-capacity 80-260V input for Nigerian industrial plants with severe voltage fluctuation. Servo-motor regulation delivers steady 220V for heavy loads. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/50kva-servo-voltage-stabilizer-80-260v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/servo-voltage-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/servo-voltage-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v",
+      "seconds_to_headers": 1.039,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "60kVA 3-Phase Servo Voltage Stabilizer (260-456V) in Nigeria | PRAG",
+      "description": "PRAG 60kVA 3-phase servo voltage stabilizer \u2014 260-456V input for Nigerian industrial three-phase loads. High-capacity servo-motor regulation delivers steady 380V for heavy machinery and plant equipment. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/servo-voltage-stabilizers/60kva-3-phase-servo-voltage-stabilizer-260-456v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar",
+      "seconds_to_headers": 1.036,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Products in Nigeria \u2013 Panels, Charge Controllers & Solar Equipment | PRAG",
+      "description": "Browse PRAG solar products \u2014 solar panels, charge controllers and solar equipment for residential and commercial solar setups in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/solar"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-charge-controllers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-charge-controllers",
+      "seconds_to_headers": 0.743,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Charge Controllers in Nigeria \u2013 MPPT & PWM Controllers | PRAG",
+      "description": "PRAG solar charge controllers \u2014 MPPT and PWM controllers for optimal solar charging and battery protection in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/solar-charge-controllers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable",
+      "seconds_to_headers": 0.951,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "EPSolar Remote Display with Cable | PRAG",
+      "description": "EPSolar remote display and program controller with cable \u2014 monitor and configure EPSolar solar charge controllers remotely in Nigerian solar installations. Specs, pricing and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/solar-charge-controllers/epsolar-remote-display-with-cable"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller",
+      "seconds_to_headers": 0.732,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "40A MPPT Solar Charge Controller in Nigeria | PRAG",
+      "description": "PRAG 40A MPPT solar charge controller \u2014 maximum power point tracking for efficient solar charging and battery protection in Nigerian solar systems. Compatible with lead-acid and lithium batteries. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/solar-charge-controllers/prag-40a-mppt-solar-charge-controller"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels",
+      "seconds_to_headers": 0.742,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Panels in Nigeria \u2013 High-Efficiency Panels for Home & Business | PRAG",
+      "description": "Buy high-efficiency PRAG solar panels in Nigeria \u2014 for residential and commercial solar installations. Durable, high-output, built for Nigerian conditions.",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel",
+      "seconds_to_headers": 0.969,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "455W Canadian Mono Panel | PRAG",
+      "description": "High Quality and Efficient Canadian Solar Panel",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels/480w-jinko-mono-panel",
+      "seconds_to_headers": 0.906,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "480W Jinko Mono Panel | PRAG",
+      "description": "High Quality and Efficient Canadian Solar Panel\n\n&nbsp;",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels/480w-jinko-mono-panel"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels/535w-jinko-mono-solar-panel",
+      "seconds_to_headers": 0.902,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "535W Jinko Mono Solar Panel in Nigeria | PRAG",
+      "description": "PRAG 535W Jinko monocrystalline solar panel \u2014 high-efficiency module for residential and commercial solar installations in Nigeria. Durable build, excellent low-light performance. Specs and availability.",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels/535w-jinko-mono-solar-panel"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels/540w-mono-panel",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels/540w-mono-panel",
+      "seconds_to_headers": 0.707,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "540W Mono Panel | PRAG",
+      "description": "High Quality and Efficient Canadian Solar Panel\n\n\nOrder Now\n&nbsp;",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels/540w-mono-panel"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel",
+      "seconds_to_headers": 0.751,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "595W Canadian Mono Panel | PRAG",
+      "description": "High Quality and Efficient Canadian Solar Panel",
+      "canonicals": [
+        "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/thyristor-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/thyristor-stabilizers",
+      "seconds_to_headers": 0.908,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Thyristor Stabilizers in Nigeria \u2013 Maintenance-Free, High Precision | PRAG",
+      "description": "PRAG thyristor stabilizers offer maintenance-free, high-precision voltage stabilization for industrial and commercial use in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v",
+      "seconds_to_headers": 0.941,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10kVA Thyristor Voltage Stabilizer (50-255V) in Nigeria | PRAG",
+      "description": "PRAG 10kVA thyristor voltage stabilizer \u2014 maintenance-free solid-state regulation with very wide 50-255V input for Nigerian areas with severe voltage fluctuation. No moving parts, instant response. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v",
+      "seconds_to_headers": 0.926,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "10kVA Thyristor Voltage Stabilizer (95-250V) in Nigeria | PRAG",
+      "description": "PRAG 10kVA thyristor voltage stabilizer \u2014 solid-state maintenance-free regulation with 95-250V input for Nigerian sites with moderate voltage fluctuation. Instant response, no moving parts. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/10kva-thyristor-voltage-stabilizer-95-250v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v",
+      "seconds_to_headers": 0.875,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "20kVA Thyristor Voltage Stabilizer (50-255V) in Nigeria | PRAG",
+      "description": "PRAG 20kVA thyristor voltage stabilizer \u2014 maintenance-free solid-state regulation with very wide 50-255V input for Nigerian commercial facilities with severe voltage dips. No moving parts. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/20kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v",
+      "seconds_to_headers": 0.7,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "30kVA Thyristor Voltage Stabilizer (50-255V) in Nigeria | PRAG",
+      "description": "PRAG 30kVA thyristor voltage stabilizer \u2014 high-capacity maintenance-free solid-state regulation with 50-255V input for Nigerian industrial sites with extreme voltage fluctuation. No moving parts. Specs and pricing.",
+      "canonicals": [
+        "https://www.prag.global/products/thyristor-stabilizers/30kva-thyristor-voltage-stabilizer-50-255v"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Product"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/products/voltage-stabilizers",
+      "status": 200,
+      "final_url": "https://www.prag.global/products/voltage-stabilizers",
+      "seconds_to_headers": 0.982,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Voltage Stabilizers in Nigeria \u2013 Relay, Servo & Thyristor | PRAG",
+      "description": "Buy PRAG voltage stabilizers in Nigeria \u2014 relay, servo and thyristor stabilizers that protect appliances and equipment from voltage fluctuations.",
+      "canonicals": [
+        "https://www.prag.global/products/voltage-stabilizers"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/resources",
+      "status": 200,
+      "final_url": "https://www.prag.global/resources",
+      "seconds_to_headers": 0.674,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Technical Resources | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/resources"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/return-policy",
+      "status": 200,
+      "final_url": "https://www.prag.global/return-policy",
+      "seconds_to_headers": 0.743,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Returns & Refund Policy | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/return-policy"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/shipping-policy",
+      "status": 200,
+      "final_url": "https://www.prag.global/shipping-policy",
+      "seconds_to_headers": 0.756,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Shipping Policy | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/shipping-policy"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions",
+      "seconds_to_headers": 0.721,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Power Solutions in Nigeria \u2013 Residential, Commercial & Industrial | PRAG",
+      "description": "PRAG engineers complete power solutions across Nigeria \u2014 residential, commercial and industrial systems for backup, solar and voltage stabilization.",
+      "canonicals": [
+        "https://www.prag.global/solutions"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/backup-power",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/backup-power",
+      "seconds_to_headers": 0.742,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Backup Power Solutions in Nigeria \u2013 Inverter & Battery Backup | PRAG",
+      "description": "PRAG backup power solutions \u2014 inverter and battery systems that keep Nigerian homes and businesses running through outages. Reduce generator dependence.",
+      "canonicals": [
+        "https://www.prag.global/solutions/backup-power"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/commercial",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/commercial",
+      "seconds_to_headers": 0.668,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Commercial Power Solutions in Nigeria \u2013 Backup, Solar & Stabilization | PRAG",
+      "description": "PRAG commercial power solutions \u2014 backup power, solar and voltage stabilization for offices, retail, hospitals and hospitality across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/solutions/commercial"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/industrial",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/industrial",
+      "seconds_to_headers": 0.79,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Industrial Power Solutions in Nigeria \u2013 Heavy-Duty Power Engineering | PRAG",
+      "description": "PRAG industrial power solutions \u2014 heavy-duty voltage stabilization, backup and solar systems engineered for factories, plants and large facilities in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/solutions/industrial"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/residential",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/residential",
+      "seconds_to_headers": 0.913,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Residential Power Solutions in Nigeria \u2013 Home Backup, Solar & Stabilizers | PRAG",
+      "description": "PRAG residential power solutions \u2014 home backup power, solar systems and voltage stabilizers that keep Nigerian homes powered and protected.",
+      "canonicals": [
+        "https://www.prag.global/solutions/residential"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/solar-energy",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/solar-energy",
+      "seconds_to_headers": 0.768,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Energy Systems in Nigeria \u2013 Solar Installation & Design | PRAG",
+      "description": "PRAG solar energy systems \u2014 design and installation of solar power systems for Nigerian homes and businesses. Lower energy costs, reduce generator dependence.",
+      "canonicals": [
+        "https://www.prag.global/solutions/solar-energy"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/voltage-stabilization-protection",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/voltage-stabilization-protection",
+      "seconds_to_headers": 1.023,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Voltage Stabilization & Protection in Nigeria \u2013 Solve Voltage Fluctuation | PRAG",
+      "description": "PRAG voltage stabilization and protection solutions \u2014 engineering and products that solve voltage fluctuation and protect equipment across Nigerian facilities.",
+      "canonicals": [
+        "https://www.prag.global/solutions/voltage-stabilization-protection"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/technical-support",
+      "status": 200,
+      "final_url": "https://www.prag.global/technical-support",
+      "seconds_to_headers": 0.71,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Technical Support | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/technical-support"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/terms-of-use",
+      "status": 200,
+      "final_url": "https://www.prag.global/terms-of-use",
+      "seconds_to_headers": 0.817,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Terms of Use | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/terms-of-use"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/warranty",
+      "status": 200,
+      "final_url": "https://www.prag.global/warranty",
+      "seconds_to_headers": 0.734,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Product Warranty | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/warranty"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    }
+  ],
+  "additional_link_destinations": [
+    {
+      "url": "http://www.prag.global",
+      "status": 308,
+      "title": "",
+      "description": "",
+      "canonicals": [],
+      "robots": "",
+      "schemas": []
+    },
+    {
+      "url": "https://www.prag.global",
+      "status": 200,
+      "final_url": "https://www.prag.global",
+      "seconds_to_headers": 0.593,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "PRAG \u2013 Inverters, Stabilizers, Batteries & Solar Solutions in Nigeria",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "WebSite"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/7-things-nobody-tells-you-before-installing-a-solar-inverter-system",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/7-things-nobody-tells-you-before-installing-a-solar-inverter-system",
+      "seconds_to_headers": 0.858,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "7 Things You Should Know Before Installing a Solar Power System",
+      "description": "Planning to install a solar power system? Discover seven important things to consider, from understanding your power needs and choosing the right batteries to p",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/7-things-nobody-tells-you-before-installing-a-solar-inverter-system"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/can-a-voltage-stabilizer-help-your-appliances-last-longer-3",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/can-a-voltage-stabilizer-help-your-appliances-last-longer-3",
+      "seconds_to_headers": 0.786,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Can a Voltage Stabilizer Help Your Appliances Last Longer?",
+      "description": "Unstable voltage can cause premature damage to electrical appliances and equipment. Discover how a voltage stabilizer helps reduce electrical stress, prevent fr",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/can-a-voltage-stabilizer-help-your-appliances-last-longer-3"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/knowledge-center/how-to-make-your-inverter-battery-last-longer",
+      "status": 200,
+      "final_url": "https://www.prag.global/knowledge-center/how-to-make-your-inverter-battery-last-longer",
+      "seconds_to_headers": 0.797,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "How to Make Your Inverter Battery Last Longer",
+      "description": "Learn seven practical ways to make your inverter battery last longer, from proper charging and regular maintenance to avoiding overload and unnecessary power co",
+      "canonicals": [
+        "https://www.prag.global/knowledge-center/how-to-make-your-inverter-battery-last-longer"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        },
+        {
+          "valid_json": true,
+          "type": "Article"
+        },
+        {
+          "valid_json": true,
+          "type": "BreadcrumbList"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/residential/home-backup-power",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/residential/home-backup-power",
+      "seconds_to_headers": 0.961,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Home Backup Power in Nigeria \u2013 Inverters, Batteries & Backup Systems | PRAG",
+      "description": "Complete home backup power systems, inverters and batteries from PRAG \u2014 keep your home powered through outages across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/solutions/residential/home-backup-power"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/residential/home-solar-systems",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/residential/home-solar-systems",
+      "seconds_to_headers": 0.813,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Home Solar Systems in Nigeria \u2013 Residential Solar Bundles | PRAG",
+      "description": "PRAG home solar systems \u2014 complete residential solar bundles with inverters and batteries for cleaner, cost-efficient energy in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/solutions/residential/home-solar-systems"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/solutions/residential/power-stabilization-protection",
+      "status": 200,
+      "final_url": "https://www.prag.global/solutions/residential/power-stabilization-protection",
+      "seconds_to_headers": 0.919,
+      "cache": "MISS",
+      "cache_control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Residential Voltage Stabilizers & Protection \u2013 Home Power Stabilization | PRAG",
+      "description": "PRAG residential voltage stabilizers \u2014 relay, servo, thyristor and advanced stabilizers that protect home appliances from voltage fluctuations in Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/solutions/residential/power-stabilization-protection"
+      ],
+      "robots": "index, follow",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/warranty/battery",
+      "status": 200,
+      "final_url": "https://www.prag.global/warranty/battery",
+      "seconds_to_headers": 0.923,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Lithium Battery Warranty | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/warranty/battery"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/warranty/inverter",
+      "status": 200,
+      "final_url": "https://www.prag.global/warranty/inverter",
+      "seconds_to_headers": 0.748,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Inverter Warranty | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/warranty/inverter"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/warranty/solar",
+      "status": 200,
+      "final_url": "https://www.prag.global/warranty/solar",
+      "seconds_to_headers": 0.94,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Solar Warranty | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/warranty/solar"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.prag.global/warranty/stabilizer",
+      "status": 200,
+      "final_url": "https://www.prag.global/warranty/stabilizer",
+      "seconds_to_headers": 0.764,
+      "cache": "HIT",
+      "cache_control": "public, max-age=0, must-revalidate",
+      "x_robots_tag": null,
+      "title": "Stabilizer Warranty | PRAG",
+      "description": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+      "canonicals": [
+        "https://www.prag.global/warranty/stabilizer"
+      ],
+      "robots": "",
+      "schemas": [
+        {
+          "valid_json": true,
+          "type": "Organization"
+        }
+      ]
+    }
+  ],
+  "duplicates": {
+    "title": [
+      {
+        "value": "%%title%%",
+        "urls": [
+          "https://www.prag.global/knowledge-center/benefits-of-stabilizer-batteries-for-uninterrupted-power-supply",
+          "https://www.prag.global/knowledge-center/maximizing-the-lifespan-of-stabilizer-batteries-maintenance-tips"
+        ]
+      },
+      {
+        "value": "3KW/24V Hybrid Inverter (3000W-MPPT) | PRAG",
+        "urls": [
+          "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt",
+          "https://www.prag.global/products/hybrid-inverters/3kw-24v-hybrid-inverter-3000w-mppt-2"
+        ]
+      },
+      {
+        "value": "10KVA Relay Voltage Stabilizer (95-270V) | PRAG",
+        "urls": [
+          "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+          "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2"
+        ]
+      },
+      {
+        "value": "15KVA Relay Voltage Stabilizer (45-280V) | PRAG",
+        "urls": [
+          "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v",
+          "https://www.prag.global/products/relay-voltage-stabilizers/15kva-relay-voltage-stabilizer-45-280v-2"
+        ]
+      }
+    ],
+    "description": [
+      {
+        "value": "Discover PRAG inverters, voltage stabilizers, lithium batteries and solar solutions for homes, businesses and industries across Nigeria.",
+        "urls": [
+          "https://www.prag.global/",
+          "https://www.prag.global/careers",
+          "https://www.prag.global/contact",
+          "https://www.prag.global/distributor",
+          "https://www.prag.global/faq",
+          "https://www.prag.global/free-power-assessment",
+          "https://www.prag.global/privacy",
+          "https://www.prag.global/resources",
+          "https://www.prag.global/return-policy",
+          "https://www.prag.global/shipping-policy",
+          "https://www.prag.global/technical-support",
+          "https://www.prag.global/terms-of-use",
+          "https://www.prag.global/warranty"
+        ]
+      },
+      {
+        "value": "Wide&nbsp;Voltage&nbsp;Range:&nbsp;Handles&nbsp;input&nbsp;voltage&nbsp;from&nbsp;95-270V,&nbsp;ideal&nbsp;for&nbsp;areas&nbsp;with&nbsp;inconsistent&nbsp;",
+        "urls": [
+          "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer",
+          "https://www.prag.global/products/relay-voltage-stabilizers/10kva-relay-95-270v-wall-voltage-stabilizer-2"
+        ]
+      },
+      {
+        "value": "High Quality and Efficient Canadian Solar Panel",
+        "urls": [
+          "https://www.prag.global/products/solar-panels/455w-canadian-mono-panel",
+          "https://www.prag.global/products/solar-panels/595w-canadian-mono-panel"
+        ]
+      }
+    ]
+  }
+}

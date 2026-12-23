@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Zap, Gauge, Sun, BatteryFull } from 'lucide-react';
 import WarrantyCard from '@/components/WarrantyCard';
 
-export const metadata: Metadata = { title: 'Product Warranty', alternates: { canonical: 'https://www.prag.global/warranty' } };
+export const metadata: Metadata = { description: "Find warranty information for PRAG inverters, voltage stabilizers, solar products and lithium batteries.", title: 'Product Warranty', alternates: { canonical: 'https://www.prag.global/warranty' } };
 
 const categories = [
   {

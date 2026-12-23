@@ -1,0 +1,10 @@
++							247 text PRAG · LOCAL VERIFICATION · NOT DEPLOYED
++							248 heading Script embed handling: before and after, Value: 1
++								249 text Script embed handling: before and after
++								252 heading Before: HTML passed as JavaScript, Value: 2
++									253 text Before: HTML passed as JavaScript
++								254 text Uncaught SyntaxError: Failed to execute 'appendChild' on 'Node': Unexpected token '<'
++								256 heading After: parsed embeds via deferred Next Script, Value: 2
++									257 text After: parsed embeds via deferred Next Script
++								258 text PASS
++								259 text Inline sequence:  3  / 3 External script executions:  1  / 1 New-path runtime exceptions:  0

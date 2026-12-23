@@ -150,7 +150,7 @@ export default async function ProblemsSection() {
                   </span>
                 ))}
               </h2>
-              <p className="text-[#787878] text-[16px] md:text-[20px] font-normal font-['Onest'] leading-[1.6] max-w-[600px] md:max-w-[520px]">
+              <p className="text-[#666666] text-[16px] md:text-[20px] font-normal font-['Onest'] leading-[1.6] max-w-[600px] md:max-w-[520px]">
                 <SentenceText text={content.header.description} />
               </p>
             </div>
@@ -167,7 +167,7 @@ export default async function ProblemsSection() {
                   <h3 className="self-stretch text-black text-[22px] sm:text-2xl font-bold font-['Onest'] leading-snug">
                     {p.title}
                   </h3>
-                  <p className="self-stretch text-[#787878] text-[16px] sm:text-lg font-normal font-['Onest'] leading-normal">
+                  <p className="self-stretch text-[#666666] text-[16px] sm:text-lg font-normal font-['Onest'] leading-normal">
                     <SentenceText text={p.desc} />
                   </p>
                 </div>

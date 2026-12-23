@@ -39,10 +39,10 @@ function PostCard({ post, categories }: { post: WPPost; categories: WPCategory[]
             </span>
           )}
           {secondaryCat && (
-            <span className="text-[#787878] text-sm font-normal font-['Onest'] leading-normal">{secondaryCat.name}</span>
+            <span className="text-[#666666] text-sm font-normal font-['Onest'] leading-normal">{secondaryCat.name}</span>
           )}
           {!secondaryCat && (
-            <span className="text-[#787878] text-sm font-normal font-['Onest'] leading-normal" suppressHydrationWarning>
+            <span className="text-[#666666] text-sm font-normal font-['Onest'] leading-normal" suppressHydrationWarning>
               {readTime(post)}
             </span>
           )}
@@ -55,7 +55,7 @@ function PostCard({ post, categories }: { post: WPPost; categories: WPCategory[]
         />
 
         {/* Excerpt */}
-        <p className="text-[#787878] text-[14px] font-normal font-['Onest'] leading-normal line-clamp-2 flex-1">
+        <p className="text-[#666666] text-[14px] font-normal font-['Onest'] leading-normal line-clamp-2 flex-1">
           {stripHtml(post.excerpt.rendered)}
         </p>
 

@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: corporate: plain JavaScript remains intact, including HTML strings
+ok 1 - corporate: plain JavaScript remains intact, including HTML strings
+  ---
+  duration_ms: 0.854833
+  ...
+# Subtest: corporate: script wrappers reproduce the before exception and parsed inline code executes
+ok 2 - corporate: script wrappers reproduce the before exception and parsed inline code executes
+  ---
+  duration_ms: 2.724959
+  ...
+# Subtest: corporate: external source attributes are parsed without decoding JavaScript bodies
+ok 3 - corporate: external source attributes are parsed without decoding JavaScript bodies
+  ---
+  duration_ms: 0.358416
+  ...
+# Subtest: corporate: comments, noscript content and other HTML remain inert
+ok 4 - corporate: comments, noscript content and other HTML remain inert
+  ---
+  duration_ms: 0.17575
+  ...
+# Subtest: corporate: types, supported attributes and first duplicate values are preserved
+ok 5 - corporate: types, supported attributes and first duplicate values are preserved
+  ---
+  duration_ms: 0.115417
+  ...
+# Subtest: corporate: rendering uses deferred Next Scripts with distinct ids and clean bodies
+ok 6 - corporate: rendering uses deferred Next Scripts with distinct ids and clean bodies
+  ---
+  duration_ms: 46.508292
+  ...
+# Subtest: shop: plain JavaScript remains intact, including HTML strings
+ok 7 - shop: plain JavaScript remains intact, including HTML strings
+  ---
+  duration_ms: 0.281
+  ...
+# Subtest: shop: script wrappers reproduce the before exception and parsed inline code executes
+ok 8 - shop: script wrappers reproduce the before exception and parsed inline code executes
+  ---
+  duration_ms: 1.594417
+  ...
+# Subtest: shop: external source attributes are parsed without decoding JavaScript bodies
+ok 9 - shop: external source attributes are parsed without decoding JavaScript bodies
+  ---
+  duration_ms: 0.862042
+  ...
+# Subtest: shop: comments, noscript content and other HTML remain inert
+ok 10 - shop: comments, noscript content and other HTML remain inert
+  ---
+  duration_ms: 0.358917
+  ...
+# Subtest: shop: types, supported attributes and first duplicate values are preserved
+ok 11 - shop: types, supported attributes and first duplicate values are preserved
+  ---
+  duration_ms: 0.125125
+  ...
+# Subtest: shop: rendering uses deferred Next Scripts with distinct ids and clean bodies
+ok 12 - shop: rendering uses deferred Next Scripts with distinct ids and clean bodies
+  ---
+  duration_ms: 10.293792
+  ...
+# Subtest: local redirects preserve operational queries and repeated query values
+ok 13 - local redirects preserve operational queries and repeated query values
+  ---
+  duration_ms: 1.410833
+  ...
+# Subtest: configured destination query values take precedence and fragments remain intact
+ok 14 - configured destination query values take precedence and fragments remain intact
+  ---
+  duration_ms: 0.428333
+  ...
+# Subtest: PRAG shop handoffs preserve campaign/linker parameters and omit unrelated input
+ok 15 - PRAG shop handoffs preserve campaign/linker parameters and omit unrelated input
+  ---
+  duration_ms: 0.870833
+  ...
+# Subtest: actual cart, checkout and account legacy middleware handoffs retain campaign parameters in one hop
+ok 16 - actual cart, checkout and account legacy middleware handoffs retain campaign parameters in one hop
+  ---
+  duration_ms: 2.078375
+  ...
+# Subtest: all static legacy rules preserve their existing destination and retired URLs remain 410
+ok 17 - all static legacy rules preserve their existing destination and retired URLs remain 410
+  ---
+  duration_ms: 14.272916
+  ...
+# Subtest: shop canonical taxonomy matches the main site policy
+ok 18 - shop canonical taxonomy matches the main site policy
+  ---
+  duration_ms: 1.01675
+  ...
+# Subtest: shop product metadata chooses the main canonical independently of WooCommerce category order
+ok 19 - shop product metadata chooses the main canonical independently of WooCommerce category order
+  ---
+  duration_ms: 98.407375
+  ...
+# Subtest: products outside the main catalogue keep shop usability without advertising a nonexistent main canonical
+ok 20 - products outside the main catalogue keep shop usability without advertising a nonexistent main canonical
+  ---
+  duration_ms: 23.961416
+  ...
+# Subtest: shop category metadata resolves main aliases and noindexes categories outside the main catalogue
+ok 21 - shop category metadata resolves main aliases and noindexes categories outside the main catalogue
+  ---
+  duration_ms: 77.178916
+  ...
+# Subtest: product schema retains valid source price, currency and identifiers without fabricated ratings
+ok 22 - product schema retains valid source price, currency and identifiers without fabricated ratings
+  ---
+  duration_ms: 0.741166
+  ...
+# Subtest: unpriced and invalid-price product schema omits offers
+ok 23 - unpriced and invalid-price product schema omits offers
+  ---
+  duration_ms: 0.350875
+  ...
+# Subtest: product schema maps known stock states and omits an unknown state instead of asserting stock
+ok 24 - product schema maps known stock states and omits an unknown state instead of asserting stock
+  ---
+  duration_ms: 0.504917
+  ...
+# Subtest: corporate: forms retain one lead event and gain distinct reporting dimensions
+ok 25 - corporate: forms retain one lead event and gain distinct reporting dimensions
+  ---
+  duration_ms: 0.85675
+  ...
+# Subtest: corporate: saved granular consent survives reload without granting the other category
+ok 26 - corporate: saved granular consent survives reload without granting the other category
+  ---
+  duration_ms: 0.356541
+  ...
+# Subtest: corporate: unanswered, incomplete and malformed saved choices stay denied
+ok 27 - corporate: unanswered, incomplete and malformed saved choices stay denied
+  ---
+  duration_ms: 0.107
+  ...
+# Subtest: corporate: stale local storage cannot broaden the saved cookie categories
+ok 28 - corporate: stale local storage cannot broaden the saved cookie categories
+  ---
+  duration_ms: 21.937833
+  ...
+# Subtest: corporate: required events route once to direct GA4 and Meta
+ok 29 - corporate: required events route once to direct GA4 and Meta
+  ---
+  duration_ms: 100.878042
+  ...
+# Subtest: corporate: denied consent prevents all required event dispatch
+ok 30 - corporate: denied consent prevents all required event dispatch
+  ---
+  duration_ms: 83.021541
+  ...
+# Subtest: corporate: GTM-managed providers receive one canonical event without direct duplicates
+ok 31 - corporate: GTM-managed providers receive one canonical event without direct duplicates
+  ---
+  duration_ms: 40.456209
+  ...
+# Subtest: corporate: delayed bootstrap retains events and flushes exactly once
+ok 32 - corporate: delayed bootstrap retains events and flushes exactly once
+  ---
+  duration_ms: 61.021292
+  ...
+# Subtest: corporate: withdrawal discards queued events even after later regrant
+ok 33 - corporate: withdrawal discards queued events even after later regrant
+  ---
+  duration_ms: 31.225959
+  ...
+# Subtest: corporate: destination changes and disabled providers discard old queued events
+ok 34 - corporate: destination changes and disabled providers discard old queued events
+  ---
+  duration_ms: 35.408
+  ...
+# Subtest: corporate: preconfiguration events retain the original consent categories
+ok 35 - corporate: preconfiguration events retain the original consent categories
+  ---
+  duration_ms: 36.325875
+  ...
+# Subtest: corporate: denied events are not replayed after configuration and consent arrive
+ok 36 - corporate: denied events are not replayed after configuration and consent arrive
+  ---
+  duration_ms: 20.680667
+  ...
+# Subtest: corporate: queues are bounded and duplicate delayed page views send once
+ok 37 - corporate: queues are bounded and duplicate delayed page views send once
+  ---
+  duration_ms: 27.982792
+  ...
+# Subtest: corporate: TikTok and Snapchat receive the initial page once after bootstrap
+ok 38 - corporate: TikTok and Snapchat receive the initial page once after bootstrap
+  ---
+  duration_ms: 23.303209
+  ...
+# Subtest: corporate: all required destinations still recheck current consent at flush
+ok 39 - corporate: all required destinations still recheck current consent at flush
+  ---
+  duration_ms: 16.51125
+  ...
+# Subtest: corporate: trackLead sends the assessment as one segmented generate_lead
+ok 40 - corporate: trackLead sends the assessment as one segmented generate_lead
+  ---
+  duration_ms: 5.689
+  ...
+# Subtest: shop: forms retain one lead event and gain distinct reporting dimensions
+ok 41 - shop: forms retain one lead event and gain distinct reporting dimensions
+  ---
+  duration_ms: 0.100583
+  ...
+# Subtest: shop: saved granular consent survives reload without granting the other category
+ok 42 - shop: saved granular consent survives reload without granting the other category
+  ---
+  duration_ms: 0.444875
+  ...
+# Subtest: shop: unanswered, incomplete and malformed saved choices stay denied
+ok 43 - shop: unanswered, incomplete and malformed saved choices stay denied
+  ---
+  duration_ms: 0.114667
+  ...
+# Subtest: shop: stale local storage cannot broaden the saved cookie categories
+ok 44 - shop: stale local storage cannot broaden the saved cookie categories
+  ---
+  duration_ms: 3.3725
+  ...
+# Subtest: shop: required events route once to direct GA4 and Meta
+ok 45 - shop: required events route once to direct GA4 and Meta
+  ---
+  duration_ms: 17.637416
+  ...
+# Subtest: shop: denied consent prevents all required event dispatch
+ok 46 - shop: denied consent prevents all required event dispatch
+  ---
+  duration_ms: 13.656292
+  ...
+# Subtest: shop: GTM-managed providers receive one canonical event without direct duplicates
+ok 47 - shop: GTM-managed providers receive one canonical event without direct duplicates
+  ---
+  duration_ms: 21.160667
+  ...
+# Subtest: shop: delayed bootstrap retains events and flushes exactly once
+ok 48 - shop: delayed bootstrap retains events and flushes exactly once
+  ---
+  duration_ms: 16.507625
+  ...
+# Subtest: shop: withdrawal discards queued events even after later regrant
+ok 49 - shop: withdrawal discards queued events even after later regrant
+  ---
+  duration_ms: 12.308334
+  ...
+# Subtest: shop: destination changes and disabled providers discard old queued events
+ok 50 - shop: destination changes and disabled providers discard old queued events
+  ---
+  duration_ms: 13.497084
+  ...
+# Subtest: shop: preconfiguration events retain the original consent categories
+ok 51 - shop: preconfiguration events retain the original consent categories
+  ---
+  duration_ms: 11.298167
+  ...
+# Subtest: shop: denied events are not replayed after configuration and consent arrive
+ok 52 - shop: denied events are not replayed after configuration and consent arrive
+  ---
+  duration_ms: 29.380541
+  ...
+# Subtest: shop: queues are bounded and duplicate delayed page views send once
+ok 53 - shop: queues are bounded and duplicate delayed page views send once
+  ---
+  duration_ms: 27.952916
+  ...
+# Subtest: shop: TikTok and Snapchat receive the initial page once after bootstrap
+ok 54 - shop: TikTok and Snapchat receive the initial page once after bootstrap
+  ---
+  duration_ms: 26.7655
+  ...
+# Subtest: shop: all required destinations still recheck current consent at flush
+ok 55 - shop: all required destinations still recheck current consent at flush
+  ---
+  duration_ms: 20.565833
+  ...
+# Subtest: shop: trackLead sends the assessment as one segmented generate_lead
+ok 56 - shop: trackLead sends the assessment as one segmented generate_lead
+  ---
+  duration_ms: 3.379708
+  ...
+# Subtest: persisted WooCommerce payment date qualifies paid orders without a set_paid response field
+ok 57 - persisted WooCommerce payment date qualifies paid orders without a set_paid response field
+  ---
+  duration_ms: 1.215167
+  ...
+# Subtest: unpaid, invalid-date, pending, failed and refunded orders do not qualify as purchases
+ok 58 - unpaid, invalid-date, pending, failed and refunded orders do not qualify as purchases
+  ---
+  duration_ms: 0.115083
+  ...
+# Subtest: payment verification succeeds only after persisted paid-state readback
+ok 59 - payment verification succeeds only after persisted paid-state readback
+  ---
+  duration_ms: 8.403542
+  ...
+# Subtest: an already paid matching order is not marked paid again
+ok 60 - an already paid matching order is not marked paid again
+  ---
+  duration_ms: 4.704083
+  ...
+# Subtest: failed persistence and unpaid readback remain pending without successful purchase confirmation
+ok 61 - failed persistence and unpaid readback remain pending without successful purchase confirmation
+  ---
+  duration_ms: 14.99425
+  ...
+# Subtest: mismatched payment amount, currency or reference cannot mark an order paid
+ok 62 - mismatched payment amount, currency or reference cannot mark an order paid
+  ---
+  duration_ms: 17.908666
+  ...
+# Subtest: article metadata falls back from unresolved CMS template variables
+ok 63 - article metadata falls back from unresolved CMS template variables
+  ---
+  duration_ms: 3.154333
+  ...
+# Subtest: valid editorial metadata keeps precedence
+ok 64 - valid editorial metadata keeps precedence
+  ---
+  duration_ms: 0.395708
+  ...
+# Subtest: structured data preserves text without terminating its script element
+ok 65 - structured data preserves text without terminating its script element
+  ---
+  duration_ms: 18.155833
+  ...
+# Subtest: hero renders one optimised image with a separate mobile source
+ok 66 - hero renders one optimised image with a separate mobile source
+  ---
+  duration_ms: 167.423334
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 66
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1684.99975

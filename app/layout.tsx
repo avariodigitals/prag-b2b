@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import Image from 'next/image';
 import Script from 'next/script';
+import AdminScripts from '@/components/AdminScripts';
 import './globals.css';
 import CookieConsentLoader from '@/components/CookieConsentLoader';
 import MarketingTrackingLoader from '@/components/MarketingTrackingLoader';
@@ -137,25 +138,25 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <CookieConsentLoader />
         <MarketingTrackingLoader />
         {scripts?.head && (
-          <Script
+          <AdminScripts
             id="prag-admin-head-scripts"
             strategy="afterInteractive"
-            dangerouslySetInnerHTML={{ __html: scripts.head }}
+            snippet={scripts.head}
           />
         )}
         {!marketingIntegrationsEnabled && legacyGtmId && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${legacyGtmId}`} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} /></noscript>}
         {scripts?.body && (
-          <Script
+          <AdminScripts
             id="prag-admin-body-scripts"
             strategy="lazyOnload"
-            dangerouslySetInnerHTML={{ __html: scripts.body }}
+            snippet={scripts.body}
           />
         )}
         {zohoOneScript && (
-          <Script
+          <AdminScripts
             id="prag-zoho-one"
             strategy="lazyOnload"
-            dangerouslySetInnerHTML={{ __html: zohoOneScript }}
+            snippet={zohoOneScript}
           />
         )}
         <Script
@@ -205,17 +206,17 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           )}
         </div>
         {scripts?.footer && (
-          <Script
+          <AdminScripts
             id="prag-admin-footer-scripts"
             strategy="lazyOnload"
-            dangerouslySetInnerHTML={{ __html: scripts.footer }}
+            snippet={scripts.footer}
           />
         )}
         {customDomainHook && (
-          <Script
+          <AdminScripts
             id="prag-custom-domain-hook"
             strategy="lazyOnload"
-            dangerouslySetInnerHTML={{ __html: customDomainHook }}
+            snippet={customDomainHook}
           />
         )}
       </body>

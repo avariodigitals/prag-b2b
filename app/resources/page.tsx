@@ -4,7 +4,7 @@ import TechResourcesView from '@/components/TechResourcesView';
 import type { Metadata } from 'next';
 import { getProducts, type Product } from '@/lib/woocommerce';
 
-export const metadata: Metadata = { title: 'Technical Resources', alternates: { canonical: 'https://www.prag.global/resources' } };
+export const metadata: Metadata = { description: "Browse PRAG technical resources, product documentation and downloads.", title: 'Technical Resources', alternates: { canonical: 'https://www.prag.global/resources' } };
 
 interface Props {
   searchParams: Promise<{ product?: string }>;

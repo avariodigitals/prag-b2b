@@ -1,0 +1,55 @@
+{
+  "site": "b2b",
+  "counts": {
+    "info": 0,
+    "low": 0,
+    "moderate": 2,
+    "high": 4,
+    "critical": 1,
+    "total": 7
+  },
+  "packages": [
+    {
+      "name": "baseline-browser-mapping",
+      "severity": "moderate",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "nanoid",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 2
+    },
+    {
+      "name": "next",
+      "severity": "critical",
+      "fixAvailable": true,
+      "advisory_count": 25
+    },
+    {
+      "name": "postcss",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 2
+    },
+    {
+      "name": "semver",
+      "severity": "moderate",
+      "fixAvailable": true,
+      "advisory_count": 1
+    },
+    {
+      "name": "sharp",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 3
+    },
+    {
+      "name": "source-map-js",
+      "severity": "high",
+      "fixAvailable": true,
+      "advisory_count": 1
+    }
+  ]
+}

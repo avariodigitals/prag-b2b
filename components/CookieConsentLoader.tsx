@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { setMarketingConsent } from '@/lib/marketingConsent';
+import { getMarketingConsent, setMarketingConsent } from '@/lib/marketingConsent';
 
 const CONSENT_SCRIPT_SRC = 'https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js';
 
@@ -207,30 +207,13 @@ export default function CookieConsentLoader() {
 
     injectOverrides();
 
-    const syncMarketingConsent = () => {
-      const accepted = document.cookie.match(/(?:^|;\s*)cookie_consent_user_accepted=(true|false)/)?.[1];
-      if (accepted === 'true') setMarketingConsent({ analytics: true, marketing: true });
-      if (accepted === 'false') setMarketingConsent({ analytics: false, marketing: false });
-    };
+    const syncMarketingConsent = () => setMarketingConsent(getMarketingConsent());
     const handleConsentChoice = (event: MouseEvent) => {
       const target = event.target instanceof Element ? event.target.closest('button, a') : null;
-      if (!target) return;
-      if (target.matches('.cc-nb-okagree')) setMarketingConsent({ analytics: true, marketing: true });
-      if (target.matches('.cc-nb-reject')) setMarketingConsent({ analytics: false, marketing: false });
-      if (target.matches('.cc-cp-foot-save, .cc-cp-foot-button')) {
-        window.setTimeout(() => {
-          const checks = Array.from(document.querySelectorAll<HTMLInputElement>('#termsfeed-com---preferences-center input[type="checkbox"]'));
-          if (!checks.length) { syncMarketingConsent(); return; }
-          const categories = checks.map((input) => ({
-            label: `${input.getAttribute('name') || ''} ${input.getAttribute('aria-label') || ''} ${input.closest('label')?.textContent || ''}`.toLowerCase(),
-            checked: input.checked,
-          }));
-          setMarketingConsent({
-            analytics: categories.some((item) => item.checked && /analytics|statistics|performance/.test(item.label)),
-            marketing: categories.some((item) => item.checked && /marketing|advertising|targeting/.test(item.label)),
-          });
-        }, 0);
-      }
+      if (!target?.matches('.cc-nb-okagree, .cc-nb-reject, .cc-cp-foot-save, .cc-cp-foot-button')) return;
+      // The vendor saves its categories during the click handler. Read afterwards,
+      // including on preference changes, instead of deriving consent from UI text.
+      window.setTimeout(syncMarketingConsent, 0);
       window.setTimeout(syncAcceptedClass, 50);
     };
     document.addEventListener('click', handleConsentChoice, true);
@@ -264,6 +247,7 @@ export default function CookieConsentLoader() {
       if (!window.cookieconsent || typeof window.cookieconsent.run !== 'function') return false;
 
       window.cookieconsent.run(CONSENT_CONFIG);
+      syncMarketingConsent();
       window.__pragConsentCookieConsentInitialized = true;
       return true;
     };

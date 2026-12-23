@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { fetchDynamicRedirects, LEGACY_REDIRECTS, RETIRED_URLS, type RedirectEntry } from './lib/redirects';
 import { APPROVED_CATEGORIES, preferredProductCategory } from './lib/seoTaxonomy';
+import { redirectTarget } from './lib/redirectTarget';
 
 // --- Compiled redirect matchers (built once, not per request) ---
 interface CompiledRedirect {
@@ -151,9 +152,7 @@ async function lookupShopProduct(productSlug: string): Promise<ShopProductLookup
  * internal trailing-slash preservation, which can cause redirect loops.
  */
 function redirectResponse(destination: string, origin: string, search: string, status: 301 | 302 | 308): NextResponse {
-  const target = destination.startsWith('http')
-    ? new URL(destination)
-    : new URL(`${destination}${search || ''}`, origin);
+  const target = redirectTarget(destination, origin, search);
   return NextResponse.redirect(target, status);
 }
 
