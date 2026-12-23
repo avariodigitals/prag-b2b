@@ -21,6 +21,14 @@ The visible failing SEO audit is “Page is blocked from indexing.” Vercel doc
 
 Source: [Vercel deployment indexing guidance](https://vercel.com/docs/deployments/environments). Production response-header and Search Console verification remain separate checks.
 
+### Main preview Lighthouse and console follow-up (owner screenshots and paste)
+
+The owner supplied a main preview Lighthouse screen showing Performance **57**, Accessibility **94**, Best Practices **73**, and SEO **69**. A separate local metrics view reports LCP **0.79 s** on the hero background image, CLS **0**, and no INP value because no interaction was measured. The score view does not include FCP, Speed Index or TBT, so the available evidence does not isolate the metric driving the Performance score. The local LCP trace is good; it does not by itself establish the Lighthouse performance result.
+
+The console paste shows duplicate `style-src`, `img-src`, `font-src`, `connect-src`, and `frame-src` directives in the generated CSP; blocked script requests from existing GTM tags; blocked Google Ads and Meta reporting connections; a blocked WhatsApp icon image; and fetch rejections following blocked requests. It also includes unused-preload warnings. The source policy has been consolidated to one entry per directive. Specific observed script, image, Google Ads, and Meta destinations have been added, including the currently configured Intercom requirements. No broad Cloud Run wildcard was added. Build output confirms one CSP header with 11 unique directives.
+
+The preview's SEO 69 includes the Vercel-generated `noindex` header described above. The source CSP build passes. Browser after-check and the new Lighthouse score are pending a fresh run on the preview; no post-change console-clearance or Performance score is claimed.
+
 ### Changes prepared for the next preview measurement
 
 - Both frontend CSPs now add Vercel Toolbar and feedback origins only for `VERCEL_ENV=preview`; production policies retain their existing sources. The full preview-only sources match the documented Vercel Toolbar CSP requirements.
