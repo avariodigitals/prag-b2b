@@ -11,7 +11,15 @@ The user reported local mobile LCP of **4.37 s** on the main site, with the firs
 | Main preview | **4.37 s**, hero heading span | ≤2.5 s in repeatable mobile lab runs; report the median of three runs | Pending fresh browser measurements |
 | Shop preview | **3.49 s**, element not supplied | ≤2.5 s in repeatable mobile lab runs; report the median of three runs | Pending fresh browser measurements |
 
-The supplied preview address was identical for both labels. GitHub reported successful Preview deployments for the two `pixelright` commits, each with a different deployment URL. The supplied URL therefore cannot yet be assigned to both projects. A browser attachment needed for direct preview-console and LCP remeasurement is unavailable in this session; no after value or cleared-console claim is recorded.
+The initially supplied preview address was identical for both labels, so it could not identify each project at that stage. The owner later supplied a distinct shop preview URL and screenshot (see follow-up below). Direct browser access to the preview is unavailable in this session, so the new console result and LCP are owner-reported measurements.
+
+### Shop preview Lighthouse follow-up (owner screenshot)
+
+The owner subsequently supplied the distinct shop URL `prag-8t3ss0qtg-avario-digitals.vercel.app`, reported no console errors, and shared a Lighthouse screenshot captured 23 December 2026 at 20:44 WAT. The screenshot shows Performance **98**, Accessibility **96**, Best Practices **96**, and SEO **69**. The owner reports LCP **0.4 s** for this run. Record the console and LCP as owner-reported; the LCP is a single preview reading, with no comparable run setup or repeat median provided.
+
+The visible failing SEO audit is “Page is blocked from indexing.” Vercel documents that it adds `X-Robots-Tag: noindex` to preview deployment responses by default. The shop source has no root noindex directive: `app/robots.ts` allows `/`, and `app/layout.tsx` sets the canonical to `https://shop.prag.global`. This makes the Lighthouse flag specific to the generated preview host. Keep the preview excluded from indexing; assess public-site indexing on `https://shop.prag.global` instead. This preview SEO score does not establish the production custom domain's indexing status.
+
+Source: [Vercel deployment indexing guidance](https://vercel.com/docs/deployments/environments). Production response-header and Search Console verification remain separate checks.
 
 ### Changes prepared for the next preview measurement
 
