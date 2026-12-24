@@ -80,6 +80,8 @@ The captcha token is stripped before forwarding to WordPress / Prag-Admin.
   `restoreCampaignParams()` keeps ad click ids for visitors who browse before consenting.
 - GTM blocks Custom HTML and Universal Analytics tag types (`gtm.blocklist`). Remove
   `html` from the list deliberately if a campaign needs a Custom HTML tag.
+- The Meta pixel loads with `fbq('skipOpenbridge', id)` before `init`: its Meta settings
+  copy events to an unverified gateway. Remove this only if PRAG confirms who runs it.
 - Before adding a host to the CSP, confirm PRAG uses that vendor.
 
 ## On-Demand Revalidation (Prag-Admin -> frontend)
