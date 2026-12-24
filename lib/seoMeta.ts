@@ -16,6 +16,7 @@
  */
 
 import type { Metadata } from 'next';
+import { htmlToPlainText } from './plainText';
 
 // ─── Brand constants ────────────────────────────────────────────────────────
 
@@ -635,8 +636,8 @@ export function resolveProductSeo(
 
   // Safe automatic fallback: {Product Name} | PRAG
   const fallbackTitle = `${productName} | ${BRAND_NAME}`;
-  const cleanShort = shortDescription?.replace(/<[^>]+>/g, '').trim() || '';
-  const cleanDesc = description?.replace(/<[^>]+>/g, '').trim() || '';
+  const cleanShort = htmlToPlainText(shortDescription);
+  const cleanDesc = htmlToPlainText(description);
   const fallbackDescription =
     cleanShort.slice(0, 155) ||
     cleanDesc.slice(0, 155) ||
@@ -666,7 +667,7 @@ export function resolveKcArticleSeo(
   const canonical = adminOverride?.canonicalOverride?.trim() ||
     `${SITE_BASE}/knowledge-center/${articleSlug}`;
 
-  const cleanExcerpt = articleExcerpt?.replace(/<[^>]+>/g, '').trim() || '';
+  const cleanExcerpt = htmlToPlainText(articleExcerpt);
   const fallbackDescription = cleanExcerpt.slice(0, 160) || '';
 
   // Yoast is secondary source (only if admin override doesn't exist)

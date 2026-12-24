@@ -1,4 +1,4 @@
-const CAMPAIGN_QUERY_KEYS = new Set([
+export const CAMPAIGN_PARAMS = new Set([
   'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id',
   'utm_source_platform', 'utm_creative_format', 'utm_marketing_tactic',
   'gclid', 'dclid', 'fbclid', 'msclkid', 'ttclid', 'twclid', 'wbraid', 'gbraid', '_gl', 'li_fat_id',
@@ -11,7 +11,7 @@ export function redirectTarget(destination: string, origin: string, search: stri
   const shopHandoff = target.origin === 'https://shop.prag.global';
   const configuredKeys = new Set(target.searchParams.keys());
   for (const [key, value] of new URLSearchParams(search)) {
-    if (!configuredKeys.has(key) && (sameOrigin || (shopHandoff && CAMPAIGN_QUERY_KEYS.has(key)))) {
+    if (!configuredKeys.has(key) && (sameOrigin || (shopHandoff && CAMPAIGN_PARAMS.has(key)))) {
       target.searchParams.append(key, value);
     }
   }

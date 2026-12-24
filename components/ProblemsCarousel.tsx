@@ -87,9 +87,9 @@ function ProblemCard({
       </div>
 
       {/* Title — always visible */}
-      <h3 className="mt-4 w-full max-w-full break-words text-[24px] font-medium font-['Onest'] leading-[1] tracking-[0] min-h-[48px] md:min-h-[40px] text-zinc-900">
+      <h2 className="mt-4 w-full max-w-full break-words text-[24px] font-medium font-['Onest'] leading-[1] tracking-[0] min-h-[48px] md:min-h-[40px] text-zinc-900">
         {problem.title}
-      </h3>
+      </h2>
 
       {/* Body — anchored to the bottom with consistent start position */}
       <div className="mt-auto w-full">

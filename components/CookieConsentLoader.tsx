@@ -3,7 +3,9 @@
 import { useEffect } from 'react';
 import { getMarketingConsent, setMarketingConsent } from '@/lib/marketingConsent';
 
-const CONSENT_SCRIPT_SRC = 'https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js';
+// The banner itself, not the vendor's cookie-consent.js wrapper: that also sends a
+// usage ping before consent, which logs a console error whenever it is refused.
+const CONSENT_SCRIPT_SRC = 'https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent-code.js';
 
 const CONSENT_CONFIG = {
   notice_banner_type: 'simple',
@@ -60,6 +62,14 @@ export default function CookieConsentLoader() {
           z-index: 2147483647 !important;
           padding: 1rem !important;
           pointer-events: none !important;
+        }
+
+        .prag-consent-purposes {
+          margin: 0 0 1rem !important;
+          padding-left: 1.25rem !important;
+          list-style: disc !important;
+          font-size: 0.875rem;
+          line-height: 1.5;
         }
 
         #termsfeed-com---nb.termsfeed-com---is-hidden,
@@ -140,19 +150,20 @@ export default function CookieConsentLoader() {
             width: calc(100vw - 1.5rem) !important;
             max-width: 420px !important;
             max-height: calc(100vh - 1.5rem) !important;
+            padding: 1.25rem !important;
             border-radius: 14px !important;
           }
 
           #termsfeed-com---nb .cc-nb-title,
           .termsfeed-com---nb-simple .cc-nb-title {
-            font-size: 2rem !important;
-            line-height: 1.15 !important;
+            font-size: 1.375rem !important;
+            line-height: 1.2 !important;
           }
 
           #termsfeed-com---nb .cc-nb-text,
           .termsfeed-com---nb-simple .cc-nb-text {
-            font-size: 1rem !important;
-            line-height: 1.45 !important;
+            font-size: 0.875rem !important;
+            line-height: 1.4 !important;
           }
 
           #termsfeed-com---nb .cc-nb-buttons-container,
@@ -278,11 +289,27 @@ export default function CookieConsentLoader() {
       if (agree && agree.textContent?.trim() !== 'Accept recommended') agree.textContent = 'Accept recommended';
       if (decline && decline.textContent?.trim() !== 'Use basic cookies') decline.textContent = 'Use basic cookies';
       const noticeText = document.querySelector<HTMLElement>('.cc-nb-text');
-      if (noticeText && !noticeText.querySelector('[data-prag-consent-description]')) {
-        const explanation = document.createElement('span');
+      if (noticeText && !document.querySelector('[data-prag-consent-description]')) {
+        // Short blocks are easier to read, and keep the banner from outranking the
+        // page's own content as the largest contentful element.
+        const explanation = document.createElement('p');
+        explanation.className = 'cc-nb-text';
         explanation.dataset.pragConsentDescription = 'true';
-        explanation.textContent = ' Basic cookies are necessary for the site. Recommended cookies also enable Analytics and Marketing.';
-        noticeText.append(' ', explanation);
+        explanation.textContent = 'Basic cookies are necessary for the site. Recommended cookies also enable Analytics and Marketing.';
+        noticeText.after(explanation);
+
+        // Show the vendor's purposes as a list. The wording is unchanged; if the
+        // vendor rewrites it and this no longer matches, the original text stays.
+        const content = noticeText.querySelector('.cc-nb-text-content') ?? noticeText;
+        const [intro, purposes] = (content.textContent ?? '').trim().split('purposes: ');
+        const items = purposes?.replace(/\.$/, '').split(/,\s+(?=to )/) ?? [];
+        if (items.length > 1) {
+          content.textContent = `${intro}purposes:`;
+          const list = document.createElement('ul');
+          list.className = 'prag-consent-purposes';
+          list.append(...items.map((item) => Object.assign(document.createElement('li'), { textContent: item })));
+          noticeText.after(list);
+        }
       }
 
       const bind = (button: HTMLButtonElement | null) => {

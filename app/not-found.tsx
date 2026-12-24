@@ -13,6 +13,7 @@ export default function NotFound() {
       <div className="flex flex-col sm:flex-row items-center gap-4">
         <Link
           href="/"
+          prefetch={false}
           className="px-8 py-3.5 bg-sky-700 hover:bg-sky-800 text-white text-base font-semibold font-['Onest'] rounded-full transition-colors"
         >
           Go to Homepage

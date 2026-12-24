@@ -1,15 +1,15 @@
-# Bundled site fonts
+# Site fonts
 
-These variable WOFF2 files preserve the site's Onest, Space Grotesk, and DM Sans
-families. The root layout loads them with `next/font/local`, avoiding Google
-Fonts requests during production builds. Existing CSS variables, weights
-(400–700), preloading, and `display: swap` remain in use.
+The WOFF2 files here are the full-glyph masters of Onest, Space Grotesk and
+DM Sans. They are not shipped. The site serves the subsets in `public/fonts`,
+declared in `app/globals.css`:
+
+- `*-latin-v1.woff2` — Latin, punctuation, ₦ where the font has it, weights 400–700
+- `*-latin-ext-v1.woff2` — downloaded only when a page uses those characters
+
+To regenerate, use FontTools: `fonttools varLib.instancer <font> wght=400:700`,
+then `pyftsubset --flavor=woff2 --unicodes=<unicode-range from globals.css>`. Bump
+the `-vN` suffix, because the files are cached immutably.
 
 Source: https://github.com/google/fonts/tree/66928797f271fed5ee428544e7229685e2d90127/ofl
-
-- `onest/Onest[wght].ttf` → `onest.woff2`
-- `spacegrotesk/SpaceGrotesk[wght].ttf` → `space-grotesk.woff2`
-- `dmsans/DMSans[opsz,wght].ttf` → `dm-sans.woff2`
-
-Converted to WOFF2 with FontTools, preserving the full glyph sets and variation
-axes. The accompanying OFL files contain each font's redistribution license.
+The accompanying OFL files contain each font's redistribution licence.

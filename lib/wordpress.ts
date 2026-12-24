@@ -1,3 +1,5 @@
+import { htmlToPlainText } from './plainText';
+
 const WP_BASE = `${process.env.NEXT_PUBLIC_WP_API_URL ?? 'https://central.prag.global/wp-json'}/wp/v2`;
 
 export interface WPPost {
@@ -27,7 +29,7 @@ export function postDate(post: WPPost): string {
 }
 
 export function stripHtml(html: string): string {
-  return html.replace(/<[^>]+>/g, '').trim();
+  return htmlToPlainText(html);
 }
 
 export function readTime(post: WPPost): string {

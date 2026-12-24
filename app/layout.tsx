@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import localFont from 'next/font/local';
 import Image from 'next/image';
-import Script from 'next/script';
 import AdminScripts from '@/components/AdminScripts';
 import './globals.css';
 import CookieConsentLoader from '@/components/CookieConsentLoader';
@@ -9,7 +7,8 @@ import MarketingTrackingLoader from '@/components/MarketingTrackingLoader';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
-import PromotionalPopup from '@/components/PromotionalPopup';
+import DeferredPopup from '@/components/DeferredPopup';
+import SalesIqLoader from '@/components/SalesIqLoader';
 import ShellGate from '@/components/ShellGate';
 import WhatsAppChatWidget from '@/components/WhatsAppChatWidget';
 import { getB2BPublicContent } from '@/lib/b2bContent';
@@ -28,31 +27,6 @@ const organizationJsonLd = {
   url: 'https://www.prag.global/',
   logo: 'https://www.prag.global/images/prag-logo.png',
 };
-
-// Bundle the existing typefaces so builds do not fetch Google font URLs.
-const onest = localFont({
-  src: './fonts/onest.woff2',
-  weight: '400 700',
-  style: 'normal',
-  variable: '--font-onest',
-  display: 'swap',
-});
-
-const spaceGrotesk = localFont({
-  src: './fonts/space-grotesk.woff2',
-  weight: '400 700',
-  style: 'normal',
-  variable: '--font-space-grotesk',
-  display: 'swap',
-});
-
-const dmSans = localFont({
-  src: './fonts/dm-sans.woff2',
-  weight: '400 700',
-  style: 'normal',
-  variable: '--font-dm-sans',
-  display: 'swap',
-});
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -105,11 +79,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     footer: isVercelPreview ? '' : stripSalesIqEmbed(settings?.scripts?.footer),
   };
   const integrations = settings?.integrations;
-  const marketingIntegrationsEnabled = isVercelPreview || process.env.NODE_ENV !== 'production'
-    || process.env.NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED === 'true';
-  const legacyGaId = integrations?.googleAnalyticsId?.trim() || 'G-K0XL81C7CK';
-  const legacyGtmId = integrations?.googleTagManagerId?.trim() || '';
-  const legacyMetaPixelId = integrations?.metaPixelId?.trim() || '';
   const salesIqCode = resolveSalesIqWidgetCode(process.env.ZOHO_SALESIQ_WIDGET_CODE, integrations?.zohoSalesIqCode);
   const launchEnabled = Boolean(launch?.enabled);
   const launchTitle = launch?.title?.trim() || 'Launching Soon';
@@ -120,21 +89,28 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   // remove pasted copies without changing other tagged integrations.
   const zohoOneScript = stripSalesIqEmbed(integrations?.zohoOneScript);
 
+  // Client components receive only what they use: every prop is serialised into
+  // the HTML of every page.
+  const chatSettings = {
+    contact: { whatsapp: settings?.contact?.whatsapp },
+    integrations: {
+      whatsappChatNumber: integrations?.whatsappChatNumber,
+      whatsappChatText: integrations?.whatsappChatText,
+      whatsappChatOptions: integrations?.whatsappChatOptions,
+    },
+  };
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        {!isVercelPreview && <link rel="preconnect" href="https://central.prag.global" />}
-        {!isVercelPreview && <link rel="dns-prefetch" href="https://central.prag.global" />}
-        {!isVercelPreview && <link rel="preconnect" href="https://www.googletagmanager.com" />}
-        {!isVercelPreview && <link rel="dns-prefetch" href="https://www.googletagmanager.com" />}
+        <link rel="preconnect" href="https://www.termsfeed.com" />
+        <link rel="preload" href="/fonts/onest-latin-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/space-grotesk-latin-v1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         {searchConsoleVerification && (
           <meta name="google-site-verification" content={searchConsoleVerification} />
         )}
-        {!marketingIntegrationsEnabled && legacyGtmId && <Script id="prag-gtm-loader-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${legacyGtmId}');` }} />}
-        {!marketingIntegrationsEnabled && legacyGaId && <><Script src={`https://www.googletagmanager.com/gtag/js?id=${legacyGaId}`} strategy="afterInteractive" /><Script id="prag-ga-init-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${legacyGaId}');` }} /></>}
-        {!marketingIntegrationsEnabled && legacyMetaPixelId && <Script id="prag-meta-pixel-legacy" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${legacyMetaPixelId}');fbq('track','PageView');` }} />}
       </head>
-      <body className={`${onest.variable} ${spaceGrotesk.variable} ${dmSans.variable} antialiased flex flex-col min-h-screen`} suppressHydrationWarning>
+      <body className="antialiased flex flex-col min-h-screen" suppressHydrationWarning>
         <JsonLd data={organizationJsonLd} />
         <CookieConsentLoader />
         <MarketingTrackingLoader />
@@ -145,7 +121,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             snippet={scripts.head}
           />
         )}
-        {!marketingIntegrationsEnabled && legacyGtmId && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${legacyGtmId}`} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} /></noscript>}
         {scripts?.body && (
           <AdminScripts
             id="prag-admin-body-scripts"
@@ -160,19 +135,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             snippet={zohoOneScript}
           />
         )}
-        <Script
-          id="zsiq-init"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html: 'window.$zoho=window.$zoho||{};window.$zoho.salesiq=window.$zoho.salesiq||{ready:function(){}};',
-          }}
-        />
-        <Script
-          id="zsiqscript"
-          strategy="afterInteractive"
-          defer
-          src={`https://salesiq.zohopublic.com/widget?wc=${encodeURIComponent(salesIqCode)}`}
-        />
+        <SalesIqLoader widgetCode={salesIqCode} />
         <div className="flex-1 flex flex-col">
           {launchEnabled ? (
             <main className="flex-1 flex items-center justify-center px-6 py-20 bg-stone-50">
@@ -193,16 +156,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           ) : (
             <>
               <ShellGate>
-                <Header settings={settings} />
+                <Header settings={{ header: settings?.header }} />
               </ShellGate>
               {children}
               <ShellGate>
                 <Footer settings={settings} />
               </ShellGate>
               <ShellGate>
-                <WhatsAppChatWidget settings={settings} />
+                <WhatsAppChatWidget settings={chatSettings} />
               </ShellGate>
-              <PromotionalPopup settings={settings?.popup} />
+              <DeferredPopup settings={settings?.popup} />
             </>
           )}
         </div>

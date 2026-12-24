@@ -48,6 +48,9 @@ export default async function Hero() {
     alt: '',
     fill: true,
     sizes: '100vw',
+    // Shown under a 40% dark overlay on phones, where the lighter file is
+    // indistinguishable and paints sooner.
+    quality: 60,
   });
 
   return (
@@ -79,6 +82,7 @@ export default async function Hero() {
           fill
           loading="eager"
           fetchPriority="high"
+          decoding="sync"
           sizes="100vw"
           className="object-cover object-[center_bottom] md:object-[right_center]"
         />

@@ -60,7 +60,12 @@ test('shop category metadata resolves main aliases and noindexes categories outs
   assert.equal(excluded.alternates.canonical, 'https://shop.prag.global/products/accessories');
   assert.equal(excluded.robots.index, false);
 });
-const { buildProductJsonLd } = loadTs('../lib/seoMeta.ts');
+const plainText = loadTs('../lib/plainText.ts');
+const { buildProductJsonLd, resolveProductSeo } = loadTs('../lib/seoMeta.ts', { './plainText': plainText });
+test('product descriptions reach Google as text, without HTML entities', () => {
+  const seo = resolveProductSeo('Unit', 'unit', 'inverters', '<p>Wide&nbsp;Range:</p><p>5&#8211;10&deg;C &amp; up</p>', '');
+  assert.equal(seo.description, 'Wide Range: 5–10°C & up');
+});
 const baseProduct = { name: 'Test inverter', description: 'Test product.', url: 'https://www.prag.global/products/inverters/test' };
 test('product schema retains valid source price, currency and identifiers without fabricated ratings', () => {
   const schema = buildProductJsonLd({ ...baseProduct, price: '125000.00', currency: 'NGN', sku: 'TEST-SKU', availability: 'instock' });

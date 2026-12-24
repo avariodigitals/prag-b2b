@@ -17,6 +17,8 @@ function cleanHtml(html: string) {
     .replace(/javascript:/gi, '')
     .replace(/<img[^>]*>/gi, '')
     .replace(/<p>\s*<\/p>/gi, '')
+    // The page already has its <h1>: the product name.
+    .replace(/<(\/?)h1\b/gi, '<$1h2')
     // Convert non-breaking spaces to regular spaces so text wraps normally.
     // Some WooCommerce descriptions have &nbsp; between every word (pasted
     // from rich text editors), which prevents line breaking and causes

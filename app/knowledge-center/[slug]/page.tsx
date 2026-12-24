@@ -168,7 +168,7 @@ function RelatedCard({
             <span className="px-2.5 py-1 bg-[#1a1a1a] text-white text-[14px] font-medium font-['Onest'] rounded-xl">
               {catName}
             </span>
-            <span className="text-[#888888] text-[14px] font-normal font-['Onest']">
+            <span className="text-[#6b6b6b] text-[14px] font-normal font-['Onest']">
               {readTime(post)}
             </span>
           </div>

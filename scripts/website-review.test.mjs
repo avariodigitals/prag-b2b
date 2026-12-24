@@ -21,7 +21,7 @@ function loadTs(path, mocks = {}) {
   return compiledModule.exports;
 }
 
-const { resolveKcArticleSeo } = loadTs('../lib/seoMeta.ts');
+const { resolveKcArticleSeo } = loadTs('../lib/seoMeta.ts', { './plainText': loadTs('../lib/plainText.ts') });
 test('article metadata falls back from unresolved CMS template variables', () => {
   const seo = resolveKcArticleSeo('Battery maintenance', 'battery-maintenance', 'Practical maintenance guidance.', undefined,
     { seo_title: '%%title%%', meta_description: '%%excerpt%%' },

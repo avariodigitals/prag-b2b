@@ -97,7 +97,7 @@ export default function B2BProductCard({ product, listingMode = false }: Props) 
         {/* Price */}
         <div className="flex items-center justify-center gap-2">
           {product.on_sale && product.regular_price && (
-            <span className="text-zinc-400 text-lg line-through font-['Onest']">
+            <span className="text-zinc-500 text-lg line-through font-['Onest']">
               {formatPrice(product.regular_price)}
             </span>
           )}

@@ -33,7 +33,7 @@ function StoreCard({ store }: { store: Store }) {
         <a
           href={`tel:${store.phone}`}
           className="flex-1 py-2.5 px-4 bg-[#0166a5] hover:bg-[#015490] text-white text-sm font-medium font-['Space_Grotesk'] rounded-xl text-center transition-colors"
-          aria-label={`Contact ${store.name}`}
+          aria-label={`Contact Store: ${store.name}`}
         >
           Contact Store
         </a>

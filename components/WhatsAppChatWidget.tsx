@@ -4,6 +4,7 @@ import { ArrowLeft, ChevronRight, Headphones, MessagesSquare, X } from 'lucide-r
 import { useEffect, useRef, useState } from 'react';
 import type { PublicB2BContent } from '@/lib/b2bContent';
 import { emitMarketingEvent } from '@/lib/marketingTracking';
+import { loadSalesIq } from '@/lib/salesiqLoader';
 
 type Panel = 'options' | 'whatsapp';
 
@@ -99,6 +100,7 @@ export default function WhatsAppChatWidget({ settings }: { settings?: PublicB2BC
 
   function openLiveChat() {
     closeMenu();
+    loadSalesIq();
     let attempts = 0;
     const tryOpen = () => {
       const salesiq = (window as unknown as {
@@ -134,9 +136,10 @@ export default function WhatsAppChatWidget({ settings }: { settings?: PublicB2BC
     const timer = window.setInterval(() => {
       attempts += 1;
       if (tryOpen()) {
+        emitMarketingEvent({ event: 'live_chat_open', link_type: 'live_chat' });
         setZohoOpen(true);
         window.clearInterval(timer);
-      } else if (attempts >= 12) {
+      } else if (attempts >= 60) {
         window.clearInterval(timer);
       }
     }, 250);

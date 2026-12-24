@@ -5,6 +5,7 @@ import { getProductBySlug, getProducts, getProductReviews, getTechDocuments, get
 import { preferredProductCategory, hasApprovedCategory, isExcludedCategory, REDIRECTED_CATEGORIES } from '@/lib/seoTaxonomy';
 import { resolveProductSeo, buildMetadata, buildProductJsonLd, buildBreadcrumbJsonLd, getAdminSeoOverride, CATEGORY_DISPLAY, SITE_BASE } from '@/lib/seoMeta';
 import { getB2BPublicContent } from '@/lib/b2bContent';
+import { htmlToPlainText } from '@/lib/plainText';
 
 interface Props {
   params: Promise<{ category: string; slug: string }>;
@@ -121,8 +122,8 @@ export default async function ProductDetailPage({ params }: Props) {
   // No invented ratings/reviews.
   const categoryName = CATEGORY_DISPLAY[preferredCat]?.name ?? preferredCat;
   const canonicalUrl = `${SITE_BASE}/products/${preferredCat}/${product.slug}`;
-  const cleanDescription = product.short_description?.replace(/<[^>]+>/g, '').trim() ||
-    product.description?.replace(/<[^>]+>/g, '').trim() ||
+  const cleanDescription = htmlToPlainText(product.short_description) ||
+    htmlToPlainText(product.description) ||
     `${product.name} — available from PRAG Nigeria.`;
 
   const productJsonLd = buildProductJsonLd({

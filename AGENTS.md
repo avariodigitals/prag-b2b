@@ -46,9 +46,41 @@ The captcha token is stripped before forwarding to WordPress / Prag-Admin.
   `integrations.zohoOneScript`, `integrations.customDomainHook`) render via
   `next/script` (deferred) in `app/layout.tsx` — they no longer block render.
   Keep it that way; do not revert to raw `<script>` tags.
+- Fonts are self-hosted from `public/fonts` with `@font-face` in `globals.css`
+  (not `next/font`, whose deployment-id URLs caused double downloads). Bump the
+  `-vN` filename suffix when a file changes. See `app/fonts/README.md`.
+- The promotional popup loads on first interaction (`lib/firstInteraction.ts`). Zoho
+  SalesIQ also tracks visitors, so it additionally needs analytics consent, or the
+  visitor opening live chat. Do not load either on page load.
+- Links to `/` use `prefetch={false}`: prefetching the homepage downloads its hero
+  image on every other page.
 - Always use `next/image` for content images. Only use `unoptimized` or raw
   `<img>` for assets whose host is outside `**.prag.global`
   (images.remotePatterns) — e.g. third-party store logos.
+
+## Analytics / Tracking (do not regress)
+- IDs come ONLY from Prag-Admin -> Marketing Integrations, via
+  `/api/marketing-config` and `components/MarketingTrackingLoader.tsx`. Corporate
+  GTM is `GTM-NLDVQM8`. Google/Meta/TikTok/Snapchat tags pasted into admin script
+  boxes are ignored (`isManagedTrackingScript`): in Dec 2026 a pasted
+  `GTM-PTHFJ68`, owned by an unrelated company, ran on every page.
+- Nothing loads until cookie consent. `NEXT_PUBLIC_MARKETING_INTEGRATIONS_ENABLED=false`
+  switches all tracking off; previews are off by default.
+- Queue gtag calls through `ensureGtag()`. Google ignores arrays; it needs the
+  `arguments` object.
+- `gtag('event', x)` also fires GTM custom-event triggers named `x`. Do not
+  additionally `dataLayer.push({event: x})` or the action counts twice.
+- GA4 Enhanced Measurement reports in-site navigations, so code sends GA4 only
+  the first `page_view`. Keep that GA4 setting on.
+- Events: `generate_lead`, `whatsapp_click`, `phone_click`, `email_click`,
+  `live_chat_open`, `live_chat_started`, `cta_click` (buttons and key links, see
+  `lib/ctaTracking.ts`). `cta_click` and `live_chat_open` go to GA4/GTM, not Meta.
+- Zoho's chat callback contains the visitor's name, email and question. Never forward it.
+- Only campaign parameters (`lib/redirectTarget.ts`) may be reported from URLs.
+  `restoreCampaignParams()` keeps ad click ids for visitors who browse before consenting.
+- GTM blocks Custom HTML and Universal Analytics tag types (`gtm.blocklist`). Remove
+  `html` from the list deliberately if a campaign needs a Custom HTML tag.
+- Before adding a host to the CSP, confirm PRAG uses that vendor.
 
 ## On-Demand Revalidation (Prag-Admin -> frontend)
 Prag-Admin calls `POST /api/revalidate?secret=...` with `{paths, tags}` after

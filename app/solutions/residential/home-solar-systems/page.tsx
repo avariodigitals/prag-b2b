@@ -43,7 +43,7 @@ export default async function HomeSolarSystemsPage({ searchParams }: Props) {
     <main className="w-full bg-white flex flex-col">
       <div className="w-full px-6 md:px-20 py-4 border-b border-zinc-100">
         <div className="max-w-[1280px] mx-auto flex items-center gap-2 flex-wrap">
-          <Link href="/" className="text-[#0166a5] font-['Onest'] text-sm font-medium hover:underline">Home</Link>
+          <Link href="/" prefetch={false} className="text-[#0166a5] font-['Onest'] text-sm font-medium hover:underline">Home</Link>
           <span className="text-zinc-400">/</span>
           <Link href="/solutions" className="text-[#0166a5] font-['Onest'] text-sm font-medium hover:underline">Solutions</Link>
           <span className="text-zinc-400">/</span>

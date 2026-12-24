@@ -286,7 +286,7 @@ export default function BlogGrid({ featured, posts, categories, activeCategory }
                       <span className="flex items-center gap-2 text-[#0166a5] text-[14px] font-normal font-['Onest'] group-hover:gap-3 transition-all">
                         Read full Article <ArrowRight className="w-3.5 h-3.5" />
                       </span>
-                      <span className="text-[#888888] text-[14px] font-normal font-['Onest']" suppressHydrationWarning>
+                      <span className="text-[#6b6b6b] text-[14px] font-normal font-['Onest']" suppressHydrationWarning>
                         {postDate(post)}
                       </span>
                     </div>

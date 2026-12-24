@@ -395,7 +395,7 @@ function MobileMenu({
       >
         {/* Tray header */}
         <div className="flex items-center justify-between px-6 h-16 border-b border-gray-100">
-          <Link href="/" onClick={onClose}>
+          <Link href="/" prefetch={false} onClick={onClose}>
             <Image
               src="https://central.prag.global/wp-content/uploads/2026/04/Prag-Logo.png"
               alt="Prag"
@@ -474,7 +474,7 @@ export default function Header({ settings }: { settings?: PublicB2BContent['sett
           <div className="max-w-[1280px] mx-auto h-16 flex items-center justify-between">
 
             {/* Logo */}
-            <Link href="/" className="shrink-0">
+            <Link href="/" prefetch={false} className="shrink-0">
               <Image
                 src="https://central.prag.global/wp-content/uploads/2026/04/Prag-Logo.png"
                 alt="Prag"

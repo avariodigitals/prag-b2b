@@ -91,7 +91,7 @@ export default async function VoltageStabilizerLandingPage() {
       {/* Landing page header */}
       <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur border-b border-zinc-100 shadow-sm">
         <div className="w-full px-6 sm:px-10 lg:px-16 h-16 md:h-20 flex items-center justify-between gap-4">
-          <Link href="/" className="relative h-8 w-28 md:h-10 md:w-32 shrink-0">
+          <Link href="/" prefetch={false} className="relative h-8 w-28 md:h-10 md:w-32 shrink-0">
             <Image
               src="/images/prag-logo-landing.png"
               alt="PRAG"

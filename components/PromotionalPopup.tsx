@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import Image, { getImageProps } from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import type { PublicB2BPopupSettings } from '@/lib/b2bContent';
@@ -9,13 +9,6 @@ const POPUP_OPTOUT_KEY = 'prag-popup-optout-until';
 const POPUP_SEEN_KEY = 'prag-popup-seen-this-session';
 const POPUP_DELAY_MS = 5000;
 const EMPTY_TARGET_PAGES: string[] = [];
-
-declare global {
-  interface Window {
-    dataLayer?: Array<Record<string, unknown>>;
-    gtag?: (...args: unknown[]) => void;
-  }
-}
 
 function matchesTargetPage(pathname: string, route: string): boolean {
   const actualSegments = pathname.split('/').filter(Boolean);
@@ -51,8 +44,10 @@ function trackPopupEvent(event: 'impression' | 'click' | 'dismiss' | 'opt_out', 
     opt_out: 'popup_opt_out',
   }[event];
 
-  window.gtag?.('event', analyticsEvent, { event_category: 'popup', site });
-  window.dataLayer?.push({ event: analyticsEvent, site });
+  // One gtag call reaches GA4 and any matching GTM trigger; no second push.
+  if (window.__pragMarketingConsent?.analytics) {
+    window.gtag?.('event', analyticsEvent, { event_category: 'popup', site });
+  }
 
   void fetch('/api/popup-metric', {
     method: 'POST',
@@ -100,6 +95,7 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
       console.error('Unable to read popup display preference', error);
     }
 
+    // Mounted by DeferredPopup after the visitor's first interaction.
     const timeout = window.setTimeout(() => {
       shownThisSession.current = true;
       try {
@@ -140,6 +136,11 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
     trackPopupEvent('opt_out', 'b2b');
   }
 
+  const popupSizes = '(max-width: 1056px) calc(100vw - 2rem), 1024px';
+  const mobileSource = settings.mobileImageUrl
+    ? getImageProps({ src: settings.mobileImageUrl, alt: '', width: 800, height: 1000, sizes: popupSizes }).props
+    : null;
+
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4"
@@ -170,8 +171,8 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
             style={{ aspectRatio: String(imageAspectRatio) }}
           >
             <picture>
-              {settings.mobileImageUrl && (
-                <source media="(max-width: 640px)" srcSet={settings.mobileImageUrl} />
+              {mobileSource && (
+                <source media="(max-width: 640px)" srcSet={mobileSource.srcSet} sizes={mobileSource.sizes} />
               )}
               <Image
                 src={desktopImage}
@@ -179,7 +180,7 @@ export default function PromotionalPopup({ settings }: { settings?: PublicB2BPop
                 width={1600}
                 height={Math.round(1600 / imageAspectRatio)}
                 loading="eager"
-                sizes="(max-width: 768px) 100vw, 1024px"
+                sizes={popupSizes}
                 className="absolute inset-0 h-full w-full object-contain"
                 onError={() => setLoadedImage(imageKey)}
                 onLoad={(event) => {
