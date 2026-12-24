@@ -246,10 +246,10 @@ test('unpaid, invalid-date, pending, failed and refunded orders do not qualify a
   }
 });
 
-async function verifyPayment({ initialPaid = false, updateOk = true, persistedPaid = true, amount = 10000, currency = 'NGN', reference = 'test-reference' } = {}) {
+async function verifyPayment({ initialPaid = false, updateOk = true, persistedPaid = true, amount = 10000, currency = 'NGN', reference = 'PRAG-123-1700000000000' } = {}) {
   let reads = 0, writes = 0;
   const { POST } = loadTs('../../Prag/app/api/checkout/verify/route.ts', {
-    mocks: { '@/lib/confirmedPurchase': paid, 'next/server': { NextResponse: { json: (body, options = {}) => ({ body, status: options.status ?? 200 }) } } },
+    mocks: { '@/lib/confirmedPurchase': paid, '@/lib/orderAccess': loadTs('../../Prag/lib/orderAccess.ts'), 'next/server': { NextResponse: { json: (body, options = {}) => ({ body, status: options.status ?? 200 }) } } },
     globals: {
       process: { env: { WC_CONSUMER_KEY: 'test-only', WC_CONSUMER_SECRET: 'test-only', PAYSTACK_SECRET_KEY: 'test-only' } },
       console: { error: () => {} },
@@ -261,12 +261,12 @@ async function verifyPayment({ initialPaid = false, updateOk = true, persistedPa
           return { ok: updateOk };
         }
         reads++;
-        return { ok: true, json: async () => ({ id: 123, status: 'processing', total: '100', currency: 'NGN', transaction_id: 'test-reference',
+        return { ok: true, json: async () => ({ id: 123, status: 'processing', total: '100', currency: 'NGN', transaction_id: 'PRAG-123-1700000000000',
           date_paid: (reads === 1 ? initialPaid : persistedPaid) ? '2026-12-21T10:00:00' : null }) };
       },
     },
   });
-  const response = await POST({ json: async () => ({ order_id: 123, reference: 'test-reference' }) });
+  const response = await POST({ json: async () => ({ order_id: 123, reference: 'PRAG-123-1700000000000' }) });
   return { response, writes };
 }
 

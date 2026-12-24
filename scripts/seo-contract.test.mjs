@@ -22,7 +22,7 @@ function productMetadata(product) {
   return loadTs('../../Prag/app/products/[category]/[slug]/page.tsx', {
     '@/components/ProductDetailView': () => null,
     '@/lib/woocommerce': { getProductBySlug: async () => product },
-    '@/lib/mainSiteCanonical': canonical,
+    '@/lib/mainSiteCanonical': canonical, '@/lib/plainText': loadTs('../../Prag/lib/plainText.ts'),
     'next/navigation': {},
   }).generateMetadata({ params: Promise.resolve({ category: 'inverters', slug: product.slug }) });
 }
